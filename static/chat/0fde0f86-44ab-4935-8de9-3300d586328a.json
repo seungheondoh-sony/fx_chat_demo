@@ -1,0 +1,42 @@
+{
+    "id": "0fde0f86-44ab-4935-8de9-3300d586328a",
+    "filename": "PortStWillow_StayEven_RAW_03_06",
+    "instrument": "kick drum",
+    "genre": "Singer/Songwriter",
+    "fname": "PortStWillow_StayEven",
+    "fx_chain": "[{'name': 'panner', 'params': {'pan': 1.0}}, {'name': 'stereo_widener', 'params': {'width': 0.2}}, {'name': 'compressor', 'params': {'threshold_db': -5.0, 'ratio': 5.5, 'attack_ms': 60.0, 'release_ms': 100.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track of a Singer/Songwriter style kick drum and I want to know the mixing style and the audio effect parameters used. Can you help me?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio of a Singer/Songwriter style kick drum, the typical mixing style includes compression for tight dynamics, subtle EQ to enhance fundamental frequencies, and possibly a limiter for final level control. The identified effects in the chain are compressor, equalizer, and limiter. Step 2. For the compressor, the threshold should be set just below the peak level of the kick, with a moderate ratio to maintain punch, a fast attack to catch transients, and a medium release for natural decay. For the equalizer, boost low frequencies to enhance the kick's body, slightly cut or boost mid frequencies for clarity, and possibly a high-frequency boost for presence. The limiter should be set with a threshold just below 0 dBFS to prevent clipping, with a medium release time to avoid pumping.",
+            "tools": [
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 1.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.2
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -5.0,
+                        "ratio": 5.5,
+                        "attack_ms": 60.0,
+                        "release_ms": 100.0
+                    }
+                }
+            ],
+            "content": "The processing chain includes a panner set to fully right, a subtle stereo widener for a gentle spatial effect, and a compressor with a threshold of -5 dB, ratio of 5.5:1, attack of 60 ms, and release of 100 ms to control dynamics. This setup helps enhance clarity and presence in the mix."
+        }
+    ]
+}

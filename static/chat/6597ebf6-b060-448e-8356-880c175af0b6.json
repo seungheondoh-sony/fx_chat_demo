@@ -1,0 +1,78 @@
+{
+    "id": "6597ebf6-b060-448e-8356-880c175af0b6",
+    "filename": "MusicDelta_Vivaldi_RAW_03_01",
+    "instrument": "cello",
+    "genre": "Classical",
+    "fname": "MusicDelta_Vivaldi",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.25, 'feedback': 0.25, 'mix_ratio': 1.0}}, {'name': 'gain', 'params': {'gain_db': -2.0}}, {'name': 'distortion', 'params': {'drive_db': 20.0}}, {'name': 'compressor', 'params': {'threshold_db': -30.0, 'ratio': 2.0, 'attack_ms': 290.0, 'release_ms': 500.0}}, {'name': 'limiter', 'params': {'threshold_db': -8.0, 'release_ms': 450.0}}, {'name': 'reverb', 'params': {'room_size': 0.15, 'damping': 0.7, 'width': 0.7, 'mix_ratio': 0.4}}, {'name': 'panner', 'params': {'pan': -1.0}}, {'name': 'stereo_widener', 'params': {'width': 0.9}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with classical cello sounds. Can you tell me what audio effect parameters are used in the mixing of this audio? I'm a beginner in audio production and don't have specific timbre preferences."
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the typical post-production chain for classical cello sounds includes: gain, distortion, compressor, delay, reverb, limiter, panner, and stereo widener. Step 2. The FX parameter prediction plan would involve using a slight gain reduction to balance the volume, adding gentle distortion for harmonic richness, applying compression to control dynamics with a slower attack and faster release, using delay for subtle echo effects with low feedback, adding a small reverb for depth with moderate mix and damping, using a limiter to ensure the output doesn't exceed the desired ceiling, panning the cello slightly left for stereo placement, and enhancing the stereo image with a stereo widener set to a value just below full width.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.25,
+                        "feedback": 0.25,
+                        "mix_ratio": 1.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -2.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 20.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -30.0,
+                        "ratio": 2.0,
+                        "attack_ms": 290.0,
+                        "release_ms": 500.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -8.0,
+                        "release_ms": 450.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.15,
+                        "damping": 0.7,
+                        "width": 0.7,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -1.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.9
+                    }
+                }
+            ],
+            "content": "The mixing style for the classical cello sounds includes a delay with a short time and low feedback for subtle echoes, a slight gain reduction for level control, gentle distortion for warmth, a compressor to tame dynamics, a limiter to prevent clipping, a small room reverb for depth, panning to the left for stereo placement, and a stereo widener to enhance spatial width."
+        }
+    ]
+}

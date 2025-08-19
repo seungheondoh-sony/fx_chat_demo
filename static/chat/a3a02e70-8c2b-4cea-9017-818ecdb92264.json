@@ -1,0 +1,57 @@
+{
+    "id": "a3a02e70-8c2b-4cea-9017-818ecdb92264",
+    "filename": "StrandOfOaks_Spacestation_RAW_03_04",
+    "instrument": "kick drum",
+    "genre": "Pop",
+    "fname": "StrandOfOaks_Spacestation",
+    "fx_chain": "[{'name': 'reverb', 'params': {'room_size': 0.45, 'damping': 0.55, 'width': 0.05, 'mix_ratio': 0.8}}, {'name': 'limiter', 'params': {'threshold_db': -20.0, 'release_ms': 450.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 16.0, 'low_cutoff_freq': 380.0, 'low_q_factor': 1.6, 'mid_gain_db': -20.0, 'mid_cutoff_freq': 6000.0, 'mid_q_factor': 2.1, 'high_gain_db': 10.0, 'high_cutoff_freq': 8000.0, 'high_q_factor': 3.6}}, {'name': 'stereo_widener', 'params': {'width': 0.3}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with Pop kick drum sounds and I want to know the mixing style. Can you provide the audio effect parameters used in the reference audio?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are: equalizer, reverb, stereo_widener, limiter. Step 2. The FX parameter prediction plan is: boost low frequencies with a high Q factor to emphasize punch, cut mids to reduce harshness, and boost highs for clarity; apply reverb with a small room size and moderate damping to add subtle depth; widen the stereo image slightly; use a limiter to prevent clipping with a moderate release time.",
+            "tools": [
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.45,
+                        "damping": 0.55,
+                        "width": 0.05,
+                        "mix_ratio": 0.8
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "release_ms": 450.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 16.0,
+                        "low_cutoff_freq": 380.0,
+                        "low_q_factor": 1.6,
+                        "mid_gain_db": -20.0,
+                        "mid_cutoff_freq": 6000.0,
+                        "mid_q_factor": 2.1,
+                        "high_gain_db": 10.0,
+                        "high_cutoff_freq": 8000.0,
+                        "high_q_factor": 3.6
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.3
+                    }
+                }
+            ],
+            "content": "The reference audio uses a typical Pop kick drum mixing approach. The signal is first processed with an equalizer to boost low frequencies around 380 Hz, cut mids around 6000 Hz, and boost high frequencies at 8000 Hz. Next, a reverb is applied with a small room size and moderate damping to add subtle depth. A stereo widener is used to slightly widen the stereo image. Finally, a limiter ensures the signal stays within safe levels with a release time of 450 ms."
+        }
+    ]
+}

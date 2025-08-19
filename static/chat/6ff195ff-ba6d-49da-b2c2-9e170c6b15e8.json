@@ -1,0 +1,84 @@
+{
+    "id": "6ff195ff-ba6d-49da-b2c2-9e170c6b15e8",
+    "filename": "DeadMilkmen_PrisonersCinema_RAW_05_01",
+    "instrument": "shaker",
+    "genre": "Rock",
+    "fname": "DeadMilkmen_PrisonersCinema",
+    "fx_chain": "[{'name': 'reverb', 'params': {'room_size': 0.55, 'damping': 0.45, 'width': 0.55, 'mix_ratio': 0.5}}, {'name': 'equalizer', 'params': {'low_gain_db': -4.0, 'low_cutoff_freq': 120.0, 'low_q_factor': 2.0, 'mid_gain_db': 6.0, 'mid_cutoff_freq': 500.0, 'mid_q_factor': 1.0, 'high_gain_db': 2.0, 'high_cutoff_freq': 4000.0, 'high_q_factor': 2.0}}, {'name': 'gain', 'params': {'gain_db': -5.0}}, {'name': 'stereo_widener', 'params': {'width': 1.4}}, {'name': 'limiter', 'params': {'threshold_db': -8.0, 'release_ms': 250.0}}, {'name': 'distortion', 'params': {'drive_db': 1.0}}, {'name': 'panner', 'params': {'pan': -0.5}}, {'name': 'compressor', 'params': {'threshold_db': -20.0, 'ratio': 1.5, 'attack_ms': 28.0, 'release_ms': 125.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track with Rock shaker sounds. Can you analyze the mixing style and provide the audio effect parameters used in the track? I am a beginner, so I need an explanation of the effects and their order."
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the effect chain is: compressor, distortion, equalizer, panner, gain, reverb, stereo_widener, limiter. Step 2. For the FX parameter prediction plan, start with the compressor to set the threshold low and use a moderate ratio with fast attack and medium release for dynamic control. Apply light distortion with minimal drive to add warmth. Use the equalizer to cut low frequencies and boost mids for presence, while slightly reducing highs. Panner can be used to place the sound in a specific stereo position. Apply a gain stage to balance the level. Add reverb with a moderate room size and mix to enhance depth. Use the stereo widener to expand the stereo field without overdoing it. Finally, apply a limiter to ensure the signal stays below the threshold and avoids clipping.",
+            "tools": [
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.55,
+                        "damping": 0.45,
+                        "width": 0.55,
+                        "mix_ratio": 0.5
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -4.0,
+                        "low_cutoff_freq": 120.0,
+                        "low_q_factor": 2.0,
+                        "mid_gain_db": 6.0,
+                        "mid_cutoff_freq": 500.0,
+                        "mid_q_factor": 1.0,
+                        "high_gain_db": 2.0,
+                        "high_cutoff_freq": 4000.0,
+                        "high_q_factor": 2.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -5.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -8.0,
+                        "release_ms": 250.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 1.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.5
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "ratio": 1.5,
+                        "attack_ms": 28.0,
+                        "release_ms": 125.0
+                    }
+                }
+            ],
+            "content": "The Rock shaker track uses the following effect chain: 1. Compressor to control dynamics, 2. Distortion for subtle saturation, 3. Equalizer to boost mids and cut lows/highs, 4. Panner to shift the sound to the left, 5. Gain to reduce overall level, 6. Reverb to add space, 7. Stereo widener to enhance width, and 8. Limiter to prevent clipping. The parameters are set to emphasize clarity, depth, and presence in the mix."
+        }
+    ]
+}

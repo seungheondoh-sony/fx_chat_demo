@@ -1,0 +1,34 @@
+{
+    "id": "23660743-176b-46f6-b608-a5dac0018bb3",
+    "filename": "MusicDelta_Vivaldi_RAW_03_01",
+    "instrument": "cello",
+    "genre": "Classical",
+    "fname": "MusicDelta_Vivaldi",
+    "fx_chain": "[{'name': 'limiter', 'params': {'threshold_db': -5.0, 'release_ms': 250.0}}, {'name': 'stereo_widener', 'params': {'width': 1.4}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio that has classical cello sounds. Can you help me understand the mixing style of the reference audio by providing the audio effect parameters?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The reference audio likely uses a gain stage to set the initial level, followed by an equalizer to shape the tonal balance, a compressor to control dynamics, a reverb to add depth, and a limiter to prevent clipping. Stereo widening may also be applied after reverb to enhance the spatial width. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Gain should be set to a moderate level to ensure the cello is well-balanced in the mix. The equalizer may emphasize mid-range frequencies for warmth and clarity while slightly reducing low-end rumble and high-end harshness. The compressor should have a medium threshold and ratio to gently tame peaks, with a fast attack and slower release for natural dynamics. Reverb should have a medium to large room size with moderate damping and a balanced dry/wet mix to add depth without overwhelming the sound. A stereo widener can be applied after reverb to enhance the stereo image. The limiter should sit just before the final output to prevent clipping while preserving dynamic range.",
+            "tools": [
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -5.0,
+                        "release_ms": 250.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                }
+            ],
+            "content": "To match the mixing style of the reference classical cello audio, use a limiter with a threshold of -5 dB and a release time of 250 ms to control dynamics, followed by a stereo widener with a width setting of 1.4 to enhance spatial depth."
+        }
+    ]
+}

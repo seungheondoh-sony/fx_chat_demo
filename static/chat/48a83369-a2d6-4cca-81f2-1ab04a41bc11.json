@@ -1,0 +1,50 @@
+{
+    "id": "48a83369-a2d6-4cca-81f2-1ab04a41bc11",
+    "filename": "Meaxic_TakeAStep_RAW_05_06",
+    "instrument": "cymbal",
+    "genre": "Rock",
+    "fname": "Meaxic_TakeAStep",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 1.3}}, {'name': 'delay', 'params': {'delay_seconds': 0.05, 'feedback': 0.25, 'mix_ratio': 0.6}}, {'name': 'compressor', 'params': {'threshold_db': -20.0, 'ratio': 1.0, 'attack_ms': 13.0, 'release_ms': 200.0}}, {'name': 'distortion', 'params': {'drive_db': 7.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with rock cymbal sounds and I want to know the mixing style and the audio effect parameters used in it. Can you help me?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the cymbal mixing chain includes stereo widening, delay, compression, and distortion. The order of effects is stereo_widener, delay, compressor, and distortion. Step 2. The FX parameter prediction plan involves using stereo_widener with a moderate to wide width to enhance spatiality, delay with a short time and low feedback for subtle depth, compressor with a low threshold and fast attack for dynamic control, and distortion with a low to moderate drive for added warmth.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.3
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.05,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.6
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "ratio": 1.0,
+                        "attack_ms": 13.0,
+                        "release_ms": 200.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 7.0
+                    }
+                }
+            ],
+            "content": "The mixing chain starts with a stereo widener to enhance the spatial width of the cymbals, followed by a short delay to add depth and movement. A light compressor is applied to control dynamic range, and finally, a subtle distortion adds warmth and character to the rock cymbal sound."
+        }
+    ]
+}

@@ -1,0 +1,77 @@
+{
+    "id": "33b8ddd0-99e7-47e2-b907-0659e60fa747",
+    "filename": "FilthyBird_IdLikeToKnow_RAW_07_01",
+    "instrument": "distorted electric guitar",
+    "genre": "Rock",
+    "fname": "FilthyBird_IdLikeToKnow",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 1.4}}, {'name': 'distortion', 'params': {'drive_db': 2.0}}, {'name': 'reverb', 'params': {'room_size': 0.4, 'damping': 0.55, 'width': 0.8, 'mix_ratio': 0.2}}, {'name': 'panner', 'params': {'pan': 0.1}}, {'name': 'equalizer', 'params': {'low_gain_db': 6.0, 'low_cutoff_freq': 400.0, 'low_q_factor': 1.1, 'mid_gain_db': -2.0, 'mid_cutoff_freq': 1000.0, 'mid_q_factor': 4.6, 'high_gain_db': 18.0, 'high_cutoff_freq': 18000.0, 'high_q_factor': 5.6}}, {'name': 'gain', 'params': {'gain_db': 10.0}}, {'name': 'compressor', 'params': {'threshold_db': -40.0, 'ratio': 3.5, 'attack_ms': 330.0, 'release_ms': 200.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file of a Rock song with distorted electric guitar. I want to know the mixing style of the audio. Can you help me figure out the audio effect parameters used in the track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The signal chain likely follows: gain, equalizer, distortion, compressor, reverb, stereo widener, panner. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For the gain, increase the level slightly. For the equalizer, boost low frequencies for warmth, cut mid frequencies for clarity, and boost high frequencies for brightness. For the distortion, apply a moderate amount of drive to add grit. For the compressor, use a medium threshold and ratio to control dynamics. For the reverb, set a small room size with low mix for subtle depth. For the stereo widener, enhance the stereo image moderately. For the panner, slightly pan the signal to the right for spatial positioning.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 2.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.4,
+                        "damping": 0.55,
+                        "width": 0.8,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.1
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 6.0,
+                        "low_cutoff_freq": 400.0,
+                        "low_q_factor": 1.1,
+                        "mid_gain_db": -2.0,
+                        "mid_cutoff_freq": 1000.0,
+                        "mid_q_factor": 4.6,
+                        "high_gain_db": 18.0,
+                        "high_cutoff_freq": 18000.0,
+                        "high_q_factor": 5.6
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 10.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -40.0,
+                        "ratio": 3.5,
+                        "attack_ms": 330.0,
+                        "release_ms": 200.0
+                    }
+                }
+            ],
+            "content": "The mixing style uses a classic Rock approach for distorted electric guitars. The signal chain starts with a low shelf boost at 400 Hz to enhance warmth, a mid-range cut at 1000 Hz for clarity, and a high shelf boost at 18 kHz for brightness. A distortion effect adds 2 dB of drive for grit, followed by a stereo widener to enhance the spatial feel. A compressor with a threshold of -40 dB and a ratio of 3.5 ensures consistent dynamics. A subtle reverb with a small room size and 20% mix adds depth, while a panner slightly shifts the signal to the right. The chain ends with a 10 dB gain boost to match the level."
+        }
+    ]
+}

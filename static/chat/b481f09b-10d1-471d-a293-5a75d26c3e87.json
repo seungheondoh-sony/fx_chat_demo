@@ -1,0 +1,65 @@
+{
+    "id": "b481f09b-10d1-471d-a293-5a75d26c3e87",
+    "filename": "MusicDelta_Vivaldi_RAW_03_01",
+    "instrument": "cello",
+    "genre": "Classical",
+    "fname": "MusicDelta_Vivaldi",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': -8.0, 'low_cutoff_freq': 380.0, 'low_q_factor': 5.6, 'mid_gain_db': -18.0, 'mid_cutoff_freq': 2250.0, 'mid_q_factor': 0.6, 'high_gain_db': 4.0, 'high_cutoff_freq': 9000.0, 'high_q_factor': 1.1}}, {'name': 'limiter', 'params': {'threshold_db': -19.0, 'release_ms': 250.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.25, 'feedback': 0.01, 'mix_ratio': 0.1}}, {'name': 'panner', 'params': {'pan': -0.2}}, {'name': 'compressor', 'params': {'threshold_db': -20.0, 'ratio': 2.5, 'attack_ms': 320.0, 'release_ms': 50.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio that contains classical cello sounds, and I would like to know the mixing style of the audio. Could you provide me with the audio effect parameters used in the mixing process?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1: From the reference audio, identify the category and order of audio effects in the chain. The order is: gain, equalizer, compressor, distortion, delay, reverb, panner, stereo_widener, limiter. Step 2: Create an FX parameter prediction plan. Start with a slight gain adjustment for optimal level. Use the equalizer to shape the tone by boosting lows and highs, cutting mids. Apply light compression to control dynamics without squashing the natural cello character. Add subtle distortion for warmth. Use delay and reverb to add space and depth. Adjust panning for stereo positioning. Apply stereo widening to enhance spatial presence. Finally, use a limiter to prevent clipping and ensure loudness consistency.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -8.0,
+                        "low_cutoff_freq": 380.0,
+                        "low_q_factor": 5.6,
+                        "mid_gain_db": -18.0,
+                        "mid_cutoff_freq": 2250.0,
+                        "mid_q_factor": 0.6,
+                        "high_gain_db": 4.0,
+                        "high_cutoff_freq": 9000.0,
+                        "high_q_factor": 1.1
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -19.0,
+                        "release_ms": 250.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.25,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.1
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.2
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "ratio": 2.5,
+                        "attack_ms": 320.0,
+                        "release_ms": 50.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the classical cello audio uses an equalizer to cut low frequencies below 380 Hz, reduce mid frequencies around 2250 Hz, and boost high frequencies at 9000 Hz for clarity. A compressor with a ratio of 2.5 is applied to control dynamics. A subtle delay adds spatial depth with minimal feedback. A limiter ensures the audio stays within safe levels. Finally, the cello is panned slightly to the left."
+        }
+    ]
+}

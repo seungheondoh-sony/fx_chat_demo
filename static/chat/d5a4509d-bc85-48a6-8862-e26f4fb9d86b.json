@@ -1,0 +1,74 @@
+{
+    "id": "d5a4509d-bc85-48a6-8862-e26f4fb9d86b",
+    "filename": "MatthewEntwistle_DontYouEver_RAW_07_01",
+    "instrument": "male singer",
+    "genre": "Jazz",
+    "fname": "MatthewEntwistle_DontYouEver",
+    "fx_chain": "[{'name': 'panner', 'params': {'pan': 0.2}}, {'name': 'compressor', 'params': {'threshold_db': -15.0, 'ratio': 4.5, 'attack_ms': 295.0, 'release_ms': 650.0}}, {'name': 'reverb', 'params': {'room_size': 0.8, 'damping': 0.5, 'width': 0.05, 'mix_ratio': 0.4}}, {'name': 'delay', 'params': {'delay_seconds': 0.05, 'feedback': 0.01, 'mix_ratio': 0.8}}, {'name': 'equalizer', 'params': {'low_gain_db': -10.0, 'low_cutoff_freq': 380.0, 'low_q_factor': 3.1, 'mid_gain_db': 20.0, 'mid_cutoff_freq': 1500.0, 'mid_q_factor': 0.1, 'high_gain_db': -16.0, 'high_cutoff_freq': 18000.0, 'high_q_factor': 1.1}}, {'name': 'limiter', 'params': {'threshold_db': -17.0, 'release_ms': 600.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Jazz male singer and I want to understand the mixing style used. Can you help me with the audio effect parameters used in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are: panner, compressor, reverb, delay, equalizer, and limiter. Step 2. Create an FX parameter prediction plan: The panner will slightly widen the stereo position for a natural feel. The compressor will manage dynamic range with a medium threshold and a moderate ratio, with a fast attack and a slower release for smooth vocal control. The reverb will add a subtle sense of space with a medium room size and a balanced dry/wet mix. The delay will provide a short echo with low feedback for a natural doubling effect. The equalizer will cut low frequencies to reduce rumble, boost midrange for presence, and slightly attenuate high frequencies to soften harshness. Finally, the limiter will ensure a consistent output level without distortion by setting an appropriate threshold and a moderate release time.",
+            "tools": [
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.2
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -15.0,
+                        "ratio": 4.5,
+                        "attack_ms": 295.0,
+                        "release_ms": 650.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.8,
+                        "damping": 0.5,
+                        "width": 0.05,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.05,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.8
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -10.0,
+                        "low_cutoff_freq": 380.0,
+                        "low_q_factor": 3.1,
+                        "mid_gain_db": 20.0,
+                        "mid_cutoff_freq": 1500.0,
+                        "mid_q_factor": 0.1,
+                        "high_gain_db": -16.0,
+                        "high_cutoff_freq": 18000.0,
+                        "high_q_factor": 1.1
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -17.0,
+                        "release_ms": 600.0
+                    }
+                }
+            ],
+            "content": "The plugin chain starts with a panner to slightly shift the vocal position. A compressor is used to control dynamics with a medium threshold and ratio. Reverb adds subtle space with a small room size. A short delay creates a slight echo effect. An equalizer cuts low frequencies and boosts midrange for clarity, while reducing high frequencies for a warmer tone. Finally, a limiter ensures the vocal stays within a safe loudness range."
+        }
+    ]
+}

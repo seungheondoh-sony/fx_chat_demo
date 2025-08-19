@@ -1,0 +1,57 @@
+{
+    "id": "d167c62a-1c9d-45cc-af64-d441875449b8",
+    "filename": "PortStWillow_StayEven_RAW_03_06",
+    "instrument": "kick drum",
+    "genre": "Singer/Songwriter",
+    "fname": "PortStWillow_StayEven",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -5.0, 'ratio': 4.0, 'attack_ms': 130.0, 'release_ms': 950.0}}, {'name': 'stereo_widener', 'params': {'width': 0.1}}, {'name': 'gain', 'params': {'gain_db': 14.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.4, 'feedback': 0.25, 'mix_ratio': 0.5}}, {'name': 'limiter', 'params': {'threshold_db': -6.0, 'release_ms': 200.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file of a Singer/Songwriter track and want to know the mixing style and audio effect parameters used in the kick drum sound. Can you help me with this?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. Based on the reference audio, the kick drum effect chain typically includes compression, gain, stereo widening, delay, and limiting. Step 2. For the compressor, start with a moderate threshold and a 4:1 ratio to tame peaks. Use a fast attack and a medium release to preserve transients. For gain, apply a boost to match the desired level. Apply minimal stereo widening to maintain mono compatibility. Add a short delay with low feedback for subtle depth. Finally, use a limiter with a ceiling just below 0 dB to avoid distortion.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -5.0,
+                        "ratio": 4.0,
+                        "attack_ms": 130.0,
+                        "release_ms": 950.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.1
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 14.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.4,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.5
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -6.0,
+                        "release_ms": 200.0
+                    }
+                }
+            ],
+            "content": "The kick drum in the Singer/Songwriter track is processed with a compressor to control dynamics, a subtle stereo widener for width, a gain boost to raise the level, a delay for depth and a limiter to prevent clipping. Parameters are set to preserve clarity while enhancing presence."
+        }
+    ]
+}

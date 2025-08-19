@@ -1,0 +1,60 @@
+{
+    "id": "1873664d-28da-41be-8715-f3dd1292f488",
+    "filename": "TheKitchenettes_Alive_RAW_04_01",
+    "instrument": "violin",
+    "genre": "Pop",
+    "fname": "TheKitchenettes_Alive",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': -6.0}}, {'name': 'stereo_widener', 'params': {'width': 0.1}}, {'name': 'equalizer', 'params': {'low_gain_db': 10.0, 'low_cutoff_freq': 220.0, 'low_q_factor': 4.6, 'mid_gain_db': -4.0, 'mid_cutoff_freq': 2250.0, 'mid_q_factor': 3.6, 'high_gain_db': -20.0, 'high_cutoff_freq': 10000.0, 'high_q_factor': 5.1}}, {'name': 'panner', 'params': {'pan': 0.2}}, {'name': 'limiter', 'params': {'threshold_db': -13.0, 'release_ms': 350.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Pop violin sounds, and I want to know the mixing style of it. Can you provide me with the audio effect parameters that might be used in the reference audio?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. Based on the reference audio of Pop violin, the typical mixing style includes gain control, stereo imaging, EQ shaping, panning for spatial placement, and limiting for dynamic control. The order of effects in the chain is likely: gain, stereo widener, equalizer, panner, and limiter. Step 2. The gain is likely used to reduce input level to avoid clipping. The stereo widener is used to enhance the stereo field slightly. The equalizer boosts low frequencies for body, cuts mids for clarity, and reduces highs to avoid harshness. The panner is used to place the violin in a specific stereo position. The limiter is used to control peak levels and ensure the track remains within the desired dynamic range.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -6.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.1
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 10.0,
+                        "low_cutoff_freq": 220.0,
+                        "low_q_factor": 4.6,
+                        "mid_gain_db": -4.0,
+                        "mid_cutoff_freq": 2250.0,
+                        "mid_q_factor": 3.6,
+                        "high_gain_db": -20.0,
+                        "high_cutoff_freq": 10000.0,
+                        "high_q_factor": 5.1
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.2
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -13.0,
+                        "release_ms": 350.0
+                    }
+                }
+            ],
+            "content": "Here\u2019s a possible plugin chain for the Pop violin track in the reference audio: Start with a gain stage to lower the input by 6 dB, then use a stereo widener to slightly widen the image. An equalizer boosts low frequencies at 220 Hz, cuts midrange at 2250 Hz, and reduces high frequencies at 10,000 Hz. A panner slightly shifts the signal to the right. Finally, a limiter with a -13 dB threshold and 350 ms release ensures the track stays within dynamic limits."
+        }
+    ]
+}

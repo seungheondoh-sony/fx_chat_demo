@@ -1,0 +1,83 @@
+{
+    "id": "c0833d14-813f-48cc-8131-c5dd0a87991e",
+    "filename": "PeterMatthewBauer_YouAlwaysLookForSomeoneLost_RAW_02_04",
+    "instrument": "toms",
+    "genre": "Singer/Songwriter",
+    "fname": "PeterMatthewBauer_YouAlwaysLookForSomeoneLost",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.2, 'feedback': 0.01, 'mix_ratio': 0.3}}, {'name': 'reverb', 'params': {'room_size': 0.45, 'damping': 0.3, 'width': 0.55, 'mix_ratio': 0.8}}, {'name': 'limiter', 'params': {'threshold_db': -2.0, 'release_ms': 175.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 4.0, 'low_cutoff_freq': 60.0, 'low_q_factor': 1.5, 'mid_gain_db': 5.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 0.5, 'high_gain_db': 3.0, 'high_cutoff_freq': 3000.0, 'high_q_factor': 2.5}}, {'name': 'stereo_widener', 'params': {'width': 1.1}}, {'name': 'gain', 'params': {'gain_db': 2.0}}, {'name': 'panner', 'params': {'pan': 0.2}}, {'name': 'distortion', 'params': {'drive_db': 6.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio that includes Singer/Songwriter toms. I want to know the mixing style and the audio effect parameters used in the reference audio. Can you help me?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are: gain, distortion, panner, equalizer, stereo_widener, delay, reverb, limiter. Step 2. Create an FX parameter prediction plan: Start with a gentle gain boost to set the level. Apply a light distortion to add warmth and subtle saturation. Use a panner to place the toms slightly in the stereo field. Apply an equalizer to enhance clarity and presence by boosting lows for body, mids for punch, and highs for air. Use a stereo widener to enhance the spatial width. Add a subtle delay for depth and a medium reverb for a natural sense of space. Finally, apply a limiter to ensure a consistent and polished output level.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.2,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.45,
+                        "damping": 0.3,
+                        "width": 0.55,
+                        "mix_ratio": 0.8
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -2.0,
+                        "release_ms": 175.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 4.0,
+                        "low_cutoff_freq": 60.0,
+                        "low_q_factor": 1.5,
+                        "mid_gain_db": 5.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 0.5,
+                        "high_gain_db": 3.0,
+                        "high_cutoff_freq": 3000.0,
+                        "high_q_factor": 2.5
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 2.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.2
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 6.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the Singer/Songwriter toms includes a subtle delay with a short delay time and low feedback to add depth without muddiness. A medium-sized reverb adds natural space. An equalizer boosts low, mid, and high frequencies for clarity and presence. A stereo widener enhances the spatial feel. A panner slightly places the toms in the stereo field, while a light distortion adds character. A gain stage and limiter ensure the final level is polished and consistent."
+        }
+    ]
+}

@@ -1,0 +1,71 @@
+{
+    "id": "2c89f6ec-42c6-4291-8996-b10bf3cd6dd9",
+    "filename": "NightPanther_Fire_RAW_06_05",
+    "instrument": "brass section",
+    "genre": "Pop",
+    "fname": "NightPanther_Fire",
+    "fx_chain": "[{'name': 'reverb', 'params': {'room_size': 0.55, 'damping': 0.45, 'width': 0.3, 'mix_ratio': 0.2}}, {'name': 'delay', 'params': {'delay_seconds': 0.2, 'feedback': 0.25, 'mix_ratio': 0.7}}, {'name': 'gain', 'params': {'gain_db': -1.0}}, {'name': 'limiter', 'params': {'threshold_db': -4.0, 'release_ms': 75.0}}, {'name': 'stereo_widener', 'params': {'width': 1.1}}, {'name': 'equalizer', 'params': {'low_gain_db': 6.0, 'low_cutoff_freq': 90.0, 'low_q_factor': 2.0, 'mid_gain_db': -6.0, 'mid_cutoff_freq': 250.0, 'mid_q_factor': 1.0, 'high_gain_db': 4.0, 'high_cutoff_freq': 7000.0, 'high_q_factor': 3.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with a Pop brass section and I want to understand the mixing style used. Can you provide the audio effect parameters used in this style?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1: From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The typical chain for a Pop brass section would be: equalizer -> reverb -> delay -> stereo_widener -> gain -> limiter. Step 2: Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The EQ should boost low and high frequencies while cutting mids. Reverb should add a subtle sense of space with low mix and moderate room size. Delay should add rhythmic depth with short delay time and moderate feedback. Stereo widener should slightly enhance the stereo image. Gain should reduce the overall level slightly to avoid clipping. Limiter should prevent the final output from exceeding a set level with a moderate release.",
+            "tools": [
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.55,
+                        "damping": 0.45,
+                        "width": 0.3,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.2,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.7
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -1.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -4.0,
+                        "release_ms": 75.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 6.0,
+                        "low_cutoff_freq": 90.0,
+                        "low_q_factor": 2.0,
+                        "mid_gain_db": -6.0,
+                        "mid_cutoff_freq": 250.0,
+                        "mid_q_factor": 1.0,
+                        "high_gain_db": 4.0,
+                        "high_cutoff_freq": 7000.0,
+                        "high_q_factor": 3.0
+                    }
+                }
+            ],
+            "content": "The mixing style for a Pop brass section includes an equalizer boosting low frequencies at 90 Hz and high frequencies at 7000 Hz, while cutting mid frequencies at 250 Hz. A reverb adds subtle space with a small room size and low mix, followed by a delay for rhythmic depth. A stereo widener slightly expands the soundstage. A gain stage reduces overall level slightly, and a limiter prevents clipping with a fast release."
+        }
+    ]
+}

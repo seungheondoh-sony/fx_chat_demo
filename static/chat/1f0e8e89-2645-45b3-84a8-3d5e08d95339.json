@@ -1,0 +1,80 @@
+{
+    "id": "1f0e8e89-2645-45b3-84a8-3d5e08d95339",
+    "filename": "MatthewEntwistle_DontYouEver_RAW_07_01",
+    "instrument": "male singer",
+    "genre": "Jazz",
+    "fname": "MatthewEntwistle_DontYouEver",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': 8.0, 'low_cutoff_freq': 60.0, 'low_q_factor': 4.6, 'mid_gain_db': 2.0, 'mid_cutoff_freq': 1000.0, 'mid_q_factor': 1.1, 'high_gain_db': -14.0, 'high_cutoff_freq': 20000.0, 'high_q_factor': 3.1}}, {'name': 'distortion', 'params': {'drive_db': 2.0}}, {'name': 'reverb', 'params': {'room_size': 0.85, 'damping': 0.1, 'width': 0.05, 'mix_ratio': 0.3}}, {'name': 'compressor', 'params': {'threshold_db': -15.0, 'ratio': 3.5, 'attack_ms': 45.0, 'release_ms': 350.0}}, {'name': 'gain', 'params': {'gain_db': 10.0}}, {'name': 'limiter', 'params': {'threshold_db': -4.0, 'release_ms': 950.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.1, 'feedback': 0.25, 'mix_ratio': 0.7}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file of a Jazz male singer and want to know the mixing style. Can you provide the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the typical plugin chain for a Jazz male singer includes: gain for level setting, equalizer for tonal shaping, distortion for warmth, compressor for dynamic control, reverb for depth, delay for space, and limiter for final level control. Step 2. The FX parameter prediction plan involves boosting low frequencies and midrange while cutting highs in the equalizer, applying subtle distortion to add warmth, setting the compressor with a moderate threshold and ratio for dynamic smoothing, using reverb with a medium room size and low mix ratio for natural depth, adding a short delay with low feedback for subtle space, and using a limiter just before the final output to avoid clipping without aggressive compression.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 8.0,
+                        "low_cutoff_freq": 60.0,
+                        "low_q_factor": 4.6,
+                        "mid_gain_db": 2.0,
+                        "mid_cutoff_freq": 1000.0,
+                        "mid_q_factor": 1.1,
+                        "high_gain_db": -14.0,
+                        "high_cutoff_freq": 20000.0,
+                        "high_q_factor": 3.1
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 2.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.85,
+                        "damping": 0.1,
+                        "width": 0.05,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -15.0,
+                        "ratio": 3.5,
+                        "attack_ms": 45.0,
+                        "release_ms": 350.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 10.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -4.0,
+                        "release_ms": 950.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.1,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.7
+                    }
+                }
+            ],
+            "content": "The plugin chain includes an equalizer to enhance low frequencies and midrange while cutting high frequencies, a light distortion for warmth, a reverb with a medium room size for depth, a compressor to control dynamics, a gain boost for level, a limiter to prevent clipping, and a subtle delay for space. This setup is typical for a Jazz male vocal mix."
+        }
+    ]
+}

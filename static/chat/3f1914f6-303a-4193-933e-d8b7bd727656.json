@@ -1,0 +1,49 @@
+{
+    "id": "3f1914f6-303a-4193-933e-d8b7bd727656",
+    "filename": "MusicDelta_FunkJazz_RAW_03_01",
+    "instrument": "electric piano",
+    "genre": "Jazz",
+    "fname": "MusicDelta_FunkJazz",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.06, 'feedback': 0.25, 'mix_ratio': 0.5}}, {'name': 'equalizer', 'params': {'low_gain_db': 5.0, 'low_cutoff_freq': 100.0, 'low_q_factor': 3.0, 'mid_gain_db': -3.0, 'mid_cutoff_freq': 1000.0, 'mid_q_factor': 2.0, 'high_gain_db': 1.0, 'high_cutoff_freq': 5000.0, 'high_q_factor': 1.5}}, {'name': 'stereo_widener', 'params': {'width': 1.4}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Jazz electric piano. Can you tell me the mixing style and the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. Based on the reference audio and the previous tool-based response, the typical VST effect chain for a Jazz electric piano mix includes: Gain (volume control), Equalizer (tone shaping), Distortion (subtle saturation), Delay (depth and echo), Reverb (space and ambiance), Stereo Widener (spatial width), and Limiter (final level control). Step 2. For parameter prediction: Gain will be adjusted to set the optimal input level. The Equalizer will boost low frequencies for warmth, slightly cut mids for clarity, and add a subtle high-end boost for air. Distortion will be applied with a low drive for harmonic richness. Delay will use a short time with moderate feedback and mix for a natural echo. Reverb will have a medium room size with low damping and a balanced mix for a smooth sense of space. The Stereo Widener will enhance the width without overprocessing. Finally, the Limiter will set a ceiling to prevent clipping while preserving dynamics.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.06,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.5
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 5.0,
+                        "low_cutoff_freq": 100.0,
+                        "low_q_factor": 3.0,
+                        "mid_gain_db": -3.0,
+                        "mid_cutoff_freq": 1000.0,
+                        "mid_q_factor": 2.0,
+                        "high_gain_db": 1.0,
+                        "high_cutoff_freq": 5000.0,
+                        "high_q_factor": 1.5
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                }
+            ],
+            "content": "The mixing style enhances the Jazz electric piano with a subtle delay to add depth, an equalizer to shape the tone with boosted lows, slightly reduced mids, and a gentle high-end lift, and a stereo widener to create a wider spatial image."
+        }
+    ]
+}

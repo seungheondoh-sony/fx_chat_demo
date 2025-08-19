@@ -1,0 +1,70 @@
+{
+    "id": "930ed930-410c-49b7-8ca8-9e937ef84afd",
+    "filename": "StrandOfOaks_Spacestation_RAW_03_04",
+    "instrument": "kick drum",
+    "genre": "Pop",
+    "fname": "StrandOfOaks_Spacestation",
+    "fx_chain": "[{'name': 'panner', 'params': {'pan': 0.5}}, {'name': 'reverb', 'params': {'room_size': 0.05, 'damping': 0.25, 'width': 0.55, 'mix_ratio': 0.4}}, {'name': 'equalizer', 'params': {'low_gain_db': -18.0, 'low_cutoff_freq': 40.0, 'low_q_factor': 4.1, 'mid_gain_db': -4.0, 'mid_cutoff_freq': 2750.0, 'mid_q_factor': 2.1, 'high_gain_db': -20.0, 'high_cutoff_freq': 4000.0, 'high_q_factor': 3.6}}, {'name': 'gain', 'params': {'gain_db': -16.0}}, {'name': 'distortion', 'params': {'drive_db': 12.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.25, 'feedback': 0.01, 'mix_ratio': 0.8}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio that contains Pop kick drum sounds, and I want to know the mixing style of the reference. Can you provide the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are: gain, distortion, equalizer, panner, delay, reverb. Step 2. The FX parameter prediction plan is: increase gain for consistent volume, apply low distortion for harmonic richness, use the equalizer to shape frequency balance, pan the sound for stereo positioning, add a short delay for rhythmic depth, and apply reverb for subtle spatialization.",
+            "tools": [
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.5
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.05,
+                        "damping": 0.25,
+                        "width": 0.55,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -18.0,
+                        "low_cutoff_freq": 40.0,
+                        "low_q_factor": 4.1,
+                        "mid_gain_db": -4.0,
+                        "mid_cutoff_freq": 2750.0,
+                        "mid_q_factor": 2.1,
+                        "high_gain_db": -20.0,
+                        "high_cutoff_freq": 4000.0,
+                        "high_q_factor": 3.6
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -16.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 12.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.25,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.8
+                    }
+                }
+            ],
+            "content": "The plugin chain includes a panner for center alignment, a reverb with a small room size for subtle ambience, an equalizer to cut low and high frequencies for clarity, a gain stage for volume control, a distortion for mild saturation, and a short delay for subtle rhythmic depth. This setup suits a clean, punchy Pop kick drum mix."
+        }
+    ]
+}

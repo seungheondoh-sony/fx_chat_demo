@@ -1,0 +1,47 @@
+{
+    "id": "7beb105d-8c01-423b-b339-565b7e136bf2",
+    "filename": "HopAlong_SisterCities_RAW_04_11",
+    "instrument": "toms",
+    "genre": "Rock",
+    "fname": "HopAlong_SisterCities",
+    "fx_chain": "[{'name': 'reverb', 'params': {'room_size': 0.25, 'damping': 0.85, 'width': 0.25, 'mix_ratio': 0.8}}, {'name': 'delay', 'params': {'delay_seconds': 0.15, 'feedback': 0.01, 'mix_ratio': 0.3}}, {'name': 'compressor', 'params': {'threshold_db': -20.0, 'ratio': 1.5, 'attack_ms': 215.0, 'release_ms': 450.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock toms and I want to know the mixing style of it. Can you tell me what audio effects and parameters were used?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The typical mixing chain for Rock toms would likely include gain for level control, compression to manage dynamics, EQ for tonal shaping, reverb to add space, and possibly delay for rhythmic enhancement. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Start with gain to set the optimal input level, followed by compression with a low threshold and moderate ratio to tame transients. Apply EQ to boost low-mid frequencies for body and cut harsh highs if needed. Add reverb with a small room size and high damping for natural decay. Finally, use a short delay with low feedback to create subtle rhythmic echoes.",
+            "tools": [
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.25,
+                        "damping": 0.85,
+                        "width": 0.25,
+                        "mix_ratio": 0.8
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.15,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "ratio": 1.5,
+                        "attack_ms": 215.0,
+                        "release_ms": 450.0
+                    }
+                }
+            ],
+            "content": "The mixing style uses a compressor to control dynamics with a threshold of -20 dB, a ratio of 1.5, and moderate attack/release times. A reverb with a small room size and high damping adds subtle depth, while a short delay with low feedback enhances the rhythmic feel."
+        }
+    ]
+}

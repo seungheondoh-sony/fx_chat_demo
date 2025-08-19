@@ -1,0 +1,51 @@
+{
+    "id": "ef04532d-f703-4ff8-9042-9331517a665f",
+    "filename": "Auctioneer_OurFutureFaces_RAW_07_02",
+    "instrument": "vibraphone",
+    "genre": "Singer/Songwriter",
+    "fname": "Auctioneer_OurFutureFaces",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -5.0, 'ratio': 6.0, 'attack_ms': 100.0, 'release_ms': 300.0}}, {'name': 'limiter', 'params': {'threshold_db': -6.0, 'release_ms': 150.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 2.0, 'low_cutoff_freq': 60.0, 'low_q_factor': 5.1, 'mid_gain_db': 6.0, 'mid_cutoff_freq': 250.0, 'mid_q_factor': 2.1, 'high_gain_db': -4.0, 'high_cutoff_freq': 14000.0, 'high_q_factor': 5.6}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio that includes Singer/Songwriter vibraphone sounds. I want to know the mixing style of this audio. Can you provide the audio effect parameters used?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the effect chain is identified as compressor -> equalizer -> limiter. These effects are arranged to first control dynamics, then shape the frequency response, and finally ensure the output stays within safe levels. Step 2. The FX parameter prediction plan is as follows: for the compressor, set a moderate threshold to reduce dynamic range, use a high ratio for stronger compression, and adjust attack and release for smooth transitions; for the equalizer, boost low and mid frequencies to enhance warmth and presence, and cut high frequencies to reduce harshness; for the limiter, set a threshold just below 0 dBFS to prevent clipping and adjust release to allow natural transients.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -5.0,
+                        "ratio": 6.0,
+                        "attack_ms": 100.0,
+                        "release_ms": 300.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -6.0,
+                        "release_ms": 150.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 2.0,
+                        "low_cutoff_freq": 60.0,
+                        "low_q_factor": 5.1,
+                        "mid_gain_db": 6.0,
+                        "mid_cutoff_freq": 250.0,
+                        "mid_q_factor": 2.1,
+                        "high_gain_db": -4.0,
+                        "high_cutoff_freq": 14000.0,
+                        "high_q_factor": 5.6
+                    }
+                }
+            ],
+            "content": "The mixing style for the reference audio uses a compressor to control dynamics, followed by an equalizer to enhance low and mid frequencies while reducing high frequencies, and finally a limiter to prevent clipping. The compressor has a threshold of -5 dB, ratio of 6:1, 100 ms attack, and 300 ms release. The equalizer boosts low frequencies at 60 Hz with a Q of 5.1, mid frequencies at 250 Hz with a Q of 2.1, and cuts high frequencies at 14,000 Hz with a Q of 5.6. The limiter is set to -6 dB with a 150 ms release."
+        }
+    ]
+}

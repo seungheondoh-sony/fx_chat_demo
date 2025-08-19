@@ -1,0 +1,60 @@
+{
+    "id": "4572714a-f825-4c10-90bd-b377962c3e77",
+    "filename": "Creepoid_OldTree_RAW_10_03",
+    "instrument": "shaker",
+    "genre": "Rock",
+    "fname": "Creepoid_OldTree",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 3.0}}, {'name': 'reverb', 'params': {'room_size': 0.35, 'damping': 0.45, 'width': 0.35, 'mix_ratio': 1.0}}, {'name': 'limiter', 'params': {'threshold_db': -2.0, 'release_ms': 150.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.17, 'feedback': 0.25, 'mix_ratio': 0.3}}, {'name': 'compressor', 'params': {'threshold_db': -14.0, 'ratio': 3.0, 'attack_ms': 29.0, 'release_ms': 100.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock shaker sounds, and I want to know the mixing style used for it. Can you provide the audio effect parameters used in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The effects used are compressor, distortion, delay, reverb, and limiter. The order is compressor first to control dynamics, followed by distortion to add harmonic content, then delay for depth, reverb for ambience, and limiter to control the final output level. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The compressor should have a moderate threshold and ratio with fast attack and medium release. The distortion should use a low to moderate drive to add subtle grit. The delay should have a short time and low feedback for a subtle echo effect. The reverb should use a small room size with moderate damping and width for a natural ambience. The limiter should have a ceiling just below 0 dB with a medium release to prevent clipping while preserving dynamics.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 3.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.35,
+                        "damping": 0.45,
+                        "width": 0.35,
+                        "mix_ratio": 1.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -2.0,
+                        "release_ms": 150.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.17,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -14.0,
+                        "ratio": 3.0,
+                        "attack_ms": 29.0,
+                        "release_ms": 100.0
+                    }
+                }
+            ],
+            "content": "The mixing chain for the Rock shaker sound includes a compressor first to control dynamics, followed by a subtle distortion to add grit. A short delay is added for depth, and a reverb with a small room size for a natural ambience. Finally, a limiter ensures the track stays within the desired loudness range. All parameters are set to achieve a balanced and full-bodied mix."
+        }
+    ]
+}

@@ -1,0 +1,63 @@
+{
+    "id": "004fa7cb-78c8-4bc0-a319-9e2a0664ad82",
+    "filename": "HeladoNegro_MitadDelMundo_RAW_10_03",
+    "instrument": "tack piano",
+    "genre": "Pop",
+    "fname": "HeladoNegro_MitadDelMundo",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': 1.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.15, 'feedback': 0.01, 'mix_ratio': 0.5}}, {'name': 'stereo_widener', 'params': {'width': 1.2}}, {'name': 'panner', 'params': {'pan': -0.2}}, {'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.3, 'width': 0.45, 'mix_ratio': 0.3}}, {'name': 'limiter', 'params': {'threshold_db': -4.0, 'release_ms': 50.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Pop tack piano sounds and I want to know the mixing style used. Can you help me find the audio effect parameters of the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the effect chain includes gain, delay, stereo_widener, panner, reverb, and limiter. The order suggests level adjustment, time-based depth, spatial widening, stereo positioning, ambient space, and final level control. Step 2. The FX parameter prediction plan will focus on increasing gain for clarity, using a short delay with low feedback for depth, widening the stereo image moderately, panning left for placement, applying a small room reverb with low mix for ambience, and setting a limiter to control peaks without over-compression.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 1.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.15,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.5
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.2
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.3,
+                        "width": 0.45,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -4.0,
+                        "release_ms": 50.0
+                    }
+                }
+            ],
+            "content": "The mixing chain for the Pop tack piano uses a gain stage for level adjustment, followed by a subtle delay for slight time-based depth. A stereo widener increases the spatial width, and a panner shifts the piano slightly to the left. A small room reverb adds natural ambience without overwhelming the sound, and a limiter ensures the final output remains clean and consistent."
+        }
+    ]
+}

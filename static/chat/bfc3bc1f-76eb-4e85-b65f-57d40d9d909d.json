@@ -1,0 +1,83 @@
+{
+    "id": "bfc3bc1f-76eb-4e85-b65f-57d40d9d909d",
+    "filename": "StrandOfOaks_Spacestation_RAW_03_04",
+    "instrument": "kick drum",
+    "genre": "Pop",
+    "fname": "StrandOfOaks_Spacestation",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -5.0, 'ratio': 5.5, 'attack_ms': 295.0, 'release_ms': 500.0}}, {'name': 'distortion', 'params': {'drive_db': 18.0}}, {'name': 'panner', 'params': {'pan': 1.0}}, {'name': 'gain', 'params': {'gain_db': -6.0}}, {'name': 'limiter', 'params': {'threshold_db': -9.0, 'release_ms': 350.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -10.0, 'low_cutoff_freq': 280.0, 'low_q_factor': 4.6, 'mid_gain_db': 16.0, 'mid_cutoff_freq': 2000.0, 'mid_q_factor': 4.6, 'high_gain_db': -18.0, 'high_cutoff_freq': 8000.0, 'high_q_factor': 3.6}}, {'name': 'stereo_widener', 'params': {'width': 1.1}}, {'name': 'delay', 'params': {'delay_seconds': 0.15, 'feedback': 0.25, 'mix_ratio': 0.6}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Pop kick drum sound and I want to understand the mixing style. Can you help me by providing the audio effect parameters used in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain: compressor, distortion, panner, gain, equalizer, stereo widener, delay, and limiter. Step 2. Create an FX parameter prediction plan: Start with the compressor to control dynamic range, using a medium threshold and high ratio for punch. Apply distortion to add harmonic content with moderate drive. Use the panner to position the kick in the stereo field. Adjust gain to balance the volume. Apply the equalizer to shape the tone by cutting low frequencies, boosting mids for presence, and cutting highs for clarity. Use the stereo widener subtly to enhance width. Add a short delay with low feedback for depth. Finally, use the limiter to control the peak level and ensure consistency.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -5.0,
+                        "ratio": 5.5,
+                        "attack_ms": 295.0,
+                        "release_ms": 500.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 18.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 1.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -6.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -9.0,
+                        "release_ms": 350.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -10.0,
+                        "low_cutoff_freq": 280.0,
+                        "low_q_factor": 4.6,
+                        "mid_gain_db": 16.0,
+                        "mid_cutoff_freq": 2000.0,
+                        "mid_q_factor": 4.6,
+                        "high_gain_db": -18.0,
+                        "high_cutoff_freq": 8000.0,
+                        "high_q_factor": 3.6
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.15,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.6
+                    }
+                }
+            ],
+            "content": "The reference audio uses the following plugin chain in order: compressor, distortion, panner, gain, equalizer, stereo widener, delay, and limiter. The compressor controls dynamics with a threshold of -5 dB and a ratio of 5.5. Distortion adds 18 dB of drive for warmth. The signal is panned fully right, and gain is reduced by 6 dB for balance. The equalizer cuts lows at 280 Hz, boosts mids at 2000 Hz, and cuts highs at 8000 Hz. A subtle stereo widener and short delay add spatial depth, while the limiter ensures the signal stays under -9 dB."
+        }
+    ]
+}

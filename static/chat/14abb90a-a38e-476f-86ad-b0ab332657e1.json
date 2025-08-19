@@ -1,0 +1,57 @@
+{
+    "id": "14abb90a-a38e-476f-86ad-b0ab332657e1",
+    "filename": "Snowmine_Curfews_RAW_08_01",
+    "instrument": "clean electric guitar",
+    "genre": "Pop",
+    "fname": "Snowmine_Curfews",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.15, 'feedback': 0.25, 'mix_ratio': 0.2}}, {'name': 'panner', 'params': {'pan': 0.3}}, {'name': 'limiter', 'params': {'threshold_db': -6.0, 'release_ms': 225.0}}, {'name': 'compressor', 'params': {'threshold_db': -18.0, 'ratio': 2.5, 'attack_ms': 7.0, 'release_ms': 100.0}}, {'name': 'gain', 'params': {'gain_db': 3.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Pop clean electric guitar track and I want to know the mixing style. Can you provide the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the identified category and order of audio effects in the chain are: gain, compressor, delay, panner, limiter. Step 2. Create an FX parameter prediction plan by starting with a moderate gain boost to set the signal level, apply compression to control dynamics with a low threshold and moderate ratio, use a short delay to add subtle space, pan the signal slightly to the right for stereo placement, and apply a limiter to prevent clipping and maintain loudness.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.15,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.3
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -6.0,
+                        "release_ms": 225.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -18.0,
+                        "ratio": 2.5,
+                        "attack_ms": 7.0,
+                        "release_ms": 100.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 3.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the Pop clean electric guitar includes a gain boost of 3.0 dB, followed by compression with a threshold of -18 dB, ratio of 2.5:1, and fast attack/release. A slight delay (150 ms, 25% feedback, 20% mix) adds space, the signal is panned 30% to the right, and a limiter at -6 dB ensures consistent loudness."
+        }
+    ]
+}

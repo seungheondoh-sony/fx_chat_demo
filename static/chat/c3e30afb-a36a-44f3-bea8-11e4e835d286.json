@@ -1,0 +1,71 @@
+{
+    "id": "c3e30afb-a36a-44f3-bea8-11e4e835d286",
+    "filename": "Meaxic_YouListen_RAW_07_02",
+    "instrument": "kick drum",
+    "genre": "Rock",
+    "fname": "Meaxic_YouListen",
+    "fx_chain": "[{'name': 'reverb', 'params': {'room_size': 0.45, 'damping': 0.45, 'width': 0.35, 'mix_ratio': 1.0}}, {'name': 'distortion', 'params': {'drive_db': 3.0}}, {'name': 'stereo_widener', 'params': {'width': 1.4}}, {'name': 'equalizer', 'params': {'low_gain_db': -4.0, 'low_cutoff_freq': 120.0, 'low_q_factor': 1.0, 'mid_gain_db': 3.0, 'mid_cutoff_freq': 1000.0, 'mid_q_factor': 3.0, 'high_gain_db': -4.0, 'high_cutoff_freq': 7500.0, 'high_q_factor': 1.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.15, 'feedback': 0.25, 'mix_ratio': 0.4}}, {'name': 'limiter', 'params': {'threshold_db': -2.0, 'release_ms': 275.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock kick drum sounds and want to understand its mixing style. Can you provide the audio effect parameters used in the mix?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The Rock kick drum processing starts with reverb to add subtle spatial depth, followed by distortion for punch, stereo widening to enhance the soundstage, equalization to shape the tonal balance, delay for rhythmic echo, and limiter for final loudness control. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Reverb should use a small room size and moderate damping to avoid excessive tail. Distortion should have a moderate drive level to add harmonic content without over-saturation. Stereo widener should be set to a value slightly above 1.0 to enhance width. Equalizer should cut low frequencies below the fundamental, boost the punchy mid-range, and cut high frequencies to reduce harshness. Delay should use a short time and low feedback for subtle echoes. Limiter should have a threshold just below 0 dB and a medium release to prevent pumping.",
+            "tools": [
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.45,
+                        "damping": 0.45,
+                        "width": 0.35,
+                        "mix_ratio": 1.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 3.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -4.0,
+                        "low_cutoff_freq": 120.0,
+                        "low_q_factor": 1.0,
+                        "mid_gain_db": 3.0,
+                        "mid_cutoff_freq": 1000.0,
+                        "mid_q_factor": 3.0,
+                        "high_gain_db": -4.0,
+                        "high_cutoff_freq": 7500.0,
+                        "high_q_factor": 1.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.15,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -2.0,
+                        "release_ms": 275.0
+                    }
+                }
+            ],
+            "content": "The plugin chain for the Rock kick drum includes the following effects in this order: 1. Reverb with a small room size (0.45) and moderate damping (0.45), creating subtle spatial depth. 2. Distortion adds 3 dB of drive for punch. 3. Stereo widener increases width to 1.4 for a broader soundstage. 4. Equalizer cuts low frequencies below 120 Hz by 4 dB, boosts mid-range at 1000 Hz by 3 dB, and cuts high frequencies above 7500 Hz by 4 dB. 5. Delay with 0.15 seconds delay time and 25% feedback for a short echo. 6. Limiter at -2 dB threshold with 275 ms release for final loudness control."
+        }
+    ]
+}

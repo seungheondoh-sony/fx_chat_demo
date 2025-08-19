@@ -1,0 +1,42 @@
+{
+    "id": "14893fd5-e269-4a80-8b00-500c3d38b856",
+    "filename": "SlowGhost_FirstSnow_RAW_03_01",
+    "instrument": "electric piano",
+    "genre": "Jazz",
+    "fname": "SlowGhost_FirstSnow",
+    "fx_chain": "[{'name': 'reverb', 'params': {'room_size': 0.8, 'damping': 0.2, 'width': 0.65, 'mix_ratio': 1.0}}, {'name': 'stereo_widener', 'params': {'width': 0.1}}, {'name': 'distortion', 'params': {'drive_db': 10.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with a Jazz electric piano sound, and I want to know how to mix it. Can you tell me the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The effects used are distortion, reverb, and stereo widener. The order is: distortion first, followed by reverb, and stereo widener at the end. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For distortion, use a moderate drive to add warmth without over-saturation. For reverb, set a medium room size and low damping to simulate a natural acoustic space, with a balanced mix ratio to blend the wet signal. For the stereo widener, apply a subtle width enhancement to widen the stereo image slightly without affecting the original character.",
+            "tools": [
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.8,
+                        "damping": 0.2,
+                        "width": 0.65,
+                        "mix_ratio": 1.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.1
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 10.0
+                    }
+                }
+            ],
+            "content": "The suggested effect chain for your Jazz electric piano includes reverb with a medium room size and low damping for natural decay, a subtle stereo widener to enhance the stereo image, and light distortion for added warmth. The order is: distortion first, followed by reverb, and stereo widener at the end."
+        }
+    ]
+}

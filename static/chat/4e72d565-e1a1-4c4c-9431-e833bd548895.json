@@ -1,0 +1,77 @@
+{
+    "id": "4e72d565-e1a1-4c4c-9431-e833bd548895",
+    "filename": "Grants_PunchDrunk_RAW_03_01",
+    "instrument": "male rapper",
+    "genre": "Rap",
+    "fname": "Grants_PunchDrunk",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 5.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 6.0, 'low_cutoff_freq': 120.0, 'low_q_factor': 1.5, 'mid_gain_db': -1.0, 'mid_cutoff_freq': 1000.0, 'mid_q_factor': 2.0, 'high_gain_db': -2.0, 'high_cutoff_freq': 6500.0, 'high_q_factor': 0.5}}, {'name': 'reverb', 'params': {'room_size': 0.4, 'damping': 0.45, 'width': 0.45, 'mix_ratio': 0.7}}, {'name': 'panner', 'params': {'pan': -0.6}}, {'name': 'gain', 'params': {'gain_db': -5.0}}, {'name': 'compressor', 'params': {'threshold_db': -13.0, 'ratio': 1.5, 'attack_ms': 26.0, 'release_ms': 100.0}}, {'name': 'stereo_widener', 'params': {'width': 1.2}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a rap track with a male rapper. I want to know the mixing style used and the audio effect parameters similar to it. Can you help me with the plugin chain and settings?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The effects are ordered as follows: distortion, equalizer, reverb, panner, gain, compressor, stereo widener. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Distortion adds a subtle amount of warmth and harmonic content. Equalizer boosts low frequencies for body, slightly cuts mid frequencies for clarity, and slightly reduces high frequencies to avoid harshness. Reverb is set to a small room size with moderate damping and width to add a touch of space. Panner places the voice slightly to the left in the stereo field. Gain reduces the overall level to make room for other elements. Compressor controls the dynamic range with a moderate threshold and ratio, fast attack, and a medium release. Stereo widener slightly enhances the stereo width for a more open sound.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 5.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 6.0,
+                        "low_cutoff_freq": 120.0,
+                        "low_q_factor": 1.5,
+                        "mid_gain_db": -1.0,
+                        "mid_cutoff_freq": 1000.0,
+                        "mid_q_factor": 2.0,
+                        "high_gain_db": -2.0,
+                        "high_cutoff_freq": 6500.0,
+                        "high_q_factor": 0.5
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.4,
+                        "damping": 0.45,
+                        "width": 0.45,
+                        "mix_ratio": 0.7
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.6
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -5.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -13.0,
+                        "ratio": 1.5,
+                        "attack_ms": 26.0,
+                        "release_ms": 100.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                }
+            ],
+            "content": "The mixing style is tailored for a rap track with a male rapper. The chain starts with a subtle distortion for warmth, followed by an equalizer to boost low frequencies and cut mid and high ranges for clarity. A short reverb adds space without muddying the track. The panner places the voice slightly left. A gain stage reduces the overall level, followed by a compressor to control dynamics. Finally, a stereo widener enhances the spatial image."
+        }
+    ]
+}

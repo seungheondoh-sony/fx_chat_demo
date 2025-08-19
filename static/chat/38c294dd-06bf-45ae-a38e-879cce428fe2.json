@@ -1,0 +1,48 @@
+{
+    "id": "38c294dd-06bf-45ae-a38e-879cce428fe2",
+    "filename": "TablaBreakbeatScience_MiloVsMongo_RAW_09_02",
+    "instrument": "tabla",
+    "genre": "Electronic/Fusion",
+    "fname": "TablaBreakbeatScience_MiloVsMongo",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 4.0}}, {'name': 'stereo_widener', 'params': {'width': 1.4}}, {'name': 'reverb', 'params': {'room_size': 0.65, 'damping': 0.45, 'width': 0.45, 'mix_ratio': 0.3}}, {'name': 'panner', 'params': {'pan': -0.9}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with Electronic/Fusion tabla sounds. Can you help me understand the mixing style and provide the audio effect parameters used in this track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The effect order is: gain, equalizer, distortion, panner, stereo_widener, reverb, delay, compressor, limiter. Step 2. Create an FX parameter prediction plan. The gain will be used to set a consistent input level. The equalizer will shape the frequency response, boosting lows and highs for clarity. Distortion will add subtle warmth, followed by panning to place the sound in the stereo field. The stereo widener will enhance spatial depth. Reverb will add a sense of space with a balanced mix ratio. Delay will introduce subtle echoes. The compressor will control dynamics with a moderate threshold and fast attack. Finally, the limiter will ensure the output does not clip and maintains a consistent level.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 4.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.65,
+                        "damping": 0.45,
+                        "width": 0.45,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.9
+                    }
+                }
+            ],
+            "content": "The mixing style uses a subtle distortion to add warmth, a stereo widener for spatial depth, a medium-sized reverb with damping to blend the tabla in the mix, and a panner to place the sound in the left stereo field."
+        }
+    ]
+}

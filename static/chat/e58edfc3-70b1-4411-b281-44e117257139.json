@@ -1,0 +1,70 @@
+{
+    "id": "e58edfc3-70b1-4411-b281-44e117257139",
+    "filename": "PatternIsMovement_SaveMe_RAW_08_02",
+    "instrument": "electronic organ",
+    "genre": "Electronic/Fusion",
+    "fname": "PatternIsMovement_SaveMe",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -25.0, 'ratio': 6.0, 'attack_ms': 120.0, 'release_ms': 500.0}}, {'name': 'distortion', 'params': {'drive_db': 8.0}}, {'name': 'gain', 'params': {'gain_db': -6.0}}, {'name': 'stereo_widener', 'params': {'width': 0.6}}, {'name': 'equalizer', 'params': {'low_gain_db': 12.0, 'low_cutoff_freq': 100.0, 'low_q_factor': 5.1, 'mid_gain_db': 20.0, 'mid_cutoff_freq': 5750.0, 'mid_q_factor': 2.1, 'high_gain_db': -4.0, 'high_cutoff_freq': 7000.0, 'high_q_factor': 2.1}}, {'name': 'delay', 'params': {'delay_seconds': 0.35, 'feedback': 0.01, 'mix_ratio': 0.1}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with electronic and fusion electronic organ sounds. Can you tell me the mixing style and the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1: From the reference audio, the effects used in the chain are compressor, distortion, gain, stereo_widener, equalizer, and delay. The order ensures dynamic control, harmonic enhancement, volume normalization, spatial width, frequency shaping, and minimal depth. Step 2: For the FX parameter prediction plan, start with a compressor to tame the dynamic range with a low threshold and high ratio for control. Apply subtle distortion with a moderate drive to add warmth. Use a gain stage to balance the signal level. Engage a stereo widener to enhance the spatial image. Shape the tone with an equalizer by boosting low and mid frequencies and cutting highs to reduce harshness. Finally, use a short delay with low feedback and mix to add minimal depth without overwhelming the mix.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -25.0,
+                        "ratio": 6.0,
+                        "attack_ms": 120.0,
+                        "release_ms": 500.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 8.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -6.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.6
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 12.0,
+                        "low_cutoff_freq": 100.0,
+                        "low_q_factor": 5.1,
+                        "mid_gain_db": 20.0,
+                        "mid_cutoff_freq": 5750.0,
+                        "mid_q_factor": 2.1,
+                        "high_gain_db": -4.0,
+                        "high_cutoff_freq": 7000.0,
+                        "high_q_factor": 2.1
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.35,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.1
+                    }
+                }
+            ],
+            "content": "The mixing style emphasizes warm, punchy, and spatial electronic organ tones. The chain starts with compression to control dynamics, followed by subtle distortion for warmth, gain adjustment for volume balance, stereo widening for width, an equalizer to boost lows and mids while taming harsh highs, and a minimal delay for subtle depth."
+        }
+    ]
+}

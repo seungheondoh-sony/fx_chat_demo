@@ -1,0 +1,56 @@
+{
+    "id": "93a71892-3f14-4fee-83d0-b8727c0171bd",
+    "filename": "EthanHein_GirlOnABridge_RAW_04_01",
+    "instrument": "string section",
+    "genre": "Electronic/Fusion",
+    "fname": "EthanHein_GirlOnABridge",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.15, 'feedback': 0.25, 'mix_ratio': 0.5}}, {'name': 'equalizer', 'params': {'low_gain_db': -14.0, 'low_cutoff_freq': 220.0, 'low_q_factor': 1.1, 'mid_gain_db': -4.0, 'mid_cutoff_freq': 1500.0, 'mid_q_factor': 3.6, 'high_gain_db': -4.0, 'high_cutoff_freq': 13000.0, 'high_q_factor': 2.1}}, {'name': 'limiter', 'params': {'threshold_db': -5.0, 'release_ms': 650.0}}, {'name': 'gain', 'params': {'gain_db': 10.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Electronic/Fusion string section sounds, and I want to know the mixing style of it. Can you provide the audio effect parameters used in the reference audio?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are: gain, equalizer, delay, limiter. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.15,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.5
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -14.0,
+                        "low_cutoff_freq": 220.0,
+                        "low_q_factor": 1.1,
+                        "mid_gain_db": -4.0,
+                        "mid_cutoff_freq": 1500.0,
+                        "mid_q_factor": 3.6,
+                        "high_gain_db": -4.0,
+                        "high_cutoff_freq": 13000.0,
+                        "high_q_factor": 2.1
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -5.0,
+                        "release_ms": 650.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 10.0
+                    }
+                }
+            ],
+            "content": "The mixing style uses a delay with a short 0.15-second delay time, 25% feedback, and 50% mix to add subtle spatial depth. An equalizer cuts lows at 220Hz (-14dB, Q 1.1), slightly reduces mids at 1500Hz (-4dB, Q 3.6), and highs at 13kHz (-4dB, Q 2.1) to clean up the frequency range. A limiter with -5dB threshold and 650ms release ensures loudness consistency. A 10dB gain boost is applied to increase overall volume."
+        }
+    ]
+}

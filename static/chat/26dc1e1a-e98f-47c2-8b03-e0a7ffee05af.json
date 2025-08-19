@@ -1,0 +1,92 @@
+{
+    "id": "26dc1e1a-e98f-47c2-8b03-e0a7ffee05af",
+    "filename": "Grants_PunchDrunk_RAW_03_01",
+    "instrument": "male rapper",
+    "genre": "Rap",
+    "fname": "Grants_PunchDrunk",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 0.3}}, {'name': 'gain', 'params': {'gain_db': -20.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -12.0, 'low_cutoff_freq': 200.0, 'low_q_factor': 4.1, 'mid_gain_db': 4.0, 'mid_cutoff_freq': 2000.0, 'mid_q_factor': 3.6, 'high_gain_db': 10.0, 'high_cutoff_freq': 11000.0, 'high_q_factor': 5.6}}, {'name': 'panner', 'params': {'pan': 0.6}}, {'name': 'limiter', 'params': {'threshold_db': -3.0, 'release_ms': 100.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.2, 'feedback': 0.01, 'mix_ratio': 0.5}}, {'name': 'compressor', 'params': {'threshold_db': -15.0, 'ratio': 5.0, 'attack_ms': 315.0, 'release_ms': 750.0}}, {'name': 'distortion', 'params': {'drive_db': 10.0}}, {'name': 'reverb', 'params': {'room_size': 0.05, 'damping': 0.3, 'width': 0.6, 'mix_ratio': 0.2}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference rap track and want to understand the mixing style. Can you give me the plugin chain and parameters used for the male rapper vocals?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The plugin chain for the male rapper vocals includes a stereo_widener, gain, equalizer, panner, limiter, delay, compressor, distortion, and reverb. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Start with a stereo_widener to slightly widen the stereo image, use a gain to adjust input level for optimal headroom, apply an equalizer to cut lows for clarity, boost mids for presence, and highs for air. Use a panner to place the vocals in the stereo field, a limiter to catch any final peaks, a subtle delay for depth, a compressor to control dynamics with moderate attack and release, a light distortion to add warmth and character, and a reverb to add a small sense of space with low mix ratio.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.3
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -20.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -12.0,
+                        "low_cutoff_freq": 200.0,
+                        "low_q_factor": 4.1,
+                        "mid_gain_db": 4.0,
+                        "mid_cutoff_freq": 2000.0,
+                        "mid_q_factor": 3.6,
+                        "high_gain_db": 10.0,
+                        "high_cutoff_freq": 11000.0,
+                        "high_q_factor": 5.6
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.6
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -3.0,
+                        "release_ms": 100.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.2,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.5
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -15.0,
+                        "ratio": 5.0,
+                        "attack_ms": 315.0,
+                        "release_ms": 750.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 10.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.05,
+                        "damping": 0.3,
+                        "width": 0.6,
+                        "mix_ratio": 0.2
+                    }
+                }
+            ],
+            "content": "The plugin chain for the male rapper vocals includes a stereo widener to add width, a gain plugin to lower the input level, an equalizer to shape the tone with low-cut, mid-boost, and high-boost, a panner to place the vocals in the stereo field, a limiter to control peaks, a subtle delay for depth, a compressor to even out dynamics, a light distortion for character, and a reverb for a small sense of space. The order ensures clarity and presence while maintaining a tight, professional rap mix."
+        }
+    ]
+}

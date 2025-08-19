@@ -1,0 +1,68 @@
+{
+    "id": "3dc7e7bd-901a-418e-8fa5-cc150f1dc832",
+    "filename": "SweetLights_YouLetMeDown_RAW_06_14",
+    "instrument": "snare drum",
+    "genre": "Pop",
+    "fname": "SweetLights_YouLetMeDown",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 10.0}}, {'name': 'panner', 'params': {'pan': 0.4}}, {'name': 'compressor', 'params': {'threshold_db': -18.0, 'ratio': 1.0, 'attack_ms': 2.0, 'release_ms': 25.0}}, {'name': 'stereo_widener', 'params': {'width': 1.2}}, {'name': 'gain', 'params': {'gain_db': -6.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 2.0, 'low_cutoff_freq': 110.0, 'low_q_factor': 2.0, 'mid_gain_db': 4.0, 'mid_cutoff_freq': 500.0, 'mid_q_factor': 3.0, 'high_gain_db': -6.0, 'high_cutoff_freq': 5000.0, 'high_q_factor': 1.5}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Pop snare drum and I want to know the mixing style used. Can you provide the audio effect parameters applied in the mix?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain: distortion, panner, compressor, stereo_widener, equalizer, and gain. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters: distortion is applied to add subtle saturation, panning is used to place the snare slightly to the right, compression is used to even out dynamics with a soft threshold and fast attack, stereo widening is used to enhance the stereo image, equalization is used to boost low and mid frequencies while attenuating highs for clarity, and gain is adjusted to balance the overall level.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 10.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.4
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -18.0,
+                        "ratio": 1.0,
+                        "attack_ms": 2.0,
+                        "release_ms": 25.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -6.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 2.0,
+                        "low_cutoff_freq": 110.0,
+                        "low_q_factor": 2.0,
+                        "mid_gain_db": 4.0,
+                        "mid_cutoff_freq": 500.0,
+                        "mid_q_factor": 3.0,
+                        "high_gain_db": -6.0,
+                        "high_cutoff_freq": 5000.0,
+                        "high_q_factor": 1.5
+                    }
+                }
+            ],
+            "content": "The mixing style for the Pop snare drum includes the following effects in order: distortion (10.0 dB drive), panning (0.4), compression (threshold -18.0 dB, ratio 1.0, attack 2.0 ms, release 25.0 ms), stereo widening (1.2 width), gain adjustment (-6.0 dB), and equalization with boosted low (2.0 dB at 110 Hz, Q 2.0), mid (4.0 dB at 500 Hz, Q 3.0), and attenuated high frequencies (-6.0 dB at 5000 Hz, Q 1.5)."
+        }
+    ]
+}

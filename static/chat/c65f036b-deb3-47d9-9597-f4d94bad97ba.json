@@ -1,0 +1,67 @@
+{
+    "id": "c65f036b-deb3-47d9-9597-f4d94bad97ba",
+    "filename": "HeladoNegro_MitadDelMundo_RAW_10_03",
+    "instrument": "tack piano",
+    "genre": "Pop",
+    "fname": "HeladoNegro_MitadDelMundo",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': 20.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.2, 'feedback': 0.25, 'mix_ratio': 0.6}}, {'name': 'compressor', 'params': {'threshold_db': -25.0, 'ratio': 1.5, 'attack_ms': 340.0, 'release_ms': 950.0}}, {'name': 'reverb', 'params': {'room_size': 0.8, 'damping': 0.25, 'width': 0.15, 'mix_ratio': 0.7}}, {'name': 'equalizer', 'params': {'low_gain_db': 16.0, 'low_cutoff_freq': 240.0, 'low_q_factor': 0.6, 'mid_gain_db': -18.0, 'mid_cutoff_freq': 3000.0, 'mid_q_factor': 0.1, 'high_gain_db': 2.0, 'high_cutoff_freq': 13000.0, 'high_q_factor': 5.6}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference Pop tack piano track and I want to match its mixing style. Can you provide the audio effect parameters used for it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1: From the reference Pop tack piano track, the identified audio effects in the chain are: gain, delay, compressor, reverb, and equalizer. Step 2: The FX parameter prediction plan will involve increasing volume with a moderate gain, adding subtle delay with low feedback for rhythm, applying compression to control dynamics with a slow attack and long release, adding a sense of space with a medium-sized reverb, and shaping the tone with an equalizer by boosting lows, reducing mids, and slightly enhancing highs.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 20.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.2,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.6
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -25.0,
+                        "ratio": 1.5,
+                        "attack_ms": 340.0,
+                        "release_ms": 950.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.8,
+                        "damping": 0.25,
+                        "width": 0.15,
+                        "mix_ratio": 0.7
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 16.0,
+                        "low_cutoff_freq": 240.0,
+                        "low_q_factor": 0.6,
+                        "mid_gain_db": -18.0,
+                        "mid_cutoff_freq": 3000.0,
+                        "mid_q_factor": 0.1,
+                        "high_gain_db": 2.0,
+                        "high_cutoff_freq": 13000.0,
+                        "high_q_factor": 5.6
+                    }
+                }
+            ],
+            "content": "The mixing style for the Pop tack piano uses the following effects in order: a gain boost of 20 dB, a delay with 0.2 seconds delay time, 25% feedback, and 60% mix ratio, a compressor with a threshold of -25 dB, 1.5 ratio, 340 ms attack, and 950 ms release, a reverb with a room size of 0.8, 25% damping, 15% width, and 70% mix ratio, and an equalizer boosting low frequencies at 240 Hz by 16 dB, cutting mid frequencies at 3000 Hz by 18 dB, and slightly boosting high frequencies at 13000 Hz by 2 dB."
+        }
+    ]
+}

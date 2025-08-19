@@ -1,0 +1,71 @@
+{
+    "id": "9b90961c-8add-46c9-b485-279c6ec762d6",
+    "filename": "HezekiahJones_BorrowedHeart_RAW_07_01",
+    "instrument": "cymbal",
+    "genre": "Singer/Songwriter",
+    "fname": "HezekiahJones_BorrowedHeart",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.18, 'feedback': 0.01, 'mix_ratio': 0.5}}, {'name': 'stereo_widener', 'params': {'width': 1.1}}, {'name': 'limiter', 'params': {'threshold_db': -3.0, 'release_ms': 25.0}}, {'name': 'gain', 'params': {'gain_db': 4.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 1.0, 'low_cutoff_freq': 120.0, 'low_q_factor': 1.0, 'mid_gain_db': -3.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 2.5, 'high_gain_db': -5.0, 'high_cutoff_freq': 3500.0, 'high_q_factor': 1.0}}, {'name': 'compressor', 'params': {'threshold_db': -16.0, 'ratio': 2.0, 'attack_ms': 9.0, 'release_ms': 150.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file of a Singer/Songwriter track, and I want to know the mixing style used, especially for the cymbal sounds. Can you provide me with the audio effect parameters used in the track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The typical mixing order for cymbals would be: gain adjustment, compression, equalization, stereo widening, delay, and limiting.\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For gain, a moderate boost is likely. Compression would have a low ratio and moderate threshold to control dynamics. EQ would cut low-mids and highs slightly while boosting lows. Stereo widening would be subtle. Delay would have a short time and low feedback. Limiting would be set to a moderate threshold with fast release.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.18,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.5
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -3.0,
+                        "release_ms": 25.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 4.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 1.0,
+                        "low_cutoff_freq": 120.0,
+                        "low_q_factor": 1.0,
+                        "mid_gain_db": -3.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 2.5,
+                        "high_gain_db": -5.0,
+                        "high_cutoff_freq": 3500.0,
+                        "high_q_factor": 1.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -16.0,
+                        "ratio": 2.0,
+                        "attack_ms": 9.0,
+                        "release_ms": 150.0
+                    }
+                }
+            ],
+            "content": "The cymbal processing starts with a slight gain boost to raise its level. Then, a compressor gently tames the dynamics. An equalizer cuts some low-mid frequencies and high-end harshness while boosting a bit of low-end warmth. A stereo widener adds subtle spatial width. A short delay adds a hint of time-based depth, and a limiter ensures the track stays within a safe dynamic range."
+        }
+    ]
+}

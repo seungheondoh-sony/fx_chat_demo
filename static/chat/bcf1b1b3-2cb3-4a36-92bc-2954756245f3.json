@@ -1,0 +1,40 @@
+{
+    "id": "bcf1b1b3-2cb3-4a36-92bc-2954756245f3",
+    "filename": "FilthyBird_IdLikeToKnow_RAW_07_01",
+    "instrument": "distorted electric guitar",
+    "genre": "Rock",
+    "fname": "FilthyBird_IdLikeToKnow",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 10.0}}, {'name': 'panner', 'params': {'pan': -0.1}}, {'name': 'limiter', 'params': {'threshold_db': -4.0, 'release_ms': 950.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock distorted electric guitar. Can you tell me the mixing style and suggest some audio effect parameters similar to the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The typical chain for a Rock distorted electric guitar includes: gain, distortion, equalizer, compressor, delay, reverb, panner, stereo_widener, and limiter.\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Gain is used for initial level control, distortion for saturation, equalizer for tonal shaping, compressor for dynamic control, delay for time-based effects, reverb for spatial depth, panner for stereo placement, stereo_widener for width, and limiter for final level control.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 10.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.1
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -4.0,
+                        "release_ms": 950.0
+                    }
+                }
+            ],
+            "content": "The mixing style is typical for Rock guitar, with distortion, panning, and limiting. The distortion adds grit with 10 dB drive, the panner slightly shifts the sound left, and the limiter controls dynamics with a threshold of -4 dB and a release of 950 ms."
+        }
+    ]
+}

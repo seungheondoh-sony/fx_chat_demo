@@ -1,0 +1,43 @@
+{
+    "id": "d164bb34-059d-476a-a8e5-680e406985b0",
+    "filename": "Meaxic_YouListen_RAW_07_02",
+    "instrument": "kick drum",
+    "genre": "Rock",
+    "fname": "Meaxic_YouListen",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.19, 'feedback': 0.25, 'mix_ratio': 0.8}}, {'name': 'equalizer', 'params': {'low_gain_db': -6.0, 'low_cutoff_freq': 60.0, 'low_q_factor': 1.5, 'mid_gain_db': 6.0, 'mid_cutoff_freq': 500.0, 'mid_q_factor': 2.0, 'high_gain_db': 1.0, 'high_cutoff_freq': 3500.0, 'high_q_factor': 2.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with Rock kick drum sounds. Can you help me identify the mixing style and provide the audio effect parameters used in the track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the effects used in the chain are Gain, Distortion, Compressor, Equalizer, Delay, Reverb, and Limiter. Step 2. The parameter prediction plan involves starting with a slight gain boost for presence, adding distortion for warmth, applying compression to control dynamics, using an equalizer to shape the tone, adding a subtle delay for depth, applying reverb for space, and finishing with a limiter to ensure a consistent output level.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.19,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.8
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -6.0,
+                        "low_cutoff_freq": 60.0,
+                        "low_q_factor": 1.5,
+                        "mid_gain_db": 6.0,
+                        "mid_cutoff_freq": 500.0,
+                        "mid_q_factor": 2.0,
+                        "high_gain_db": 1.0,
+                        "high_cutoff_freq": 3500.0,
+                        "high_q_factor": 2.0
+                    }
+                }
+            ],
+            "content": "The mixing style uses a combination of a delay and an equalizer to shape the kick drum. First, an equalizer cuts low frequencies below 60 Hz to reduce muddiness, boosts mid-range around 500 Hz for punch, and slightly boosts high frequencies at 3500 Hz for clarity. Then, a short delay adds depth and space to the sound with 0.19 seconds delay time and 25% feedback."
+        }
+    ]
+}

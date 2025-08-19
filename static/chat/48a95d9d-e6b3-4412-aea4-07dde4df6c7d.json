@@ -1,0 +1,71 @@
+{
+    "id": "48a95d9d-e6b3-4412-aea4-07dde4df6c7d",
+    "filename": "DeadMilkmen_PrisonersCinema_RAW_05_01",
+    "instrument": "shaker",
+    "genre": "Rock",
+    "fname": "DeadMilkmen_PrisonersCinema",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.6, 'feedback': 0.01, 'mix_ratio': 0.6}}, {'name': 'equalizer', 'params': {'low_gain_db': 6.0, 'low_cutoff_freq': 300.0, 'low_q_factor': 3.6, 'mid_gain_db': -10.0, 'mid_cutoff_freq': 2000.0, 'mid_q_factor': 1.6, 'high_gain_db': -6.0, 'high_cutoff_freq': 10000.0, 'high_q_factor': 0.6}}, {'name': 'compressor', 'params': {'threshold_db': -10.0, 'ratio': 1.5, 'attack_ms': 290.0, 'release_ms': 1000.0}}, {'name': 'limiter', 'params': {'threshold_db': -5.0, 'release_ms': 650.0}}, {'name': 'panner', 'params': {'pan': 0.5}}, {'name': 'gain', 'params': {'gain_db': 6.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock shaker sounds, and I want to understand the mixing style used. Can you provide the audio effect parameters applied in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1: From the reference audio, the category and order of audio effects in the chain are: gain, equalizer, compressor, delay, panner, and limiter. Step 2: The FX parameter prediction plan involves boosting the initial level with gain, shaping the frequency response with the equalizer (boost low, cut mid and high), controlling dynamics with a compressor (light compression), adding subtle spatial depth with delay (short delay time and low feedback), positioning the sound in the stereo field with the panner, and ensuring the final output remains clean with a limiter.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.6,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.6
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 6.0,
+                        "low_cutoff_freq": 300.0,
+                        "low_q_factor": 3.6,
+                        "mid_gain_db": -10.0,
+                        "mid_cutoff_freq": 2000.0,
+                        "mid_q_factor": 1.6,
+                        "high_gain_db": -6.0,
+                        "high_cutoff_freq": 10000.0,
+                        "high_q_factor": 0.6
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "ratio": 1.5,
+                        "attack_ms": 290.0,
+                        "release_ms": 1000.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -5.0,
+                        "release_ms": 650.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.5
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 6.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the Rock shaker sound includes the following effects in this order: gain, equalizer, compressor, delay, panner, and limiter. The gain boosts the level by 6 dB, the equalizer boosts low frequencies and cuts mid and high frequencies, the compressor controls dynamics with a light ratio, the delay adds a subtle spatial effect, the panner centers the sound slightly to the right, and the limiter prevents clipping."
+        }
+    ]
+}

@@ -1,0 +1,73 @@
+{
+    "id": "a05fbffa-08bb-4a81-a435-fee6205e7438",
+    "filename": "DeadMilkmen_PrisonersCinema_RAW_05_01",
+    "instrument": "shaker",
+    "genre": "Rock",
+    "fname": "DeadMilkmen_PrisonersCinema",
+    "fx_chain": "[{'name': 'panner', 'params': {'pan': -0.3}}, {'name': 'stereo_widener', 'params': {'width': 1.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.55, 'feedback': 0.25, 'mix_ratio': 0.2}}, {'name': 'equalizer', 'params': {'low_gain_db': 2.0, 'low_cutoff_freq': 80.0, 'low_q_factor': 5.6, 'mid_gain_db': -16.0, 'mid_cutoff_freq': 1750.0, 'mid_q_factor': 5.6, 'high_gain_db': -4.0, 'high_cutoff_freq': 13000.0, 'high_q_factor': 3.1}}, {'name': 'compressor', 'params': {'threshold_db': -15.0, 'ratio': 4.5, 'attack_ms': 55.0, 'release_ms': 300.0}}, {'name': 'reverb', 'params': {'room_size': 0.1, 'damping': 0.7, 'width': 0.35, 'mix_ratio': 0.9}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file that includes Rock shaker sounds, and I would like to know the mixing style used in it. Can you provide the audio effect parameters for me to recreate the sound?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The effects used are gain, distortion, compressor, equalizer, reverb, delay, panner, and limiter. The order is likely: gain \u2192 distortion \u2192 compressor \u2192 equalizer \u2192 reverb \u2192 delay \u2192 panner \u2192 limiter. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For gain, start with a moderate boost to match the desired level. Distortion should be subtle with a low drive. Compressor settings should focus on reducing dynamics with a moderate threshold and ratio, and fast attack with a medium release. Equalizer settings should enhance low frequencies, cut mids, and slightly reduce highs. Reverb should be minimal with a small room size and low mix. Delay should use a short time and low feedback for subtle echoes. Panner can be used to place the sound in the stereo field. Limiter should be set to prevent clipping with a medium release time.",
+            "tools": [
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.3
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.55,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 2.0,
+                        "low_cutoff_freq": 80.0,
+                        "low_q_factor": 5.6,
+                        "mid_gain_db": -16.0,
+                        "mid_cutoff_freq": 1750.0,
+                        "mid_q_factor": 5.6,
+                        "high_gain_db": -4.0,
+                        "high_cutoff_freq": 13000.0,
+                        "high_q_factor": 3.1
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -15.0,
+                        "ratio": 4.5,
+                        "attack_ms": 55.0,
+                        "release_ms": 300.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.1,
+                        "damping": 0.7,
+                        "width": 0.35,
+                        "mix_ratio": 0.9
+                    }
+                }
+            ],
+            "content": "The mixing style for the Rock shaker sound uses a panner to place the sound slightly left, a stereo widener for a full stereo image, a delay with 0.55 seconds and low feedback for subtle repetition, an equalizer boosting low frequencies and cutting mids and highs, a compressor to control dynamics, and a small room reverb for subtle depth."
+        }
+    ]
+}

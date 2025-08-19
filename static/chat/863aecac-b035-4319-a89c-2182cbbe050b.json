@@ -1,0 +1,72 @@
+{
+    "id": "863aecac-b035-4319-a89c-2182cbbe050b",
+    "filename": "FruitCathedral_KeepMeRunnin_RAW_04_01",
+    "instrument": "vocalists",
+    "genre": "Singer/Songwriter",
+    "fname": "FruitCathedral_KeepMeRunnin",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 0.8}}, {'name': 'limiter', 'params': {'threshold_db': -2.0, 'release_ms': 950.0}}, {'name': 'reverb', 'params': {'room_size': 0.05, 'damping': 0.1, 'width': 0.45, 'mix_ratio': 0.3}}, {'name': 'panner', 'params': {'pan': 0.8}}, {'name': 'delay', 'params': {'delay_seconds': 0.6, 'feedback': 0.01, 'mix_ratio': 0.3}}, {'name': 'gain', 'params': {'gain_db': 2.0}}, {'name': 'compressor', 'params': {'threshold_db': -40.0, 'ratio': 2.5, 'attack_ms': 225.0, 'release_ms': 150.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Singer/Songwriter track and I want to know the mixing style of it. Could you help me find the audio effect parameters used in the track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the effects used are compressor, gain, panner, stereo_widener, reverb, delay, and limiter. The order of the signal chain is: compressor -> gain -> panner -> stereo_widener -> reverb -> delay -> limiter. Step 2. For the FX parameter prediction plan: the compressor is used for dynamic control with a moderate threshold and ratio; the gain is applied for level adjustment; the panner is set to position the track in the stereo field; the stereo_widener enhances the width; reverb is applied subtly for depth; the delay adds a short echo; and the limiter is set to control the final output level without distortion.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.8
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -2.0,
+                        "release_ms": 950.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.05,
+                        "damping": 0.1,
+                        "width": 0.45,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.8
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.6,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 2.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -40.0,
+                        "ratio": 2.5,
+                        "attack_ms": 225.0,
+                        "release_ms": 150.0
+                    }
+                }
+            ],
+            "content": "The track uses a typical Singer/Songwriter mixing style. The signal chain includes a compressor to even out dynamics, a gain boost for level, a panner to position the sound in the stereo field, a stereo widener for spatial depth, a subtle reverb for a natural room feel, a short delay for a slight echo effect, and a limiter to prevent clipping. The parameters are set to create a clean, intimate, and slightly ambient vocal sound."
+        }
+    ]
+}

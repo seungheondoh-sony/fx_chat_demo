@@ -1,0 +1,27 @@
+{
+    "id": "36da3fe3-4e21-413c-9584-4609d8cbdd24",
+    "filename": "DeadMilkmen_PrisonersCinema_RAW_05_01",
+    "instrument": "shaker",
+    "genre": "Rock",
+    "fname": "DeadMilkmen_PrisonersCinema",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 1.1}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock shaker sounds, and I want to know how it was mixed. Can you help me identify the mixing style and the audio effect parameters used?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The typical post-production chain for a Rock shaker sound includes gain adjustment, equalization to shape the tone, compression to control dynamics, distortion to add warmth, delay for depth, reverb to add space, panning for stereo positioning, and a limiter for final level control. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Gain may be used to increase or decrease the input level; equalizer can boost or cut specific frequencies to carve out space in the mix; compressor will likely have a moderate threshold and ratio to tame peaks with fast attack and slow release; distortion will be subtle to add character without overdriving the signal; delay will use short delay times with low feedback for rhythmic echoes; reverb will be light with a small room size and low mix to avoid muddiness; panner may be used to place the shaker slightly off-center for stereo interest; and the limiter will set a ceiling just below 0 dBFS to ensure the track is loud and clean.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                }
+            ],
+            "content": "To enhance the Rock shaker sound in the reference audio, a stereo widener is typically used to add spatial depth. A width parameter of 1.1 slightly increases the stereo image, making the sound feel more present and full in the mix. This effect is commonly applied after EQ and compression in the signal chain."
+        }
+    ]
+}

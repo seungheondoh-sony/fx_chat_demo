@@ -1,0 +1,33 @@
+{
+    "id": "84cbd51c-5662-48b2-a5b1-4afd9f6dd874",
+    "filename": "Auctioneer_OurFutureFaces_RAW_07_02",
+    "instrument": "vibraphone",
+    "genre": "Singer/Songwriter",
+    "fname": "Auctioneer_OurFutureFaces",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 0.1}}, {'name': 'gain', 'params': {'gain_db': -4.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with a Singer/Songwriter vibraphone sound, and I want to understand its mixing style. Can you suggest some audio effect parameters similar to the reference audio?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The reference audio suggests a typical effect chain starting with stereo widening to enhance the spatial characteristics of the vibraphone, followed by gain adjustment to balance the level in the mix. Additional effects like reverb, delay, and EQ may be used to shape the tone and add depth.\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The stereo widener should be set to a subtle width to maintain the natural character of the vibraphone. The gain should be adjusted to sit the vibraphone in the mix without overpowering. If reverb is used, it should have a medium room size and low damping for a natural decay. If delay is added, it should be subtle with a short delay time and low feedback. EQ can be used to carve out space, slightly boosting the mids for presence and cutting lows to reduce muddiness.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.1
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -4.0
+                    }
+                }
+            ],
+            "content": "Based on the reference audio, a typical mixing approach for a Singer/Songwriter vibraphone might include a subtle stereo widener to enhance the spatial feel, and a slight gain reduction to sit the sound comfortably in the mix. The stereo widener is applied first with a width of 0.1, followed by a gain adjustment of -4 dB."
+        }
+    ]
+}

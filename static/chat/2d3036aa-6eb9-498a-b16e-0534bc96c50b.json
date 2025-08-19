@@ -1,0 +1,86 @@
+{
+    "id": "2d3036aa-6eb9-498a-b16e-0534bc96c50b",
+    "filename": "AimeeNorwich_Child_RAW_01_07",
+    "instrument": "toms",
+    "genre": "Singer/Songwriter",
+    "fname": "AimeeNorwich_Child",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 1.4}}, {'name': 'limiter', 'params': {'threshold_db': -8.0, 'release_ms': 150.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 1.0, 'low_cutoff_freq': 100.0, 'low_q_factor': 0.5, 'mid_gain_db': 6.0, 'mid_cutoff_freq': 500.0, 'mid_q_factor': 2.5, 'high_gain_db': 1.0, 'high_cutoff_freq': 2500.0, 'high_q_factor': 1.5}}, {'name': 'delay', 'params': {'delay_seconds': 0.2, 'feedback': 0.25, 'mix_ratio': 0.4}}, {'name': 'compressor', 'params': {'threshold_db': -16.0, 'ratio': 2.5, 'attack_ms': 2.0, 'release_ms': 75.0}}, {'name': 'gain', 'params': {'gain_db': -2.0}}, {'name': 'distortion', 'params': {'drive_db': 4.0}}, {'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.4, 'width': 0.4, 'mix_ratio': 0.5}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of Singer/Songwriter toms sounds. Can you tell me the mixing style and the audio effect parameters used in the track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The chain used for the Singer/Songwriter toms is: gain, equalizer, distortion, compressor, delay, reverb, stereo widener, and limiter.\\n\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The gain is used to set a proper input level. The equalizer boosts low and mid frequencies for clarity and body. Distortion is applied subtly to add warmth. The compressor controls dynamics with a moderate threshold and ratio. Delay adds depth and space with short feedback. Reverb creates a sense of room with a small to medium room size and moderate mix. The stereo widener enhances the stereo field, and the limiter ensures the output does not exceed a safe threshold.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -8.0,
+                        "release_ms": 150.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 1.0,
+                        "low_cutoff_freq": 100.0,
+                        "low_q_factor": 0.5,
+                        "mid_gain_db": 6.0,
+                        "mid_cutoff_freq": 500.0,
+                        "mid_q_factor": 2.5,
+                        "high_gain_db": 1.0,
+                        "high_cutoff_freq": 2500.0,
+                        "high_q_factor": 1.5
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.2,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -16.0,
+                        "ratio": 2.5,
+                        "attack_ms": 2.0,
+                        "release_ms": 75.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -2.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 4.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.4,
+                        "width": 0.4,
+                        "mix_ratio": 0.5
+                    }
+                }
+            ],
+            "content": "The mixing style for the Singer/Songwriter toms includes a balanced approach using an EQ to enhance low and mid frequencies, a light compressor for dynamic control, a subtle distortion for warmth, a delay for depth, and reverb for space. The stereo widener increases the spatial perception, while the limiter ensures the final level stays within a safe range. Gain is applied to adjust the overall level. The order is: gain, equalizer, distortion, compressor, delay, reverb, stereo widener, and limiter."
+        }
+    ]
+}

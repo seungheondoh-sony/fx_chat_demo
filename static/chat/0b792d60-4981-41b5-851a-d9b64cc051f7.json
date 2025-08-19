@@ -1,0 +1,80 @@
+{
+    "id": "0b792d60-4981-41b5-851a-d9b64cc051f7",
+    "filename": "TrevorAndTheSoundwaves_AloneAndSad_RAW_03_04",
+    "instrument": "clean electric guitar",
+    "genre": "Rock",
+    "fname": "TrevorAndTheSoundwaves_AloneAndSad",
+    "fx_chain": "[{'name': 'reverb', 'params': {'room_size': 0.8, 'damping': 0.35, 'width': 0.8, 'mix_ratio': 0.3}}, {'name': 'gain', 'params': {'gain_db': 12.0}}, {'name': 'limiter', 'params': {'threshold_db': -12.0, 'release_ms': 150.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.65, 'feedback': 0.01, 'mix_ratio': 0.7}}, {'name': 'equalizer', 'params': {'low_gain_db': 6.0, 'low_cutoff_freq': 260.0, 'low_q_factor': 4.6, 'mid_gain_db': 4.0, 'mid_cutoff_freq': 2000.0, 'mid_q_factor': 2.1, 'high_gain_db': -16.0, 'high_cutoff_freq': 8000.0, 'high_q_factor': 0.1}}, {'name': 'distortion', 'params': {'drive_db': 10.0}}, {'name': 'compressor', 'params': {'threshold_db': -15.0, 'ratio': 6.0, 'attack_ms': 290.0, 'release_ms': 400.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with clean electric guitar sounds from a Rock track. Can you help me identify the audio effects and their parameters used in the mixing of this track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The typical post-production chain for a clean electric guitar in a Rock track would start with gain to set the input level, followed by a compressor for dynamic control, distortion for warmth, equalizer for tonal shaping, reverb and delay for spatial effects, and a limiter for final level control. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Gain should be used to bring the signal up to a suitable level without clipping. The compressor should be set with a moderate threshold and ratio to control dynamics, with attack and release times adjusted for a natural feel. Distortion should be applied with a low to moderate drive to add subtle saturation. The equalizer should boost low and mid frequencies while reducing harsh high frequencies. Reverb and delay should be used to add depth and space without overwhelming the mix. Finally, the limiter should be set to prevent any peaks from exceeding the desired output level.",
+            "tools": [
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.8,
+                        "damping": 0.35,
+                        "width": 0.8,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 12.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -12.0,
+                        "release_ms": 150.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.65,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.7
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 6.0,
+                        "low_cutoff_freq": 260.0,
+                        "low_q_factor": 4.6,
+                        "mid_gain_db": 4.0,
+                        "mid_cutoff_freq": 2000.0,
+                        "mid_q_factor": 2.1,
+                        "high_gain_db": -16.0,
+                        "high_cutoff_freq": 8000.0,
+                        "high_q_factor": 0.1
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 10.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -15.0,
+                        "ratio": 6.0,
+                        "attack_ms": 290.0,
+                        "release_ms": 400.0
+                    }
+                }
+            ],
+            "content": "The plugin chain includes a compressor to control dynamics, followed by a distortion for subtle warmth. An equalizer boosts low and mid frequencies while cutting high-end harshness. Reverb and delay add space and depth, and a limiter ensures clean headroom. The gain stage increases the overall level. The settings are optimized for a clean, full-bodied rock guitar tone with controlled brightness and spatial effects."
+        }
+    ]
+}

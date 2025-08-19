@@ -1,0 +1,77 @@
+{
+    "id": "65335fe9-da6b-4468-a32a-3fe3f0081cc5",
+    "filename": "Meaxic_YouListen_RAW_07_02",
+    "instrument": "kick drum",
+    "genre": "Rock",
+    "fname": "Meaxic_YouListen",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.19, 'feedback': 0.01, 'mix_ratio': 0.3}}, {'name': 'panner', 'params': {'pan': -0.3}}, {'name': 'limiter', 'params': {'threshold_db': -10.0, 'release_ms': 125.0}}, {'name': 'stereo_widener', 'params': {'width': 1.4}}, {'name': 'gain', 'params': {'gain_db': 5.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -6.0, 'low_cutoff_freq': 100.0, 'low_q_factor': 1.5, 'mid_gain_db': -6.0, 'mid_cutoff_freq': 250.0, 'mid_q_factor': 0.5, 'high_gain_db': -6.0, 'high_cutoff_freq': 3000.0, 'high_q_factor': 1.5}}, {'name': 'compressor', 'params': {'threshold_db': -11.0, 'ratio': 1.0, 'attack_ms': 2.0, 'release_ms': 200.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock kick drum sounds. I would like to know the mixing style and the audio effect parameters used in the reference audio. Can you help me analyze it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. The reference audio for a Rock kick drum indicates a typical mixing chain: gain, equalizer, compressor, delay, panner, stereo widener, and limiter. The order is likely to first adjust volume (gain), then shape the frequency content (equalizer), control dynamics (compressor), add subtle spatial effects (delay), position in the stereo field (panner), enhance stereo width (stereo widener), and finally ensure consistent output (limiter). Step 2. The parameter prediction plan will focus on boosting or cutting specific frequency bands in the equalizer to clean up the kick, applying gentle compression to control transients, using a short delay with low feedback for subtle depth, panning slightly to the left for stereo balance, widening the stereo image to make the kick more prominent, and setting a limiter threshold to prevent clipping. All parameters will be adjusted to match the desired tone and dynamic range of a Rock kick drum.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.19,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.3
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "release_ms": 125.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 5.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -6.0,
+                        "low_cutoff_freq": 100.0,
+                        "low_q_factor": 1.5,
+                        "mid_gain_db": -6.0,
+                        "mid_cutoff_freq": 250.0,
+                        "mid_q_factor": 0.5,
+                        "high_gain_db": -6.0,
+                        "high_cutoff_freq": 3000.0,
+                        "high_q_factor": 1.5
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -11.0,
+                        "ratio": 1.0,
+                        "attack_ms": 2.0,
+                        "release_ms": 200.0
+                    }
+                }
+            ],
+            "content": "The mixing chain begins with a gain boost of 5 dB to increase the kick's level. An equalizer is applied to reduce low frequencies below 100 Hz (-6 dB, Q 1.5), mid-range around 250 Hz (-6 dB, Q 0.5), and high frequencies above 3000 Hz (-6 dB, Q 1.5) to clean up the tone. A compressor with a threshold of -11 dB and a 1:1 ratio gently controls dynamics. A short delay with 0.19 seconds of time, 1% feedback, and 30% mix adds subtle spatial depth. The panner slightly shifts the sound to the left (-0.3 pan). A stereo widener increases the stereo image to 1.4 width. Finally, a limiter at -10 dB threshold and 125 ms release ensures the kick stays within a consistent dynamic range."
+        }
+    ]
+}

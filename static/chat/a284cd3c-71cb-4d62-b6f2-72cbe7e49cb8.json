@@ -1,0 +1,42 @@
+{
+    "id": "a284cd3c-71cb-4d62-b6f2-72cbe7e49cb8",
+    "filename": "HopAlong_SisterCities_RAW_04_11",
+    "instrument": "toms",
+    "genre": "Rock",
+    "fname": "HopAlong_SisterCities",
+    "fx_chain": "[{'name': 'limiter', 'params': {'threshold_db': -1.0, 'release_ms': 600.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -8.0, 'low_cutoff_freq': 60.0, 'low_q_factor': 0.1, 'mid_gain_db': -14.0, 'mid_cutoff_freq': 4750.0, 'mid_q_factor': 1.6, 'high_gain_db': 6.0, 'high_cutoff_freq': 7000.0, 'high_q_factor': 0.6}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock toms. Can you help me understand the mixing style and suggest audio effects with their parameters?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The effects used are 'equalizer' followed by 'limiter'.\\nStep 2. Create an FX parameter prediction plan. The equalizer is used to shape the tom's frequency response, likely cutting low frequencies for tightness, reducing mid-range harshness, and boosting high frequencies for clarity. The limiter is used to control the dynamic range and ensure the toms do not exceed a certain level, with a moderate release time to avoid pumping artifacts.",
+            "tools": [
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -1.0,
+                        "release_ms": 600.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -8.0,
+                        "low_cutoff_freq": 60.0,
+                        "low_q_factor": 0.1,
+                        "mid_gain_db": -14.0,
+                        "mid_cutoff_freq": 4750.0,
+                        "mid_q_factor": 1.6,
+                        "high_gain_db": 6.0,
+                        "high_cutoff_freq": 7000.0,
+                        "high_q_factor": 0.6
+                    }
+                }
+            ],
+            "content": "The suggested chain starts with an equalizer to shape the tom's tone by cutting low frequencies below 60 Hz, reducing harshness around 4.75 kHz, and boosting high frequencies above 7 kHz for clarity. A limiter is applied afterward to control the dynamic range, with a threshold of -1 dB and a 600 ms release time to maintain a natural sound."
+        }
+    ]
+}

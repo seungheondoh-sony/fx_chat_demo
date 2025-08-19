@@ -1,0 +1,92 @@
+{
+    "id": "045f912a-83b6-4103-b9ad-6bf697928f5c",
+    "filename": "MatthewEntwistle_DontYouEver_RAW_07_01",
+    "instrument": "male singer",
+    "genre": "Jazz",
+    "fname": "MatthewEntwistle_DontYouEver",
+    "fx_chain": "[{'name': 'panner', 'params': {'pan': 0.2}}, {'name': 'equalizer', 'params': {'low_gain_db': 2.0, 'low_cutoff_freq': 70.0, 'low_q_factor': 1.0, 'mid_gain_db': -3.0, 'mid_cutoff_freq': 250.0, 'mid_q_factor': 3.0, 'high_gain_db': -5.0, 'high_cutoff_freq': 6000.0, 'high_q_factor': 2.0}}, {'name': 'reverb', 'params': {'room_size': 0.45, 'damping': 0.45, 'width': 0.35, 'mix_ratio': 0.8}}, {'name': 'limiter', 'params': {'threshold_db': -3.0, 'release_ms': 175.0}}, {'name': 'stereo_widener', 'params': {'width': 1.2}}, {'name': 'delay', 'params': {'delay_seconds': 0.08, 'feedback': 0.01, 'mix_ratio': 0.5}}, {'name': 'distortion', 'params': {'drive_db': 8.0}}, {'name': 'gain', 'params': {'gain_db': -4.0}}, {'name': 'compressor', 'params': {'threshold_db': -15.0, 'ratio': 2.0, 'attack_ms': 23.0, 'release_ms': 250.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file of a Jazz male singer, and I want to know the mixing style used in it. Can you provide me with the audio effect parameters similar to the reference audio?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The typical chain order for a Jazz male singer is: gain \u2192 compressor \u2192 distortion \u2192 equalizer \u2192 panner \u2192 stereo_widener \u2192 delay \u2192 reverb \u2192 limiter.\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The gain is set to a moderate level to ensure a clean signal. The compressor uses a low ratio and moderate threshold to gently tame dynamics. The distortion is set to a subtle drive to add warmth. The equalizer boosts lows for body, cuts mids for clarity, and slightly attenuates highs for a smooth top end. The panner slightly offsets the vocal to the right. The stereo widener increases the width to enhance spatiality. The delay uses a short time and low feedback for a natural echo. The reverb is set to a small room size with a balanced mix for depth. The limiter ensures the output is consistent without clipping.",
+            "tools": [
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.2
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 2.0,
+                        "low_cutoff_freq": 70.0,
+                        "low_q_factor": 1.0,
+                        "mid_gain_db": -3.0,
+                        "mid_cutoff_freq": 250.0,
+                        "mid_q_factor": 3.0,
+                        "high_gain_db": -5.0,
+                        "high_cutoff_freq": 6000.0,
+                        "high_q_factor": 2.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.45,
+                        "damping": 0.45,
+                        "width": 0.35,
+                        "mix_ratio": 0.8
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -3.0,
+                        "release_ms": 175.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.08,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.5
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 8.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -4.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -15.0,
+                        "ratio": 2.0,
+                        "attack_ms": 23.0,
+                        "release_ms": 250.0
+                    }
+                }
+            ],
+            "content": "The mixing style for a Jazz male singer typically emphasizes clarity and warmth. The signal is first adjusted with a gain stage to set the level. A compressor follows to control dynamics, then a distortion plugin adds subtle saturation. An equalizer boosts low frequencies for warmth and cuts mid and high frequencies to reduce muddiness. A panner slightly positions the track in the stereo field. A stereo widener enhances the width, while a short delay and reverb add depth. Finally, a limiter ensures the track remains within a safe level range. The parameters provided aim to achieve a clean, balanced, and natural Jazz vocal mix."
+        }
+    ]
+}

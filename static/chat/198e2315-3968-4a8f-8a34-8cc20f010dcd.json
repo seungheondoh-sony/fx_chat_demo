@@ -1,0 +1,55 @@
+{
+    "id": "198e2315-3968-4a8f-8a34-8cc20f010dcd",
+    "filename": "DeadMilkmen_PrisonersCinema_RAW_05_01",
+    "instrument": "shaker",
+    "genre": "Rock",
+    "fname": "DeadMilkmen_PrisonersCinema",
+    "fx_chain": "[{'name': 'panner', 'params': {'pan': 0.4}}, {'name': 'stereo_widener', 'params': {'width': 1.2}}, {'name': 'limiter', 'params': {'threshold_db': -6.0, 'release_ms': 25.0}}, {'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.45, 'width': 0.4, 'mix_ratio': 0.2}}, {'name': 'gain', 'params': {'gain_db': -4.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock shaker sounds, and I want to know the mixing style of the reference audio. Can you tell me the audio effect parameters used for it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The effects used are panner, stereo_widener, reverb, gain, and limiter. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The panner should be set to a moderate right position to place the shaker in the stereo field. The stereo widener should be set to a moderate to wide setting to enhance the spatial characteristics. The reverb should use a small to medium room size with light damping to add subtle depth without overwhelming the sound. The gain should be adjusted slightly downward to balance the volume. The limiter should be set with a moderate threshold and fast release to control dynamics and prevent clipping.",
+            "tools": [
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.4
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -6.0,
+                        "release_ms": 25.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.45,
+                        "width": 0.4,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -4.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the Rock shaker sounds uses a panner to place the sound slightly to the right (pan = 0.4), followed by a stereo widener to enhance spatial width (width = 1.2). A reverb with a small room size (0.3) and moderate damping (0.45) adds subtle depth, with a 20% mix ratio. The signal is then slightly lowered in volume (-4 dB gain) and a limiter is applied to prevent clipping with a threshold of -6 dB and a fast release of 25 ms."
+        }
+    ]
+}

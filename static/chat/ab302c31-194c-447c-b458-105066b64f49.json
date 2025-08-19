@@ -1,0 +1,72 @@
+{
+    "id": "ab302c31-194c-447c-b458-105066b64f49",
+    "filename": "StrandOfOaks_Spacestation_RAW_03_04",
+    "instrument": "kick drum",
+    "genre": "Pop",
+    "fname": "StrandOfOaks_Spacestation",
+    "fx_chain": "[{'name': 'limiter', 'params': {'threshold_db': -20.0, 'release_ms': 100.0}}, {'name': 'gain', 'params': {'gain_db': -12.0}}, {'name': 'panner', 'params': {'pan': 0.3}}, {'name': 'compressor', 'params': {'threshold_db': -40.0, 'ratio': 2.5, 'attack_ms': 435.0, 'release_ms': 550.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.4, 'feedback': 0.01, 'mix_ratio': 0.9}}, {'name': 'reverb', 'params': {'room_size': 0.7, 'damping': 0.15, 'width': 0.6, 'mix_ratio': 1.0}}, {'name': 'distortion', 'params': {'drive_db': 14.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio that includes Pop kick drum sounds. Can you tell me the mixing style and the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The mixing chain includes gain, panner, compressor, reverb, delay, and distortion. The order suggests the kick is first leveled and positioned, then dynamically controlled, followed by spatial and textural effects. Step 2. Create an FX parameter prediction plan. The gain should start slightly lower to allow headroom, panning slightly to the right for stereo space. The compressor should have a moderate threshold and ratio with fast attack and medium release to retain transients. Reverb should use a small room size with low damping for subtle space. Delay should use minimal feedback for a short tail, and distortion should be applied gently for character. Adjustments will be made based on the specific tone and mix context.",
+            "tools": [
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "release_ms": 100.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -12.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.3
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -40.0,
+                        "ratio": 2.5,
+                        "attack_ms": 435.0,
+                        "release_ms": 550.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.4,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.9
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.7,
+                        "damping": 0.15,
+                        "width": 0.6,
+                        "mix_ratio": 1.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 14.0
+                    }
+                }
+            ],
+            "content": "The mixing chain includes a gain stage to reduce input level, followed by a panner to center the kick slightly. A compressor is used for dynamic control, with a limiter for peak management. Reverb adds subtle space, and a low-feedback delay creates a short tail. Distortion adds slight character. The chain emphasizes clarity and punch typical in Pop kick drum mixing."
+        }
+    ]
+}

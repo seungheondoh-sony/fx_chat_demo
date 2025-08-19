@@ -1,0 +1,30 @@
+{
+    "id": "6bf9a3cf-1af2-48ac-a7f6-f48a9d5da09c",
+    "filename": "MatthewEntwistle_DontYouEver_RAW_07_01",
+    "instrument": "male singer",
+    "genre": "Jazz",
+    "fname": "MatthewEntwistle_DontYouEver",
+    "fx_chain": "[{'name': 'reverb', 'params': {'room_size': 0.25, 'damping': 0.05, 'width': 0.9, 'mix_ratio': 0.8}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Jazz male singer, and I want to know the mixing style and the audio effect parameters used in the track. Can you help me identify them?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The typical Jazz vocal mix often follows the order: gain, equalizer, compressor, distortion (optional), reverb, delay, and limiter. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The gain will be adjusted to set an optimal input level. The equalizer will boost or cut specific frequencies to enhance vocal clarity and warmth. The compressor will reduce dynamic range with a moderate threshold, low ratio, fast attack, and medium release. Distortion may be applied subtly to add character if needed. Reverb will be set to a small room with minimal damping, wide stereo image, and moderate mix ratio to add space without overwhelming the vocal. Delay will be used with short time, low feedback, and balanced mix to add subtle depth. Finally, the limiter will be used to prevent clipping with a high threshold and medium release.",
+            "tools": [
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.25,
+                        "damping": 0.05,
+                        "width": 0.9,
+                        "mix_ratio": 0.8
+                    }
+                }
+            ],
+            "content": "Based on the reference audio of a Jazz male singer, a reverb effect is commonly used to add a natural room feel. The reverb is applied with a small room size (25%), minimal damping (5%), a wide stereo image (90%), and a mix ratio of 80% to blend the wet and dry signals. This setup enhances the vocal presence while maintaining clarity typical in Jazz recordings."
+        }
+    ]
+}

@@ -1,0 +1,78 @@
+{
+    "id": "4286bbe8-9645-4bbd-adae-ad630e107abe",
+    "filename": "DreamersOfTheGhetto_HeavyLove_RAW_04_02",
+    "instrument": "tambourine",
+    "genre": "Pop",
+    "fname": "DreamersOfTheGhetto_HeavyLove",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 1.1}}, {'name': 'panner', 'params': {'pan': 0.6}}, {'name': 'limiter', 'params': {'threshold_db': -16.0, 'release_ms': 250.0}}, {'name': 'compressor', 'params': {'threshold_db': -15.0, 'ratio': 3.5, 'attack_ms': 190.0, 'release_ms': 700.0}}, {'name': 'reverb', 'params': {'room_size': 0.35, 'damping': 0.75, 'width': 0.3, 'mix_ratio': 0.2}}, {'name': 'distortion', 'params': {'drive_db': 4.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.15, 'feedback': 0.01, 'mix_ratio': 0.7}}, {'name': 'gain', 'params': {'gain_db': 6.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Pop tambourine sounds. Can you tell me the mixing style and the audio effect parameters used in the reference audio?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The effect chain for the Pop tambourine includes Gain, Distortion, Compressor, Delay, Reverb, Panner, Stereo Widener, and Limiter. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Start with a modest gain boost to bring the tambourine into the mix. Apply light distortion for subtle warmth. Use a compressor with a medium threshold and ratio to control dynamics. Add a short delay with minimal feedback for subtle depth. Apply a small reverb with a low mix ratio for a sense of space. Pan the sound slightly to the right for stereo placement. Use a stereo widener to enhance the stereo field. Finish with a limiter to prevent clipping and ensure consistent levels.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.6
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -16.0,
+                        "release_ms": 250.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -15.0,
+                        "ratio": 3.5,
+                        "attack_ms": 190.0,
+                        "release_ms": 700.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.35,
+                        "damping": 0.75,
+                        "width": 0.3,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 4.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.15,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.7
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 6.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the Pop tambourine includes stereo enhancement, subtle panning, dynamic control, and spatial effects. The processing chain starts with a stereo widener to enhance the stereo field, followed by panning to the right. A compressor controls dynamics, then a limiter prevents clipping. A small reverb adds space, a subtle distortion adds warmth, a short delay adds depth, and a gain boost ensures the tambourine sits well in the mix."
+        }
+    ]
+}

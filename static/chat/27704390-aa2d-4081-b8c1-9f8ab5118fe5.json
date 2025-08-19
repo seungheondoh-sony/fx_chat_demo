@@ -1,0 +1,43 @@
+{
+    "id": "27704390-aa2d-4081-b8c1-9f8ab5118fe5",
+    "filename": "FilthyBird_IdLikeToKnow_RAW_07_01",
+    "instrument": "distorted electric guitar",
+    "genre": "Rock",
+    "fname": "FilthyBird_IdLikeToKnow",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.12, 'feedback': 0.25, 'mix_ratio': 0.2}}, {'name': 'equalizer', 'params': {'low_gain_db': -5.0, 'low_cutoff_freq': 80.0, 'low_q_factor': 1.0, 'mid_gain_db': 5.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 3.0, 'high_gain_db': -3.0, 'high_cutoff_freq': 8000.0, 'high_q_factor': 2.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Rock distorted electric guitar track. Can you help me understand what audio effects and parameters are used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the typical effect chain for a Rock distorted electric guitar includes the following order: Gain, Distortion, Equalizer, Delay, Reverb, Compressor, and Limiter. Step 2. For the FX parameter prediction plan: Start with a moderate gain to increase the input level before distortion. Increase the distortion drive to add harmonic content and grit. Use the equalizer to carve out the low-end, enhance the mids for presence, and control the high-end for clarity. Apply a short delay with low feedback for depth. Add reverb with a small room size and low mix for subtle space. Use a compressor to tame the dynamic range with a medium ratio and fast attack. Finally, apply a limiter to ensure the track does not exceed a desired output level.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.12,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -5.0,
+                        "low_cutoff_freq": 80.0,
+                        "low_q_factor": 1.0,
+                        "mid_gain_db": 5.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 3.0,
+                        "high_gain_db": -3.0,
+                        "high_cutoff_freq": 8000.0,
+                        "high_q_factor": 2.0
+                    }
+                }
+            ],
+            "content": "Based on the reference audio, a typical mix for a Rock distorted electric guitar includes an Equalizer and a Delay. The Equalizer cuts low frequencies below 80 Hz by 5 dB, boosts mid-range frequencies around 750 Hz by 5 dB for clarity, and gently reduces high frequencies above 8000 Hz by 3 dB to soften harshness. The Delay adds a short 0.12-second delay with 25% feedback and 20% mix to create subtle depth without overwhelming the sound."
+        }
+    ]
+}

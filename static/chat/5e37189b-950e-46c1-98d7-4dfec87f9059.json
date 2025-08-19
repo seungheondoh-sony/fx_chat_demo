@@ -1,0 +1,58 @@
+{
+    "id": "5e37189b-950e-46c1-98d7-4dfec87f9059",
+    "filename": "TheDistricts_Vermont_RAW_03_03",
+    "instrument": "drum set",
+    "genre": "Rock",
+    "fname": "TheDistricts_Vermont",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': 6.0, 'low_cutoff_freq': 60.0, 'low_q_factor': 2.5, 'mid_gain_db': 6.0, 'mid_cutoff_freq': 250.0, 'mid_q_factor': 2.5, 'high_gain_db': 5.0, 'high_cutoff_freq': 3000.0, 'high_q_factor': 3.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.02, 'feedback': 0.25, 'mix_ratio': 1.0}}, {'name': 'compressor', 'params': {'threshold_db': -20.0, 'ratio': 3.0, 'attack_ms': 12.0, 'release_ms': 225.0}}, {'name': 'gain', 'params': {'gain_db': -6.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Rock drum set, and I want to know the mixing style used in it. Can you provide the audio effect parameters used in this track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. Based on the reference audio and the provided mixing chain, the effects are ordered as equalizer, delay, compressor, and gain. This sequence suggests tonal shaping first, followed by time-based effects, dynamic control, and final level adjustment. Step 2. The FX parameter prediction plan begins with the equalizer to shape the frequency content, focusing on enhancing low-end punch, mid-range presence, and high-end clarity. Next, the delay adds subtle time-based depth with minimal feedback to avoid muddiness. The compressor ensures consistent dynamics without over-squashing the signal, and the gain stage brings the overall level to a suitable position in the mix. Each parameter will be adjusted to match the desired tonal and dynamic characteristics of a rock drum set.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 6.0,
+                        "low_cutoff_freq": 60.0,
+                        "low_q_factor": 2.5,
+                        "mid_gain_db": 6.0,
+                        "mid_cutoff_freq": 250.0,
+                        "mid_q_factor": 2.5,
+                        "high_gain_db": 5.0,
+                        "high_cutoff_freq": 3000.0,
+                        "high_q_factor": 3.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.02,
+                        "feedback": 0.25,
+                        "mix_ratio": 1.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "ratio": 3.0,
+                        "attack_ms": 12.0,
+                        "release_ms": 225.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -6.0
+                    }
+                }
+            ],
+            "content": "The mixing chain for the Rock drum set includes an equalizer to boost low, mid, and high frequencies, followed by a delay with light feedback and a full wet mix. A compressor is used to control dynamics with a medium ratio, and a gain stage to lower the overall level. This setup enhances clarity and presence while maintaining a natural feel."
+        }
+    ]
+}

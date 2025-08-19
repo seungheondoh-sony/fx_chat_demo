@@ -1,0 +1,72 @@
+{
+    "id": "7b5b02d9-c27b-450b-a874-eb6ff78fa996",
+    "filename": "HezekiahJones_BorrowedHeart_RAW_07_01",
+    "instrument": "cymbal",
+    "genre": "Singer/Songwriter",
+    "fname": "HezekiahJones_BorrowedHeart",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -10.0, 'ratio': 2.5, 'attack_ms': 440.0, 'release_ms': 50.0}}, {'name': 'limiter', 'params': {'threshold_db': -12.0, 'release_ms': 600.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 12.0, 'low_cutoff_freq': 320.0, 'low_q_factor': 4.6, 'mid_gain_db': 12.0, 'mid_cutoff_freq': 3750.0, 'mid_q_factor': 5.1, 'high_gain_db': 4.0, 'high_cutoff_freq': 6000.0, 'high_q_factor': 0.1}}, {'name': 'gain', 'params': {'gain_db': 18.0}}, {'name': 'reverb', 'params': {'room_size': 0.75, 'damping': 0.3, 'width': 0.4, 'mix_ratio': 0.1}}, {'name': 'stereo_widener', 'params': {'width': 1.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track with cymbal sounds from a Singer/Songwriter style. Can you help me understand the mixing style and the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the typical effect chain includes gain, equalizer, compressor, reverb, limiter, and stereo widener. The order reflects boosting the signal first, shaping the tone with EQ, controlling dynamics with compression, adding depth with reverb, ensuring loudness with a limiter, and enhancing stereo width. Step 2. The parameter prediction plan involves starting with gain to set a proper level, using the equalizer to boost low and mid frequencies for cymbal body and presence, applying compression to tame peaks with a moderate threshold and ratio, adding subtle reverb with low mix for depth, using a limiter to prevent clipping with a soft release, and finally using a stereo widener to enhance the stereo image without overprocessing.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "ratio": 2.5,
+                        "attack_ms": 440.0,
+                        "release_ms": 50.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -12.0,
+                        "release_ms": 600.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 12.0,
+                        "low_cutoff_freq": 320.0,
+                        "low_q_factor": 4.6,
+                        "mid_gain_db": 12.0,
+                        "mid_cutoff_freq": 3750.0,
+                        "mid_q_factor": 5.1,
+                        "high_gain_db": 4.0,
+                        "high_cutoff_freq": 6000.0,
+                        "high_q_factor": 0.1
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 18.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.75,
+                        "damping": 0.3,
+                        "width": 0.4,
+                        "mix_ratio": 0.1
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.0
+                    }
+                }
+            ],
+            "content": "The mixing style uses a compressor to control dynamics, followed by an equalizer boosting lows and mids for cymbal body and presence. A limiter ensures peak control, while a reverb adds subtle space. A stereo widener enhances the width, and a gain stage boosts the overall level."
+        }
+    ]
+}

@@ -1,0 +1,64 @@
+{
+    "id": "e64ede0b-69d0-4725-9f32-7862b7ec2b33",
+    "filename": "PortStWillow_StayEven_RAW_03_06",
+    "instrument": "kick drum",
+    "genre": "Singer/Songwriter",
+    "fname": "PortStWillow_StayEven",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': -1.0, 'low_cutoff_freq': 100.0, 'low_q_factor': 0.5, 'mid_gain_db': -1.0, 'mid_cutoff_freq': 500.0, 'mid_q_factor': 3.0, 'high_gain_db': 3.0, 'high_cutoff_freq': 3500.0, 'high_q_factor': 0.5}}, {'name': 'delay', 'params': {'delay_seconds': 0.03, 'feedback': 0.25, 'mix_ratio': 0.6}}, {'name': 'stereo_widener', 'params': {'width': 1.3}}, {'name': 'distortion', 'params': {'drive_db': 6.0}}, {'name': 'reverb', 'params': {'room_size': 0.35, 'damping': 0.55, 'width': 0.5, 'mix_ratio': 0.6}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Singer/Songwriter track with a kick drum. Can you tell me the mixing style and provide the audio effect parameters used in the track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The effect chain appears to be: equalizer, distortion, delay, stereo_widener, and reverb. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The equalizer should focus on reducing low-end muddiness and mid-range boxiness while enhancing high frequencies for clarity. The distortion should add a subtle amount of warmth. The delay should be short with low feedback for a natural depth. The stereo_widener should expand the stereo field moderately. The reverb should be small with a balanced mix ratio to simulate a natural room without overpowering the kick.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -1.0,
+                        "low_cutoff_freq": 100.0,
+                        "low_q_factor": 0.5,
+                        "mid_gain_db": -1.0,
+                        "mid_cutoff_freq": 500.0,
+                        "mid_q_factor": 3.0,
+                        "high_gain_db": 3.0,
+                        "high_cutoff_freq": 3500.0,
+                        "high_q_factor": 0.5
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.03,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.6
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.3
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 6.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.35,
+                        "damping": 0.55,
+                        "width": 0.5,
+                        "mix_ratio": 0.6
+                    }
+                }
+            ],
+            "content": "The mixing style for the Singer/Songwriter kick drum includes EQ to cut low muddiness and mid-range boxiness while boosting high frequencies for clarity. A short delay adds subtle depth, stereo widening enhances spatial presence, light distortion adds warmth, and a small reverb creates a natural room feel without overwhelming the track."
+        }
+    ]
+}

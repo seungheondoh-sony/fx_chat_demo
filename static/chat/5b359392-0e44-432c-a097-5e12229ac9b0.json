@@ -1,0 +1,63 @@
+{
+    "id": "5b359392-0e44-432c-a097-5e12229ac9b0",
+    "filename": "PatternIsMovement_SaveMe_RAW_08_02",
+    "instrument": "electronic organ",
+    "genre": "Electronic/Fusion",
+    "fname": "PatternIsMovement_SaveMe",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': -4.0}}, {'name': 'stereo_widener', 'params': {'width': 1.2}}, {'name': 'reverb', 'params': {'room_size': 0.35, 'damping': 0.45, 'width': 0.4, 'mix_ratio': 0.2}}, {'name': 'delay', 'params': {'delay_seconds': 0.18, 'feedback': 0.25, 'mix_ratio': 0.3}}, {'name': 'limiter', 'params': {'threshold_db': -5.0, 'release_ms': 25.0}}, {'name': 'panner', 'params': {'pan': -0.1}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with electronic/fusion electronic organ sounds. I want to know the mixing style of the reference audio and the audio effect parameters used in it."
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the identified category and order of audio effects in the chain are: gain, stereo_widener, reverb, delay, limiter, and panner. Step 2. The FX parameter prediction plan includes: increasing gain for a balanced input level, widening stereo for a broader spatial feel, using reverb with a small room size and moderate damping to add depth without muddiness, applying delay with a short time and low feedback for subtle rhythmic texture, setting the limiter to prevent clipping with a moderate threshold and fast release, and panning slightly left for stereo placement without center conflict.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -4.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.35,
+                        "damping": 0.45,
+                        "width": 0.4,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.18,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -5.0,
+                        "release_ms": 25.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.1
+                    }
+                }
+            ],
+            "content": "The reference audio for electronic/fusion electronic organ sounds uses a typical mixing chain: gain adjustment to set the input level, stereo widening to enhance the spatial width, a short reverb to add depth with a small room character, a subtle delay for rhythmic texture, a limiter for final level control, and a slight pan to the left for stereo placement."
+        }
+    ]
+}

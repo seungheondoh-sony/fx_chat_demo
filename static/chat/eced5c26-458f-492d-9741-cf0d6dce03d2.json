@@ -1,0 +1,40 @@
+{
+    "id": "eced5c26-458f-492d-9741-cf0d6dce03d2",
+    "filename": "Auctioneer_OurFutureFaces_RAW_07_02",
+    "instrument": "vibraphone",
+    "genre": "Singer/Songwriter",
+    "fname": "Auctioneer_OurFutureFaces",
+    "fx_chain": "[{'name': 'panner', 'params': {'pan': -0.9}}, {'name': 'limiter', 'params': {'threshold_db': -16.0, 'release_ms': 250.0}}, {'name': 'stereo_widener', 'params': {'width': 0.3}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Singer/Songwriter track with vibraphone sounds. I want to know the mixing style used in the track and the audio effect parameters. Can you help me?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The track likely follows a typical mixing order: gain, equalizer, distortion, compressor, delay, reverb, stereo widener, panner, and limiter. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For gain, adjust to ensure the signal is at a healthy level without clipping. Use the equalizer to carve out space for the vibraphone in the frequency spectrum. Apply subtle distortion for warmth. Use compression to even out dynamics with a medium threshold, ratio, and fast attack. Add delay for depth with short time and feedback. Reverb adds space with moderate room size and damping. Use stereo widening to enhance the width, pan to place in the stereo field, and a limiter to control peak levels.",
+            "tools": [
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.9
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -16.0,
+                        "release_ms": 250.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.3
+                    }
+                }
+            ],
+            "content": "Based on the reference audio, the mixing style uses a left-panned vibraphone to create space, a limiter to control dynamic range with a threshold of -16 dB and a 250 ms release, and a subtle stereo widener with 30% width for a gentle spatial effect."
+        }
+    ]
+}

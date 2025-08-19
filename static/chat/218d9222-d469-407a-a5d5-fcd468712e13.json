@@ -1,0 +1,67 @@
+{
+    "id": "218d9222-d469-407a-a5d5-fcd468712e13",
+    "filename": "MusicDelta_Disco_RAW_03_01",
+    "instrument": "clean electric guitar",
+    "genre": "Pop",
+    "fname": "MusicDelta_Disco",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.15, 'feedback': 0.01, 'mix_ratio': 1.0}}, {'name': 'compressor', 'params': {'threshold_db': -13.0, 'ratio': 2.5, 'attack_ms': 13.0, 'release_ms': 25.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 1.0, 'low_cutoff_freq': 90.0, 'low_q_factor': 1.5, 'mid_gain_db': 3.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 0.5, 'high_gain_db': -5.0, 'high_cutoff_freq': 6500.0, 'high_q_factor': 2.0}}, {'name': 'reverb', 'params': {'room_size': 0.45, 'damping': 0.4, 'width': 0.3, 'mix_ratio': 0.4}}, {'name': 'distortion', 'params': {'drive_db': 4.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Pop clean electric guitar. Can you tell me what kind of audio effects and parameters are used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are: equalizer, compressor, distortion, delay, and reverb. Step 2. For the FX parameter prediction plan, start with the equalizer to balance the frequency response, then use the compressor to control dynamics, apply a subtle distortion for warmth, set a short delay for echo, and finally add reverb for spatial depth.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.15,
+                        "feedback": 0.01,
+                        "mix_ratio": 1.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -13.0,
+                        "ratio": 2.5,
+                        "attack_ms": 13.0,
+                        "release_ms": 25.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 1.0,
+                        "low_cutoff_freq": 90.0,
+                        "low_q_factor": 1.5,
+                        "mid_gain_db": 3.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 0.5,
+                        "high_gain_db": -5.0,
+                        "high_cutoff_freq": 6500.0,
+                        "high_q_factor": 2.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.45,
+                        "damping": 0.4,
+                        "width": 0.3,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 4.0
+                    }
+                }
+            ],
+            "content": "The reference audio uses a chain of effects in the following order: equalizer, compressor, distortion, delay, and reverb. The equalizer boosts the low and mid frequencies while cutting the highs. A light compressor smooths the dynamics. A subtle distortion adds warmth. The delay adds a short echo, and reverb adds a small room-like ambience."
+        }
+    ]
+}

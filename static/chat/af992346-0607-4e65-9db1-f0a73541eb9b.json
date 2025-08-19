@@ -1,0 +1,92 @@
+{
+    "id": "af992346-0607-4e65-9db1-f0a73541eb9b",
+    "filename": "BigTroubles_Phantom_RAW_06_01",
+    "instrument": "male singer",
+    "genre": "Rock",
+    "fname": "BigTroubles_Phantom",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 1.1}}, {'name': 'distortion', 'params': {'drive_db': 20.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -12.0, 'low_cutoff_freq': 20.0, 'low_q_factor': 4.1, 'mid_gain_db': -2.0, 'mid_cutoff_freq': 500.0, 'mid_q_factor': 2.1, 'high_gain_db': 2.0, 'high_cutoff_freq': 8000.0, 'high_q_factor': 1.6}}, {'name': 'compressor', 'params': {'threshold_db': -35.0, 'ratio': 3.5, 'attack_ms': 475.0, 'release_ms': 350.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.45, 'feedback': 0.01, 'mix_ratio': 0.3}}, {'name': 'reverb', 'params': {'room_size': 0.65, 'damping': 0.65, 'width': 0.85, 'mix_ratio': 0.7}}, {'name': 'gain', 'params': {'gain_db': 4.0}}, {'name': 'panner', 'params': {'pan': 0.0}}, {'name': 'limiter', 'params': {'threshold_db': -9.0, 'release_ms': 350.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Rock male singer. I want to understand the mixing style and the audio effect parameters used in the track. Can you help me analyze it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the typical post-production chain for a Rock male singer is: gain, distortion, equalizer, compressor, delay, reverb, stereo widener, panner, and limiter. This order ensures a controlled and polished vocal mix. Step 2. The FX parameter prediction plan would involve: 1) gain to set a proper input level, 2) distortion to add subtle warmth, 3) equalizer to clean up the low-end and enhance clarity in the mid and high frequencies, 4) compressor to manage dynamics, 5) delay for depth, 6) reverb to create a sense of space, 7) stereo widener to enhance stereo imaging, 8) panner to position the vocals in the stereo field, and 9) limiter to ensure the final output doesn't exceed the desired ceiling.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 20.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -12.0,
+                        "low_cutoff_freq": 20.0,
+                        "low_q_factor": 4.1,
+                        "mid_gain_db": -2.0,
+                        "mid_cutoff_freq": 500.0,
+                        "mid_q_factor": 2.1,
+                        "high_gain_db": 2.0,
+                        "high_cutoff_freq": 8000.0,
+                        "high_q_factor": 1.6
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -35.0,
+                        "ratio": 3.5,
+                        "attack_ms": 475.0,
+                        "release_ms": 350.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.45,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.65,
+                        "damping": 0.65,
+                        "width": 0.85,
+                        "mix_ratio": 0.7
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 4.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -9.0,
+                        "release_ms": 350.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the Rock male singer is designed for clarity and presence. The signal chain starts with a stereo widener to enhance the spatial width, followed by a subtle distortion to add warmth. An equalizer cuts low frequencies for clarity, slightly reduces mid-range muddiness, and boosts high frequencies for brightness. A compressor with a medium ratio ensures consistent dynamics. A short delay adds depth, while reverb contributes a sense of space. A gain stage ensures the signal is at the right level, and a limiter prevents clipping. The panner keeps the vocals centered. These settings help the vocal sit well in a Rock mix."
+        }
+    ]
+}

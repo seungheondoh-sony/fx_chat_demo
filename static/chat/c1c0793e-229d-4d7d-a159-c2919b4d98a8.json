@@ -1,0 +1,70 @@
+{
+    "id": "c1c0793e-229d-4d7d-a159-c2919b4d98a8",
+    "filename": "EthanHein_GirlOnABridge_RAW_04_01",
+    "instrument": "string section",
+    "genre": "Electronic/Fusion",
+    "fname": "EthanHein_GirlOnABridge",
+    "fx_chain": "[{'name': 'panner', 'params': {'pan': -0.1}}, {'name': 'stereo_widener', 'params': {'width': 1.4}}, {'name': 'gain', 'params': {'gain_db': -1.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 5.0, 'low_cutoff_freq': 120.0, 'low_q_factor': 0.5, 'mid_gain_db': -3.0, 'mid_cutoff_freq': 500.0, 'mid_q_factor': 2.5, 'high_gain_db': 2.0, 'high_cutoff_freq': 3000.0, 'high_q_factor': 2.5}}, {'name': 'compressor', 'params': {'threshold_db': -18.0, 'ratio': 2.5, 'attack_ms': 20.0, 'release_ms': 75.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.02, 'feedback': 0.25, 'mix_ratio': 0.8}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio that contains Electronic/Fusion string section sounds. Can you tell me the mixing style used and the audio effect parameters of the reference audio?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. Based on the reference audio and the provided tool-based conversation, the audio effects are used in the following order: panner, stereo_widener, gain, equalizer, compressor, delay. This chain is intended to spatially position the sound, widen the stereo image, adjust the volume, shape the frequency response, control dynamics, and add depth through delay.\\nStep 2. The FX parameter prediction plan should follow a general approach: first, use the panner to set the stereo position slightly left. Then, apply the stereo_widener to enhance the stereo field without overwidening. Next, use the gain to balance the overall level. Apply the equalizer to emphasize low frequencies for warmth, cut mids for clarity, and boost highs for sparkle. Follow with the compressor to control dynamics with a moderate threshold and attack/release settings. Finally, use the delay to add subtle spatial depth with a short delay time and low feedback. Avoid overprocessing and maintain a natural, balanced sound.",
+            "tools": [
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.1
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -1.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 5.0,
+                        "low_cutoff_freq": 120.0,
+                        "low_q_factor": 0.5,
+                        "mid_gain_db": -3.0,
+                        "mid_cutoff_freq": 500.0,
+                        "mid_q_factor": 2.5,
+                        "high_gain_db": 2.0,
+                        "high_cutoff_freq": 3000.0,
+                        "high_q_factor": 2.5
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -18.0,
+                        "ratio": 2.5,
+                        "attack_ms": 20.0,
+                        "release_ms": 75.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.02,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.8
+                    }
+                }
+            ],
+            "content": "The mixing style for the reference audio is designed to enhance the clarity and spatial presence of the Electronic/Fusion string section. The effects are applied in the following order: panning, stereo widening, gain adjustment, equalization, compression, and delay. The panner slightly shifts the sound to the left. The stereo widener increases the width for a more immersive feel. The gain reduces the overall level slightly for balance. The equalizer boosts low frequencies for warmth, cuts mid frequencies to reduce muddiness, and boosts high frequencies for clarity. The compressor adds dynamic control with a moderate ratio. The delay adds subtle depth and space with a short delay time and low feedback."
+        }
+    ]
+}

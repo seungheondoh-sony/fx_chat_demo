@@ -1,0 +1,51 @@
+{
+    "id": "0b6c3ef0-857e-4ee6-91de-b5d5503795f9",
+    "filename": "PatternIsMovement_SaveMe_RAW_08_02",
+    "instrument": "electronic organ",
+    "genre": "Electronic/Fusion",
+    "fname": "PatternIsMovement_SaveMe",
+    "fx_chain": "[{'name': 'limiter', 'params': {'threshold_db': -12.0, 'release_ms': 300.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.25, 'feedback': 0.01, 'mix_ratio': 0.6}}, {'name': 'compressor', 'params': {'threshold_db': -35.0, 'ratio': 2.5, 'attack_ms': 375.0, 'release_ms': 50.0}}, {'name': 'distortion', 'params': {'drive_db': 16.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with Electronic/Fusion electronic organ sounds. Can you tell me the mixing style and the audio effect parameters used in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the effects are ordered as compressor -> distortion -> delay -> limiter. This sequence helps in controlling dynamics first, adding harmonic content, creating spatial depth, and finally ensuring loudness control. Step 2. For the parameter prediction plan, the compressor should be set with a low threshold and moderate ratio to tame the dynamics, the distortion with a medium drive to add warmth without over-saturation, the delay with a short time and low feedback to add subtle depth, and the limiter with a moderate threshold and release to control the output level without distortion.",
+            "tools": [
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -12.0,
+                        "release_ms": 300.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.25,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.6
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -35.0,
+                        "ratio": 2.5,
+                        "attack_ms": 375.0,
+                        "release_ms": 50.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 16.0
+                    }
+                }
+            ],
+            "content": "The mixing style uses a compressor to control dynamics, followed by a subtle distortion for warmth, a short delay for depth, and a limiter for final loudness control. The compressor (threshold: -35 dB, ratio: 2.5:1) smooths the signal, the distortion (drive: 16 dB) adds character, the delay (0.25 seconds, 1% feedback, 60% mix) adds spatiality, and the limiter (threshold: -12 dB, 300 ms release) prevents clipping."
+        }
+    ]
+}

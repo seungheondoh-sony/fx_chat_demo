@@ -1,0 +1,92 @@
+{
+    "id": "8a9c4022-9ea2-4cfd-87d3-f7ae8f8b5ae7",
+    "filename": "BigTroubles_Phantom_RAW_06_01",
+    "instrument": "male singer",
+    "genre": "Rock",
+    "fname": "BigTroubles_Phantom",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -15.0, 'ratio': 1.5, 'attack_ms': 65.0, 'release_ms': 100.0}}, {'name': 'gain', 'params': {'gain_db': -16.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.4, 'feedback': 0.01, 'mix_ratio': 0.3}}, {'name': 'limiter', 'params': {'threshold_db': -5.0, 'release_ms': 800.0}}, {'name': 'panner', 'params': {'pan': -0.7}}, {'name': 'distortion', 'params': {'drive_db': 14.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 14.0, 'low_cutoff_freq': 140.0, 'low_q_factor': 4.1, 'mid_gain_db': -16.0, 'mid_cutoff_freq': 1500.0, 'mid_q_factor': 4.1, 'high_gain_db': 6.0, 'high_cutoff_freq': 11000.0, 'high_q_factor': 3.6}}, {'name': 'reverb', 'params': {'room_size': 0.15, 'damping': 0.1, 'width': 0.05, 'mix_ratio': 0.7}}, {'name': 'stereo_widener', 'params': {'width': 1.3}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference Rock track with a male singer, and I want to know the mixing style and the audio effect parameters used. Can you help me with that?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain: compressor, gain, equalizer, distortion, panner, delay, reverb, stereo_widener, limiter. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters: use moderate compression with a slow attack and fast release to retain transients, apply a gain reduction to balance the level, boost lows and highs with EQ while cutting mids for clarity, add subtle distortion for warmth, pan the track slightly left, add a short and dry delay, apply minimal reverb with a small room size, widen the stereo image, and use a limiter to ensure the track stays below the desired ceiling.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -15.0,
+                        "ratio": 1.5,
+                        "attack_ms": 65.0,
+                        "release_ms": 100.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -16.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.4,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -5.0,
+                        "release_ms": 800.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.7
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 14.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 14.0,
+                        "low_cutoff_freq": 140.0,
+                        "low_q_factor": 4.1,
+                        "mid_gain_db": -16.0,
+                        "mid_cutoff_freq": 1500.0,
+                        "mid_q_factor": 4.1,
+                        "high_gain_db": 6.0,
+                        "high_cutoff_freq": 11000.0,
+                        "high_q_factor": 3.6
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.15,
+                        "damping": 0.1,
+                        "width": 0.05,
+                        "mix_ratio": 0.7
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.3
+                    }
+                }
+            ],
+            "content": "The mixing style of the reference Rock track includes compression to control dynamics, EQ for tonal shaping, light distortion for warmth, subtle reverb for space, and stereo widening for a full sound. The chain order is: compressor, gain, EQ, distortion, panner, delay, reverb, stereo widener, and limiter. Parameters are set to enhance clarity and presence while maintaining a balanced mix."
+        }
+    ]
+}

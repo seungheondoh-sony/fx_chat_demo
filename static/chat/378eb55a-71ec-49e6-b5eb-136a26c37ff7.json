@@ -1,0 +1,65 @@
+{
+    "id": "378eb55a-71ec-49e6-b5eb-136a26c37ff7",
+    "filename": "Lushlife_ToynbeeSuite_RAW_26_01",
+    "instrument": "male rapper",
+    "genre": "Rap",
+    "fname": "Lushlife_ToynbeeSuite",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': 2.0, 'low_cutoff_freq': 40.0, 'low_q_factor': 2.1, 'mid_gain_db': -16.0, 'mid_cutoff_freq': 2000.0, 'mid_q_factor': 0.1, 'high_gain_db': -4.0, 'high_cutoff_freq': 16000.0, 'high_q_factor': 1.6}}, {'name': 'delay', 'params': {'delay_seconds': 0.45, 'feedback': 0.01, 'mix_ratio': 0.4}}, {'name': 'limiter', 'params': {'threshold_db': -4.0, 'release_ms': 1000.0}}, {'name': 'reverb', 'params': {'room_size': 0.2, 'damping': 0.8, 'width': 0.5, 'mix_ratio': 0.7}}, {'name': 'panner', 'params': {'pan': -0.1}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with a Rap male rapper. Can you tell me the mixing style and the audio effect parameters used in the reference audio?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are: equalizer, delay, limiter, reverb, panner. Step 2. The FX parameter prediction plan is: Use the equalizer to enhance low frequencies and reduce mids for clarity, apply a subtle delay with low feedback for depth, use a limiter to control dynamics and prevent clipping, add a small reverb with moderate mix to create a sense of space, and pan slightly left to position the track in the stereo field.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 2.0,
+                        "low_cutoff_freq": 40.0,
+                        "low_q_factor": 2.1,
+                        "mid_gain_db": -16.0,
+                        "mid_cutoff_freq": 2000.0,
+                        "mid_q_factor": 0.1,
+                        "high_gain_db": -4.0,
+                        "high_cutoff_freq": 16000.0,
+                        "high_q_factor": 1.6
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.45,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -4.0,
+                        "release_ms": 1000.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.2,
+                        "damping": 0.8,
+                        "width": 0.5,
+                        "mix_ratio": 0.7
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.1
+                    }
+                }
+            ],
+            "content": "The mixing style includes an equalizer to enhance low frequencies, reduce mid-range, and slightly attenuate high frequencies. A short delay adds subtle depth, followed by a limiter to control peaks. A small reverb is applied for a natural space, and the signal is slightly panned left."
+        }
+    ]
+}

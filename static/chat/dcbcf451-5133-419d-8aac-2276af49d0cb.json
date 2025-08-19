@@ -1,0 +1,71 @@
+{
+    "id": "dcbcf451-5133-419d-8aac-2276af49d0cb",
+    "filename": "MatthewEntwistle_DontYouEver_RAW_07_01",
+    "instrument": "male singer",
+    "genre": "Jazz",
+    "fname": "MatthewEntwistle_DontYouEver",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 4.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 6.0, 'low_cutoff_freq': 100.0, 'low_q_factor': 2.0, 'mid_gain_db': -5.0, 'mid_cutoff_freq': 1000.0, 'mid_q_factor': 2.5, 'high_gain_db': 5.0, 'high_cutoff_freq': 6000.0, 'high_q_factor': 3.0}}, {'name': 'compressor', 'params': {'threshold_db': -13.0, 'ratio': 2.0, 'attack_ms': 30.0, 'release_ms': 125.0}}, {'name': 'reverb', 'params': {'room_size': 0.5, 'damping': 0.5, 'width': 0.5, 'mix_ratio': 1.0}}, {'name': 'stereo_widener', 'params': {'width': 1.1}}, {'name': 'panner', 'params': {'pan': 0.4}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with a Jazz male singer. I want to know the mixing style and the audio effect parameters used in the reference audio."
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are: gain, distortion, equalizer, compressor, reverb, stereo_widener, panner, and limiter. Step 2. The FX parameter prediction plan is as follows: use gain for initial level setting, apply distortion with moderate drive to add subtle warmth, use equalizer to enhance clarity and presence by boosting lows and highs and cutting mids, apply compression to control dynamics, add reverb for a natural sense of space, widen the stereo image slightly, pan the vocal to a position in the stereo field, and use a limiter to ensure the final output does not clip.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 4.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 6.0,
+                        "low_cutoff_freq": 100.0,
+                        "low_q_factor": 2.0,
+                        "mid_gain_db": -5.0,
+                        "mid_cutoff_freq": 1000.0,
+                        "mid_q_factor": 2.5,
+                        "high_gain_db": 5.0,
+                        "high_cutoff_freq": 6000.0,
+                        "high_q_factor": 3.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -13.0,
+                        "ratio": 2.0,
+                        "attack_ms": 30.0,
+                        "release_ms": 125.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.5,
+                        "damping": 0.5,
+                        "width": 0.5,
+                        "mix_ratio": 1.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.4
+                    }
+                }
+            ],
+            "content": "The plugin chain includes a distortion for subtle warmth, an equalizer to boost low and high frequencies while cutting mids, a compressor for dynamic control, a reverb for space, a stereo widener for imaging, and a panner to position the signal. These settings aim to enhance the vocal clarity and presence typical in Jazz recordings."
+        }
+    ]
+}

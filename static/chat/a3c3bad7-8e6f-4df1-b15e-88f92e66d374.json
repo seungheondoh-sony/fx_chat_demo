@@ -1,0 +1,83 @@
+{
+    "id": "a3c3bad7-8e6f-4df1-b15e-88f92e66d374",
+    "filename": "AimeeNorwich_Child_RAW_01_07",
+    "instrument": "toms",
+    "genre": "Singer/Songwriter",
+    "fname": "AimeeNorwich_Child",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -25.0, 'ratio': 5.5, 'attack_ms': 60.0, 'release_ms': 1000.0}}, {'name': 'panner', 'params': {'pan': -0.9}}, {'name': 'distortion', 'params': {'drive_db': 6.0}}, {'name': 'gain', 'params': {'gain_db': -16.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.05, 'feedback': 0.01, 'mix_ratio': 0.8}}, {'name': 'stereo_widener', 'params': {'width': 1.0}}, {'name': 'limiter', 'params': {'threshold_db': -13.0, 'release_ms': 300.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -4.0, 'low_cutoff_freq': 340.0, 'low_q_factor': 3.6, 'mid_gain_db': -8.0, 'mid_cutoff_freq': 1750.0, 'mid_q_factor': 3.1, 'high_gain_db': -20.0, 'high_cutoff_freq': 5000.0, 'high_q_factor': 3.1}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file of a Singer/Songwriter track with toms. I want to know the mixing style used in the reference audio. Can you provide the audio effect parameters that might have been used to achieve the sound in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The effects are ordered as: gain, distortion, compressor, equalizer, delay, panner, stereo_widener, and limiter. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Start with gain to adjust the input level, then apply distortion to add warmth, followed by compression to manage dynamics. Use the equalizer to shape the tonal balance, apply a short delay for depth, pan the toms for stereo placement, widen the stereo field, and finally use a limiter to control the final output level.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -25.0,
+                        "ratio": 5.5,
+                        "attack_ms": 60.0,
+                        "release_ms": 1000.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.9
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 6.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -16.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.05,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.8
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -13.0,
+                        "release_ms": 300.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -4.0,
+                        "low_cutoff_freq": 340.0,
+                        "low_q_factor": 3.6,
+                        "mid_gain_db": -8.0,
+                        "mid_cutoff_freq": 1750.0,
+                        "mid_q_factor": 3.1,
+                        "high_gain_db": -20.0,
+                        "high_cutoff_freq": 5000.0,
+                        "high_q_factor": 3.1
+                    }
+                }
+            ],
+            "content": "The mixing style for the toms in the reference audio likely involves a compressor to control dynamics, followed by a panner to place the toms on the left side. A subtle distortion adds warmth, and a gain stage reduces the overall level. A short delay adds depth with a low feedback. A stereo widener increases the width, and a limiter ensures the track stays within a safe dynamic range. An equalizer is used to cut low frequencies below 340Hz, reduce mids around 1750Hz, and cut high frequencies above 5000Hz for a balanced toms tone."
+        }
+    ]
+}

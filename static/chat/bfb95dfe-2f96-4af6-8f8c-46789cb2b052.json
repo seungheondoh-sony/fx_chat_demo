@@ -1,0 +1,59 @@
+{
+    "id": "bfb95dfe-2f96-4af6-8f8c-46789cb2b052",
+    "filename": "PeterMatthewBauer_YouAlwaysLookForSomeoneLost_RAW_02_04",
+    "instrument": "toms",
+    "genre": "Singer/Songwriter",
+    "fname": "PeterMatthewBauer_YouAlwaysLookForSomeoneLost",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': -4.0, 'low_cutoff_freq': 60.0, 'low_q_factor': 1.5, 'mid_gain_db': -6.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 1.5, 'high_gain_db': -1.0, 'high_cutoff_freq': 8000.0, 'high_q_factor': 2.5}}, {'name': 'gain', 'params': {'gain_db': 5.0}}, {'name': 'distortion', 'params': {'drive_db': 4.0}}, {'name': 'panner', 'params': {'pan': -0.6}}, {'name': 'stereo_widener', 'params': {'width': 1.3}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of Singer/Songwriter toms and I want to understand its mixing style. Can you provide the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The effects used in the chain are equalizer, gain, distortion, panner, and stereo widener. The order is: equalizer first for frequency shaping, followed by gain for level adjustment, then distortion to add warmth, panner for stereo placement, and stereo widener to enhance spatial width. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For the equalizer, cut low and mid frequencies to reduce muddiness and apply a slight high-frequency roll-off. The gain should be set to a moderate boost for proper level. The distortion should have a subtle drive to add warmth without over-saturation. The panner should be adjusted to place the toms on the left side of the stereo field. The stereo widener should be set to increase the width for a more expansive sound.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -4.0,
+                        "low_cutoff_freq": 60.0,
+                        "low_q_factor": 1.5,
+                        "mid_gain_db": -6.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 1.5,
+                        "high_gain_db": -1.0,
+                        "high_cutoff_freq": 8000.0,
+                        "high_q_factor": 2.5
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 5.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 4.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.6
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.3
+                    }
+                }
+            ],
+            "content": "The mixing style uses an equalizer to cut low frequencies below 60Hz and mid frequencies around 750Hz, with a slight high-frequency roll-off. A gain boost of 5dB is applied for level adjustment. Light distortion with 4dB drive adds warmth. The panner is set to -0.6 for left-side placement, and a stereo widener increases the width to 1.3 for a broader spatial feel."
+        }
+    ]
+}

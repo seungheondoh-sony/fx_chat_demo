@@ -1,0 +1,63 @@
+{
+    "id": "1b445377-3f30-4e7d-9f0f-5972f57e0bfd",
+    "filename": "EthanHein_GirlOnABridge_RAW_04_01",
+    "instrument": "string section",
+    "genre": "Electronic/Fusion",
+    "fname": "EthanHein_GirlOnABridge",
+    "fx_chain": "[{'name': 'limiter', 'params': {'threshold_db': -9.0, 'release_ms': 175.0}}, {'name': 'distortion', 'params': {'drive_db': 1.0}}, {'name': 'gain', 'params': {'gain_db': 5.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.16, 'feedback': 0.01, 'mix_ratio': 0.3}}, {'name': 'panner', 'params': {'pan': 0.5}}, {'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.35, 'width': 0.35, 'mix_ratio': 0.1}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with an Electronic/Fusion string section sound. Can you tell me the mixing style and the audio effect parameters used to achieve that sound?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are: gain, distortion, panner, delay, reverb, limiter. Step 2. The FX parameter prediction plan involves starting with a modest gain boost to set the signal level, applying light distortion for harmonic warmth, panning to create a stereo image, using a short delay for subtle textural depth, adding minimal reverb for space, and employing a limiter to control the final output level.",
+            "tools": [
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -9.0,
+                        "release_ms": 175.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 1.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 5.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.16,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.5
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.35,
+                        "width": 0.35,
+                        "mix_ratio": 0.1
+                    }
+                }
+            ],
+            "content": "The mixing style includes a subtle gain boost, light distortion for warmth, minimal reverb for depth, a short delay for texture, a panned stereo image, and a limiter for final level control."
+        }
+    ]
+}

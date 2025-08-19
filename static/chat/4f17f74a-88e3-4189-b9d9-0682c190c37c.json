@@ -1,0 +1,85 @@
+{
+    "id": "4f17f74a-88e3-4189-b9d9-0682c190c37c",
+    "filename": "TablaBreakbeatScience_Vger_RAW_09_02",
+    "instrument": "tabla",
+    "genre": "Electronic/Fusion",
+    "fname": "TablaBreakbeatScience_Vger",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.1, 'feedback': 0.01, 'mix_ratio': 0.7}}, {'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.4, 'width': 0.45, 'mix_ratio': 0.4}}, {'name': 'gain', 'params': {'gain_db': -6.0}}, {'name': 'panner', 'params': {'pan': 0.2}}, {'name': 'distortion', 'params': {'drive_db': 8.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -6.0, 'low_cutoff_freq': 120.0, 'low_q_factor': 2.0, 'mid_gain_db': -3.0, 'mid_cutoff_freq': 250.0, 'mid_q_factor': 3.0, 'high_gain_db': 6.0, 'high_cutoff_freq': 7000.0, 'high_q_factor': 1.0}}, {'name': 'stereo_widener', 'params': {'width': 1.1}}, {'name': 'compressor', 'params': {'threshold_db': -10.0, 'ratio': 1.5, 'attack_ms': 19.0, 'release_ms': 25.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Electronic/Fusion tabla sounds and want to understand the mixing style. Can you provide the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. The reference audio uses a compressor, equalizer, distortion, panner, stereo widener, delay, reverb, and gain in that order. Step 2. The compressor will likely have a moderate threshold and low ratio for gentle dynamic control, with fast attack and medium release. The equalizer will cut low frequencies to reduce rumble, slightly cut mids for clarity, and boost highs for brightness. The distortion will add a subtle harmonic layer with a low to moderate drive. The panner will slightly shift the sound to the right for stereo placement. The stereo widener will enhance the stereo field slightly. The delay will use a short time and low feedback for a tight echo effect. The reverb will have a small room size and moderate mix to add subtle depth. Finally, the gain will reduce the overall level slightly to balance the mix.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.1,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.7
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.4,
+                        "width": 0.45,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -6.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.2
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 8.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -6.0,
+                        "low_cutoff_freq": 120.0,
+                        "low_q_factor": 2.0,
+                        "mid_gain_db": -3.0,
+                        "mid_cutoff_freq": 250.0,
+                        "mid_q_factor": 3.0,
+                        "high_gain_db": 6.0,
+                        "high_cutoff_freq": 7000.0,
+                        "high_q_factor": 1.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "ratio": 1.5,
+                        "attack_ms": 19.0,
+                        "release_ms": 25.0
+                    }
+                }
+            ],
+            "content": "The plugin chain includes a compressor to control dynamics, followed by an equalizer to shape the frequency balance. A subtle distortion adds warmth, while a panner and stereo widener enhance spatiality. A short delay and reverb add depth and space. Finally, a gain stage adjusts the overall level. These settings help preserve the clarity and rhythmic punch of the tabla while adding a sense of space and warmth."
+        }
+    ]
+}

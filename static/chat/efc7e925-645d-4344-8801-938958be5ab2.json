@@ -1,0 +1,47 @@
+{
+    "id": "efc7e925-645d-4344-8801-938958be5ab2",
+    "filename": "PortStWillow_StayEven_RAW_03_06",
+    "instrument": "kick drum",
+    "genre": "Singer/Songwriter",
+    "fname": "PortStWillow_StayEven",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 1.3}}, {'name': 'delay', 'params': {'delay_seconds': 0.14, 'feedback': 0.01, 'mix_ratio': 1.0}}, {'name': 'panner', 'params': {'pan': -0.4}}, {'name': 'gain', 'params': {'gain_db': -6.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file of a Singer/Songwriter track with a kick drum. Can you tell me the mixing style and the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The existing chain includes gain, panner, delay, and stereo_widener. To complete a typical mixing and mastering chain for a kick drum, the following effects should be added in this order: equalizer for tonal shaping, compressor for dynamic control, distortion for harmonic enhancement, and limiter for final level control.\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For the equalizer, cut low frequencies below 60 Hz and boost the low-mid range to enhance body. The compressor should be set to a moderate threshold and ratio for dynamic control, with fast attack and medium release. Distortion should be applied subtly with low drive to add warmth. Finally, the limiter should be used to ensure the kick does not clip, with a threshold just below 0 dB and a medium release time.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.3
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.14,
+                        "feedback": 0.01,
+                        "mix_ratio": 1.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.4
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -6.0
+                    }
+                }
+            ],
+            "content": "The kick drum is processed with a gain reduction of -6 dB to lower its level slightly. It is panned slightly to the left (-0.4) for stereo placement. A short delay of 0.14 seconds with minimal feedback is added for subtle depth. The stereo widener is used to expand the stereo image by 1.3 times, giving the kick a wider presence in the mix."
+        }
+    ]
+}

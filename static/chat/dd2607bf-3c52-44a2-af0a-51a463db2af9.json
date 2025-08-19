@@ -1,0 +1,57 @@
+{
+    "id": "dd2607bf-3c52-44a2-af0a-51a463db2af9",
+    "filename": "Lushlife_ToynbeeSuite_RAW_26_01",
+    "instrument": "male rapper",
+    "genre": "Rap",
+    "fname": "Lushlife_ToynbeeSuite",
+    "fx_chain": "[{'name': 'limiter', 'params': {'threshold_db': -10.0, 'release_ms': 50.0}}, {'name': 'reverb', 'params': {'room_size': 0.35, 'damping': 0.3, 'width': 0.55, 'mix_ratio': 0.6}}, {'name': 'equalizer', 'params': {'low_gain_db': -3.0, 'low_cutoff_freq': 80.0, 'low_q_factor': 3.0, 'mid_gain_db': -4.0, 'mid_cutoff_freq': 1000.0, 'mid_q_factor': 3.0, 'high_gain_db': -1.0, 'high_cutoff_freq': 5000.0, 'high_q_factor': 2.5}}, {'name': 'gain', 'params': {'gain_db': -5.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a rap track with a male rapper. I want to know the mixing style and the audio effect parameters used in this reference. I'm a beginner, so I need some guidance."
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The reference uses gain, equalizer, reverb, and limiter in that order. Step 2. Create an FX parameter prediction plan. The gain will be set to a moderate reduction to prevent clipping. The equalizer will focus on subtle cuts in low, mid, and high frequencies to improve clarity. The reverb will add a small amount of space with a balanced mix ratio and moderate room size. The limiter will be used to control peaks with a threshold that allows dynamic range while preventing excessive levels.",
+            "tools": [
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "release_ms": 50.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.35,
+                        "damping": 0.3,
+                        "width": 0.55,
+                        "mix_ratio": 0.6
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -3.0,
+                        "low_cutoff_freq": 80.0,
+                        "low_q_factor": 3.0,
+                        "mid_gain_db": -4.0,
+                        "mid_cutoff_freq": 1000.0,
+                        "mid_q_factor": 3.0,
+                        "high_gain_db": -1.0,
+                        "high_cutoff_freq": 5000.0,
+                        "high_q_factor": 2.5
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -5.0
+                    }
+                }
+            ],
+            "content": "The mixing style involves a subtle chain of effects to enhance clarity and depth. The signal starts with a gain reduction of -5 dB for level control. Next, an equalizer gently cuts low frequencies below 80 Hz, mid frequencies around 1000 Hz, and slightly tames high frequencies above 5000 Hz for a balanced tone. A small reverb is added to add space, with a mix ratio of 60% and a compact room setting. Finally, a limiter ensures the track stays within a safe dynamic range with a threshold of -10 dB and a fast release time."
+        }
+    ]
+}

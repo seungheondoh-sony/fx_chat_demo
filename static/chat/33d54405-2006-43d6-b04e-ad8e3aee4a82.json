@@ -1,0 +1,33 @@
+{
+    "id": "33d54405-2006-43d6-b04e-ad8e3aee4a82",
+    "filename": "TablaBreakbeatScience_MiloVsMongo_RAW_09_02",
+    "instrument": "tabla",
+    "genre": "Electronic/Fusion",
+    "fname": "TablaBreakbeatScience_MiloVsMongo",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': -4.0}}, {'name': 'stereo_widener', 'params': {'width': 0.8}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio that contains Electronic/Fusion tabla sounds. I want to understand the mixing style of the reference audio and get the audio effect parameters used. Can you help me with that?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Based on the characteristics of Electronic/Fusion tabla sounds, a typical post-production chain may include gain control, equalization, compression, distortion, stereo widening, delay, reverb, and limiting to shape the sound dynamically and spatially. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Start with a subtle gain adjustment to balance the signal, apply an equalizer to carve out space in the frequency spectrum, use compression for dynamic control, add light distortion for warmth, widen the stereo image, apply delay for rhythmic depth, add reverb for spatial ambience, and finish with a limiter to control peak levels.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -4.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.8
+                    }
+                }
+            ],
+            "content": "The mixing style likely uses a clean and balanced approach with a focus on clarity and spatial positioning. A gain reduction of -4 dB ensures the sound sits well in the mix without overpowering, while a stereo widener with 0.8 width enhances the sense of space and fullness for the tabla elements."
+        }
+    ]
+}

@@ -1,0 +1,62 @@
+{
+    "id": "1c767dff-0c98-4870-9ba1-dbce4a4ea6b2",
+    "filename": "MusicDelta_Vivaldi_RAW_03_01",
+    "instrument": "cello",
+    "genre": "Classical",
+    "fname": "MusicDelta_Vivaldi",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': 6.0, 'low_cutoff_freq': 120.0, 'low_q_factor': 2.5, 'mid_gain_db': -6.0, 'mid_cutoff_freq': 500.0, 'mid_q_factor': 1.5, 'high_gain_db': -1.0, 'high_cutoff_freq': 5500.0, 'high_q_factor': 1.0}}, {'name': 'compressor', 'params': {'threshold_db': -14.0, 'ratio': 3.0, 'attack_ms': 26.0, 'release_ms': 200.0}}, {'name': 'distortion', 'params': {'drive_db': 2.0}}, {'name': 'panner', 'params': {'pan': -0.5}}, {'name': 'stereo_widener', 'params': {'width': 1.4}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with classical cello sounds. I would like to know the mixing style of the reference and the audio effect parameters used. Can you help me with that?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1: From the reference audio, the category and order of audio effects in the chain are: equalizer, compressor, distortion, panner, and stereo_widener. Step 2: The FX parameter prediction plan will generally aim to boost low frequencies for warmth, reduce mid frequencies for clarity, and slightly cut highs for a natural sound. Compression will be used to control dynamics with a moderate ratio and fast attack. Distortion will add subtle harmonic content. Panning will place the cello slightly to the left, and stereo widening will enhance the stereo field without overwidening.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 6.0,
+                        "low_cutoff_freq": 120.0,
+                        "low_q_factor": 2.5,
+                        "mid_gain_db": -6.0,
+                        "mid_cutoff_freq": 500.0,
+                        "mid_q_factor": 1.5,
+                        "high_gain_db": -1.0,
+                        "high_cutoff_freq": 5500.0,
+                        "high_q_factor": 1.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -14.0,
+                        "ratio": 3.0,
+                        "attack_ms": 26.0,
+                        "release_ms": 200.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 2.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.5
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                }
+            ],
+            "content": "The mixing style for the classical cello involves a carefully balanced chain of audio effects. It starts with an equalizer to enhance low frequencies for warmth, cut mid frequencies to reduce muddiness, and slightly reduce high frequencies for a smooth top end. A compressor is then used to control dynamics with a moderate ratio. A subtle distortion adds slight harmonic richness. The sound is panned slightly to the left and widened for a more immersive stereo image."
+        }
+    ]
+}

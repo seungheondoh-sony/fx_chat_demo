@@ -1,0 +1,50 @@
+{
+    "id": "4125e3f1-b0be-4518-a654-c30c1a756ee3",
+    "filename": "AimeeNorwich_Child_RAW_01_07",
+    "instrument": "toms",
+    "genre": "Singer/Songwriter",
+    "fname": "AimeeNorwich_Child",
+    "fx_chain": "[{'name': 'panner', 'params': {'pan': -0.3}}, {'name': 'distortion', 'params': {'drive_db': 20.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.1, 'feedback': 0.25, 'mix_ratio': 0.3}}, {'name': 'reverb', 'params': {'room_size': 0.65, 'damping': 0.85, 'width': 0.9, 'mix_ratio': 1.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Singer/Songwriter toms sounds and I want to know the mixing style. Can you provide a plugin chain and explain the settings?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. Based on the reference audio for Singer/Songwriter toms, the typical mixing style includes panning to position the toms in the stereo field, applying subtle distortion for warmth, using a delay to add rhythmic depth, and reverb to create a sense of space. Step 2. The FX parameter prediction plan involves setting the panner for a leftward position, the distortion for a low to moderate drive to add subtle saturation, the delay for a short time with moderate feedback and mix to enhance rhythm, and the reverb for a medium room size with high damping and wide stereo to blend naturally into the mix.",
+            "tools": [
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.3
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 20.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.1,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.65,
+                        "damping": 0.85,
+                        "width": 0.9,
+                        "mix_ratio": 1.0
+                    }
+                }
+            ],
+            "content": "The plugin chain includes a panner set to -0.3 for slight left positioning, a distortion with 20 dB drive for subtle grit, a delay with 0.1s time, 25% feedback, and 30% mix for rhythm, and a reverb with medium room size (0.65), high damping (0.85), wide stereo (0.9), and full wet mix for depth."
+        }
+    ]
+}

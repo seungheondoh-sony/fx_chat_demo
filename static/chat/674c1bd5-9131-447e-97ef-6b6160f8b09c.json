@@ -1,0 +1,33 @@
+{
+    "id": "674c1bd5-9131-447e-97ef-6b6160f8b09c",
+    "filename": "SweetLights_YouLetMeDown_RAW_06_14",
+    "instrument": "snare drum",
+    "genre": "Pop",
+    "fname": "SweetLights_YouLetMeDown",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 2.0}}, {'name': 'gain', 'params': {'gain_db': 6.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Pop snare drum sounds. Can you help me figure out the mixing style and the audio effects used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The typical chain for a Pop snare includes a gain to boost the level, followed by distortion for harmonic content, then an equalizer to shape the tone, a compressor to control dynamics, reverb or delay for spatial depth, and finally a limiter for final level control. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The gain should be set to a moderate boost, the distortion to a subtle drive, the equalizer to enhance clarity and presence, the compressor to a gentle ratio with fast attack and medium release, reverb or delay for a small amount of space, and the limiter to prevent clipping while maintaining headroom.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 2.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 6.0
+                    }
+                }
+            ],
+            "content": "Based on the reference audio, a typical mixing approach for a Pop snare includes light distortion for added grit and a gain boost to sit well in the mix. A distortion plugin with 2 dB of drive and a gain plugin with 6 dB of boost can achieve this style."
+        }
+    ]
+}

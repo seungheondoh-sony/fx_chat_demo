@@ -1,0 +1,57 @@
+{
+    "id": "2b006032-5b03-4735-9881-cfdbbc8b6db5",
+    "filename": "DeadMilkmen_PrisonersCinema_RAW_05_01",
+    "instrument": "shaker",
+    "genre": "Rock",
+    "fname": "DeadMilkmen_PrisonersCinema",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -25.0, 'ratio': 1.0, 'attack_ms': 380.0, 'release_ms': 50.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.45, 'feedback': 0.25, 'mix_ratio': 0.1}}, {'name': 'distortion', 'params': {'drive_db': 16.0}}, {'name': 'limiter', 'params': {'threshold_db': -10.0, 'release_ms': 600.0}}, {'name': 'stereo_widener', 'params': {'width': 0.6}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock shaker sounds and I want to know the mixing style used. Can you provide the audio effect parameters that might be used in this type of track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1: From the reference audio of Rock shaker sounds, the audio effects in the chain are likely ordered as: gain \u2192 equalizer \u2192 compressor \u2192 distortion \u2192 panner \u2192 stereo_widener \u2192 delay \u2192 reverb \u2192 limiter. This order ensures level matching, tone shaping, dynamic control, character addition, spatial placement, and final loudness control. Step 2: The FX parameter prediction plan involves using gain to set an optimal input level, equalizer to carve out frequencies for clarity, compressor to tame dynamics, distortion to add harmonic richness, panner to place the sound in the stereo field, stereo_widener to enhance width, delay for subtle echo, reverb for spatial depth, and limiter to control peak levels.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -25.0,
+                        "ratio": 1.0,
+                        "attack_ms": 380.0,
+                        "release_ms": 50.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.45,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.1
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 16.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "release_ms": 600.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.6
+                    }
+                }
+            ],
+            "content": "The mixing style for the Rock shaker sounds likely involves a compressor to control dynamics, a distortion plugin to add grit, a stereo widener to enhance spatiality, a delay for subtle depth, and a limiter to ensure loudness. The order is: compressor \u2192 distortion \u2192 stereo widener \u2192 delay \u2192 limiter. Parameters are set to balance clarity and character."
+        }
+    ]
+}

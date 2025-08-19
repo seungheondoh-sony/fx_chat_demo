@@ -1,0 +1,44 @@
+{
+    "id": "b87b014c-c710-4018-80c8-d589a5e2be8e",
+    "filename": "SecretMountains_HighHorse_RAW_07_04",
+    "instrument": "piano",
+    "genre": "Pop",
+    "fname": "SecretMountains_HighHorse",
+    "fx_chain": "[{'name': 'reverb', 'params': {'room_size': 0.4, 'damping': 0.55, 'width': 0.5, 'mix_ratio': 0.2}}, {'name': 'distortion', 'params': {'drive_db': 8.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.17, 'feedback': 0.01, 'mix_ratio': 0.9}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Pop piano sounds and I would like to know the mixing style. Can you tell me the audio effect parameters used in the reference audio?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The chain consists of reverb, distortion, and delay, in that order. Step 2. Create an FX parameter prediction plan: For reverb, start with a small room size to create intimacy, moderate damping to control decay, and a low mix ratio for subtle depth. For distortion, use a low to moderate drive to add warmth without harshness. For delay, set a short delay time for rhythmic emphasis, minimal feedback to avoid excessive repeats, and a high mix ratio to blend the echoes into the mix.",
+            "tools": [
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.4,
+                        "damping": 0.55,
+                        "width": 0.5,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 8.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.17,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.9
+                    }
+                }
+            ],
+            "content": "The reference audio likely uses a reverb with a small room size, moderate damping, and a subtle mix ratio to add depth. A light distortion with 8 dB of drive enhances the warmth, and a short delay with low feedback and high mix ratio adds a slight spatial effect. The effect order is reverb first, then distortion, followed by delay."
+        }
+    ]
+}

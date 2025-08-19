@@ -1,0 +1,50 @@
+{
+    "id": "2556dd19-0e80-4d85-aaf0-80560f67834b",
+    "filename": "InvisibleFamiliars_DisturbingWildlife_RAW_03_03",
+    "instrument": "trumpet",
+    "genre": "Singer/Songwriter",
+    "fname": "InvisibleFamiliars_DisturbingWildlife",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': -5.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.03, 'feedback': 0.25, 'mix_ratio': 0.7}}, {'name': 'stereo_widener', 'params': {'width': 1.1}}, {'name': 'compressor', 'params': {'threshold_db': -13.0, 'ratio': 1.0, 'attack_ms': 13.0, 'release_ms': 250.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Singer/Songwriter style trumpet track and want to know the mixing style. Can you help me find the audio effect parameters used in the reference audio?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The typical mixing order for a trumpet track in a Singer/Songwriter style would likely follow a standard signal processing order: gain control to set the input level, distortion for tonal shaping if needed, compression for dynamic control, EQ for tonal balance, reverb for space, and a limiter for final level control. Panning and stereo widening may also be used to position the trumpet in the stereo field. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For the gain, slightly reduce the input level to sit the trumpet in the mix. If distortion is used, apply a subtle amount for warmth. For compression, set a moderate threshold and a gentle ratio to control dynamics without squashing the performance. Use EQ to boost or cut specific frequency ranges for clarity and presence. Apply reverb with a medium room size and damping for a natural sense of space. Finally, use a limiter to ensure the output doesn't clip. Adjust panning and stereo widening to place the trumpet in the stereo image without overpowering other elements.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -5.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.03,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.7
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -13.0,
+                        "ratio": 1.0,
+                        "attack_ms": 13.0,
+                        "release_ms": 250.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the trumpet uses a gain reduction of -5 dB to lower the level, followed by a short delay with 0.03 seconds delay time, 25% feedback, and 70% mix ratio to add subtle spatial depth. A stereo widener is applied with 10% width to enhance the stereo image, and a compressor with a threshold of -13 dB, 1:1 ratio, 13 ms attack, and 250 ms release is used to smooth the dynamics."
+        }
+    ]
+}

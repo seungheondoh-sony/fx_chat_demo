@@ -1,0 +1,57 @@
+{
+    "id": "d2efa0a1-72b4-4118-b1b7-bfcc3fc91ab3",
+    "filename": "MusicDelta_FusionJazz_RAW_06_01",
+    "instrument": "trumpet",
+    "genre": "Jazz",
+    "fname": "MusicDelta_FusionJazz",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 7.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 1.0, 'low_cutoff_freq': 80.0, 'low_q_factor': 2.5, 'mid_gain_db': -3.0, 'mid_cutoff_freq': 250.0, 'mid_q_factor': 2.0, 'high_gain_db': -1.0, 'high_cutoff_freq': 2500.0, 'high_q_factor': 3.0}}, {'name': 'limiter', 'params': {'threshold_db': -10.0, 'release_ms': 125.0}}, {'name': 'compressor', 'params': {'threshold_db': -13.0, 'ratio': 2.5, 'attack_ms': 10.0, 'release_ms': 275.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with a Jazz trumpet sound, and I want to know the mixing style used in it. Can you help me identify the audio effect parameters used in the track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1: From the reference audio, identify the category and order of audio effects in the chain. The typical order for a Jazz trumpet mix might be Gain for input level, followed by Equalizer for tonal shaping, Distortion for warmth, Compressor for dynamic control, Reverb for spatial depth, Delay for echo effect, Limiter for final output control, and Panner or Stereo Widener for spatial positioning. Step 2: Create an FX parameter prediction plan. Start with Gain to set the input level, use Equalizer to enhance or cut specific frequencies, apply Distortion with moderate drive, set Compressor with a medium threshold and ratio for dynamic control, add Reverb with a medium room size and mix, use Delay with a short time and low feedback for subtle echoes, apply Limiter to prevent clipping, and use Panner or Stereo Widener to adjust stereo positioning.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 7.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 1.0,
+                        "low_cutoff_freq": 80.0,
+                        "low_q_factor": 2.5,
+                        "mid_gain_db": -3.0,
+                        "mid_cutoff_freq": 250.0,
+                        "mid_q_factor": 2.0,
+                        "high_gain_db": -1.0,
+                        "high_cutoff_freq": 2500.0,
+                        "high_q_factor": 3.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "release_ms": 125.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -13.0,
+                        "ratio": 2.5,
+                        "attack_ms": 10.0,
+                        "release_ms": 275.0
+                    }
+                }
+            ],
+            "content": "The mixing style includes a Distortion plugin with 7 dB drive for subtle warmth, followed by an Equalizer boosting low frequencies at 80 Hz, cutting mids at 250 Hz, and slightly reducing highs at 2500 Hz. A Compressor with a 2.5:1 ratio and a Limiter at -10 dB threshold are used for dynamic control and final loudness."
+        }
+    ]
+}

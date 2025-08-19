@@ -1,0 +1,92 @@
+{
+    "id": "ab60dcfb-8e10-47a2-85ff-55f9f504d595",
+    "filename": "AimeeNorwich_Child_RAW_01_07",
+    "instrument": "toms",
+    "genre": "Singer/Songwriter",
+    "fname": "AimeeNorwich_Child",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 1.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 16.0, 'low_cutoff_freq': 380.0, 'low_q_factor': 3.1, 'mid_gain_db': -12.0, 'mid_cutoff_freq': 500.0, 'mid_q_factor': 0.6, 'high_gain_db': -20.0, 'high_cutoff_freq': 8000.0, 'high_q_factor': 1.1}}, {'name': 'limiter', 'params': {'threshold_db': -7.0, 'release_ms': 450.0}}, {'name': 'compressor', 'params': {'threshold_db': -5.0, 'ratio': 4.5, 'attack_ms': 110.0, 'release_ms': 650.0}}, {'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.35, 'width': 0.85, 'mix_ratio': 0.3}}, {'name': 'delay', 'params': {'delay_seconds': 0.5, 'feedback': 0.25, 'mix_ratio': 0.9}}, {'name': 'panner', 'params': {'pan': 0.6}}, {'name': 'distortion', 'params': {'drive_db': 10.0}}, {'name': 'gain', 'params': {'gain_db': 18.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file that contains Singer/Songwriter-style toms. Can you help me identify the mixing style and suggest the audio effect parameters used in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The typical chain for toms in a Singer/Songwriter style is: gain, distortion, equalizer, compressor, reverb, delay, panner, stereo_widener, and limiter. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Gain should be used for initial volume adjustment; distortion adds subtle saturation; EQ enhances low frequencies and tames mids and highs; compression controls dynamics; reverb and delay add depth and ambience; panner and stereo_widener control spatial placement; limiter ensures loudness consistency.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 16.0,
+                        "low_cutoff_freq": 380.0,
+                        "low_q_factor": 3.1,
+                        "mid_gain_db": -12.0,
+                        "mid_cutoff_freq": 500.0,
+                        "mid_q_factor": 0.6,
+                        "high_gain_db": -20.0,
+                        "high_cutoff_freq": 8000.0,
+                        "high_q_factor": 1.1
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -7.0,
+                        "release_ms": 450.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -5.0,
+                        "ratio": 4.5,
+                        "attack_ms": 110.0,
+                        "release_ms": 650.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.35,
+                        "width": 0.85,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.5,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.9
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.6
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 10.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 18.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the Singer/Songwriter toms involves enhancing warmth, clarity, and depth. The plugin chain starts with a gain boost, followed by an EQ to emphasize low frequencies and reduce muddiness and harsh highs. A distortion plugin adds subtle grit. Compression controls dynamics, while reverb and delay add space and ambience. A limiter ensures a consistent loudness level. The stereo widener and panner help position the toms in the stereo field."
+        }
+    ]
+}

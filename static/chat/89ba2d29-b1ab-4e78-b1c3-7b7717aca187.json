@@ -1,0 +1,71 @@
+{
+    "id": "89ba2d29-b1ab-4e78-b1c3-7b7717aca187",
+    "filename": "TablaBreakbeatScience_MiloVsMongo_RAW_09_02",
+    "instrument": "tabla",
+    "genre": "Electronic/Fusion",
+    "fname": "TablaBreakbeatScience_MiloVsMongo",
+    "fx_chain": "[{'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.35, 'width': 0.55, 'mix_ratio': 0.1}}, {'name': 'limiter', 'params': {'threshold_db': -10.0, 'release_ms': 150.0}}, {'name': 'distortion', 'params': {'drive_db': 2.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.04, 'feedback': 0.25, 'mix_ratio': 0.4}}, {'name': 'stereo_widener', 'params': {'width': 1.1}}, {'name': 'equalizer', 'params': {'low_gain_db': 6.0, 'low_cutoff_freq': 100.0, 'low_q_factor': 0.5, 'mid_gain_db': -2.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 3.0, 'high_gain_db': -4.0, 'high_cutoff_freq': 5000.0, 'high_q_factor': 3.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file that contains Electronic/Fusion tabla sounds. I want to understand the mixing style used in it and get the audio effect parameters used. Can you help me with that?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The effects are in the order: gain, equalizer, distortion, delay, reverb, stereo_widener, compressor, limiter, panner. This order ensures tonal shaping first, followed by spatial and dynamic processing.\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Start with gain to set a suitable input level. Use the equalizer to carve out the desired frequency balance. Apply distortion for harmonic richness, followed by delay for rhythmic depth. Add reverb to enhance spatial characteristics. Use the stereo widener to expand the stereo image. Apply compression to control dynamics. Finally, use a limiter to prevent clipping and a panner to place the sound in the stereo field.",
+            "tools": [
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.35,
+                        "width": 0.55,
+                        "mix_ratio": 0.1
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "release_ms": 150.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 2.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.04,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 6.0,
+                        "low_cutoff_freq": 100.0,
+                        "low_q_factor": 0.5,
+                        "mid_gain_db": -2.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 3.0,
+                        "high_gain_db": -4.0,
+                        "high_cutoff_freq": 5000.0,
+                        "high_q_factor": 3.0
+                    }
+                }
+            ],
+            "content": "The mixing style involves enhancing the tabla sounds with subtle reverb for depth, a distortion plugin for added grit, and a delay for rhythmic space. The stereo widener expands the soundstage slightly, while the equalizer boosts low frequencies for punch and cuts mid and high frequencies to reduce harshness. A limiter ensures consistent loudness."
+        }
+    ]
+}

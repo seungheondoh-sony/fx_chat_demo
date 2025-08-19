@@ -1,0 +1,36 @@
+{
+    "id": "c632e540-e537-4d0c-a552-2ef7572f49fc",
+    "filename": "HopAlong_SisterCities_RAW_04_11",
+    "instrument": "toms",
+    "genre": "Rock",
+    "fname": "HopAlong_SisterCities",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.11, 'feedback': 0.25, 'mix_ratio': 0.9}}, {'name': 'limiter', 'params': {'threshold_db': -3.0, 'release_ms': 275.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track with Rock toms. Can you help me identify the mixing style and suggest audio effect parameters similar to the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The reference uses delay and limiter, so likely the chain is: gain -> equalizer -> compressor -> distortion -> delay -> limiter -> panner -> stereo_widener. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Start with gain to set proper input level, use equalizer to shape the tonal balance, apply compressor to manage dynamics, add distortion for warmth, use delay for spatial depth, apply limiter to prevent clipping, pan for stereo placement, and stereo_widener to enhance the width.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.11,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.9
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -3.0,
+                        "release_ms": 275.0
+                    }
+                }
+            ],
+            "content": "The effect chain includes a delay plugin with a short delay time for rhythmic repetition and a limiter to control dynamic peaks. This setup enhances the depth and clarity of Rock toms while maintaining loudness."
+        }
+    ]
+}

@@ -1,0 +1,92 @@
+{
+    "id": "0bc5e893-3358-4f9b-aa8a-84d514dd7fc0",
+    "filename": "FruitCathedral_KeepMeRunnin_RAW_04_01",
+    "instrument": "vocalists",
+    "genre": "Singer/Songwriter",
+    "fname": "FruitCathedral_KeepMeRunnin",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 5.0}}, {'name': 'panner', 'params': {'pan': -0.2}}, {'name': 'gain', 'params': {'gain_db': -5.0}}, {'name': 'stereo_widener', 'params': {'width': 1.2}}, {'name': 'equalizer', 'params': {'low_gain_db': 3.0, 'low_cutoff_freq': 120.0, 'low_q_factor': 2.5, 'mid_gain_db': -3.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 1.0, 'high_gain_db': -6.0, 'high_cutoff_freq': 2000.0, 'high_q_factor': 2.0}}, {'name': 'limiter', 'params': {'threshold_db': -3.0, 'release_ms': 250.0}}, {'name': 'compressor', 'params': {'threshold_db': -18.0, 'ratio': 1.5, 'attack_ms': 22.0, 'release_ms': 100.0}}, {'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.35, 'width': 0.35, 'mix_ratio': 0.5}}, {'name': 'delay', 'params': {'delay_seconds': 0.09, 'feedback': 0.25, 'mix_ratio': 0.7}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track with a Singer/Songwriter vocal style. Can you analyze the mixing style and provide the audio effect parameters used in the track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain: gain, distortion, panner, equalizer, compressor, reverb, delay, stereo_widener, limiter. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters: start with a small gain reduction to set the vocal level, apply a subtle distortion to add warmth, pan slightly left to create space in the stereo image, use the equalizer to boost low frequencies for body and cut mids and highs for clarity, apply a gentle compressor to control dynamics, add a small amount of reverb for a sense of space, use a short delay for subtle depth, widen the stereo field slightly with a stereo widener, and finally use a limiter to prevent clipping and ensure consistent output levels.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 5.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.2
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -5.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 3.0,
+                        "low_cutoff_freq": 120.0,
+                        "low_q_factor": 2.5,
+                        "mid_gain_db": -3.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 1.0,
+                        "high_gain_db": -6.0,
+                        "high_cutoff_freq": 2000.0,
+                        "high_q_factor": 2.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -3.0,
+                        "release_ms": 250.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -18.0,
+                        "ratio": 1.5,
+                        "attack_ms": 22.0,
+                        "release_ms": 100.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.35,
+                        "width": 0.35,
+                        "mix_ratio": 0.5
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.09,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.7
+                    }
+                }
+            ],
+            "content": "The mixing style of the reference audio likely uses a chain starting with a subtle distortion for warmth, followed by a slight left pan. A gain reduction ensures the vocal sits well in the mix. The stereo widener adds a gentle width, while the equalizer boosts low frequencies for body and cuts mids and highs for clarity. A limiter prevents clipping, and a compressor gently tames dynamics. Reverb adds a small sense of space, and a short delay adds subtle depth. The settings are optimized for a natural and intimate Singer/Songwriter vocal style."
+        }
+    ]
+}

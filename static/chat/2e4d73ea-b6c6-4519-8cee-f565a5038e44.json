@@ -1,0 +1,65 @@
+{
+    "id": "2e4d73ea-b6c6-4519-8cee-f565a5038e44",
+    "filename": "StrandOfOaks_Spacestation_RAW_03_04",
+    "instrument": "kick drum",
+    "genre": "Pop",
+    "fname": "StrandOfOaks_Spacestation",
+    "fx_chain": "[{'name': 'limiter', 'params': {'threshold_db': -7.0, 'release_ms': 175.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -3.0, 'low_cutoff_freq': 80.0, 'low_q_factor': 2.5, 'mid_gain_db': 1.0, 'mid_cutoff_freq': 500.0, 'mid_q_factor': 1.5, 'high_gain_db': 4.0, 'high_cutoff_freq': 5000.0, 'high_q_factor': 3.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.14, 'feedback': 0.01, 'mix_ratio': 0.7}}, {'name': 'compressor', 'params': {'threshold_db': -18.0, 'ratio': 2.0, 'attack_ms': 10.0, 'release_ms': 100.0}}, {'name': 'distortion', 'params': {'drive_db': 1.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with Pop kick drum sounds. I want to understand its mixing style and get the audio effect parameters used in it."
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The chain starts with a compressor to manage dynamics, followed by a distortion for subtle saturation, then an equalizer for frequency shaping, a delay for depth, and ends with a limiter for loudness control. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For the compressor, set a moderate threshold and a low ratio with a fast attack and medium release to tame transients. For the distortion, use a low drive to add warmth without over-saturation. For the equalizer, cut low frequencies slightly to reduce muddiness, boost mids for presence, and enhance highs for clarity. For the delay, use a short delay time with low feedback and a balanced mix to add subtle depth. For the limiter, set a threshold just below 0 dB to prevent clipping and a medium release to maintain a natural feel.",
+            "tools": [
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -7.0,
+                        "release_ms": 175.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -3.0,
+                        "low_cutoff_freq": 80.0,
+                        "low_q_factor": 2.5,
+                        "mid_gain_db": 1.0,
+                        "mid_cutoff_freq": 500.0,
+                        "mid_q_factor": 1.5,
+                        "high_gain_db": 4.0,
+                        "high_cutoff_freq": 5000.0,
+                        "high_q_factor": 3.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.14,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.7
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -18.0,
+                        "ratio": 2.0,
+                        "attack_ms": 10.0,
+                        "release_ms": 100.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 1.0
+                    }
+                }
+            ],
+            "content": "Here's a suggested plugin chain for the Pop kick drum sound: Start with a compressor to control dynamics, add a subtle distortion for warmth, use an equalizer to shape the frequency response, apply a short delay for depth, and finish with a limiter to ensure consistent loudness."
+        }
+    ]
+}

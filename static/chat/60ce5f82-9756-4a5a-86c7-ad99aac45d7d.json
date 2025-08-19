@@ -1,0 +1,50 @@
+{
+    "id": "60ce5f82-9756-4a5a-86c7-ad99aac45d7d",
+    "filename": "StrandOfOaks_Spacestation_RAW_03_04",
+    "instrument": "kick drum",
+    "genre": "Pop",
+    "fname": "StrandOfOaks_Spacestation",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 7.0}}, {'name': 'reverb', 'params': {'room_size': 0.4, 'damping': 0.35, 'width': 0.5, 'mix_ratio': 0.4}}, {'name': 'equalizer', 'params': {'low_gain_db': -4.0, 'low_cutoff_freq': 120.0, 'low_q_factor': 0.5, 'mid_gain_db': 4.0, 'mid_cutoff_freq': 500.0, 'mid_q_factor': 2.5, 'high_gain_db': -5.0, 'high_cutoff_freq': 3500.0, 'high_q_factor': 1.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of Pop kick drum sounds and I want to understand its mixing style. Can you provide the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The effects in the chain are: distortion, reverb, and equalizer.\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For the distortion, set a moderate drive to add warmth without over-saturation. For the reverb, use a small room size and a balanced dry/wet mix to add subtle space. For the equalizer, cut low frequencies to reduce muddiness, boost mid-range for presence, and cut high frequencies for clarity.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 7.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.4,
+                        "damping": 0.35,
+                        "width": 0.5,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -4.0,
+                        "low_cutoff_freq": 120.0,
+                        "low_q_factor": 0.5,
+                        "mid_gain_db": 4.0,
+                        "mid_cutoff_freq": 500.0,
+                        "mid_q_factor": 2.5,
+                        "high_gain_db": -5.0,
+                        "high_cutoff_freq": 3500.0,
+                        "high_q_factor": 1.0
+                    }
+                }
+            ],
+            "content": "The mixing chain includes an equalizer to shape the kick's frequency, with a distortion plugin to add subtle saturation, and a reverb to add space. The equalizer cuts low frequencies below 120 Hz, boosts mid-range around 500 Hz, and cuts high frequencies above 3500 Hz. The distortion adds 7 dB of drive for warmth. The reverb has a small room size and moderate mix for a clean pop sound."
+        }
+    ]
+}

@@ -1,0 +1,55 @@
+{
+    "id": "5dfe65eb-b980-4e00-8467-796b040ef38f",
+    "filename": "Meaxic_YouListen_RAW_07_02",
+    "instrument": "kick drum",
+    "genre": "Rock",
+    "fname": "Meaxic_YouListen",
+    "fx_chain": "[{'name': 'reverb', 'params': {'room_size': 0.9, 'damping': 0.05, 'width': 0.75, 'mix_ratio': 0.9}}, {'name': 'panner', 'params': {'pan': -1.0}}, {'name': 'distortion', 'params': {'drive_db': 18.0}}, {'name': 'stereo_widener', 'params': {'width': 0.7}}, {'name': 'limiter', 'params': {'threshold_db': -18.0, 'release_ms': 750.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock kick drum sounds and I want to know the mixing style and audio effect parameters used in it. Can you help me understand what effects and parameters are likely used?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The likely effect order for a Rock kick drum is: gain to adjust initial volume, distortion to add character, panner for stereo placement, equalizer to shape the tone, reverb for depth, stereo widener for width, compressor to tame dynamics, and limiter for final loudness control. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Gain should be set to a moderate level to ensure the kick sits well in the mix. Distortion parameters should focus on a subtle drive to add warmth without overpowering. Panner should be centered or slightly off-center depending on the stereo field. Equalizer should boost low frequencies for body and cut mids if needed for clarity. Reverb should use a moderate room size and low damping to add space without muddying the mix. Stereo widener should be set to a subtle width to enhance spatiality. Compressor should have a medium threshold and ratio to control dynamics without squashing the transients. Limiter should be set just below 0 dB to prevent clipping while maintaining headroom.",
+            "tools": [
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.9,
+                        "damping": 0.05,
+                        "width": 0.75,
+                        "mix_ratio": 0.9
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -1.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 18.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.7
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -18.0,
+                        "release_ms": 750.0
+                    }
+                }
+            ],
+            "content": "The suggested plugin chain includes reverb for depth, a panner to place the kick in the left stereo field, distortion to add grit, a stereo widener for spatial enhancement, and a limiter to control dynamics. The effects are ordered to shape tone, placement, and loudness effectively."
+        }
+    ]
+}

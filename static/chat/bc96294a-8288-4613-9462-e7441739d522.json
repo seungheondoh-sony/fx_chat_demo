@@ -1,0 +1,77 @@
+{
+    "id": "bc96294a-8288-4613-9462-e7441739d522",
+    "filename": "MatthewEntwistle_DontYouEver_RAW_07_01",
+    "instrument": "male singer",
+    "genre": "Jazz",
+    "fname": "MatthewEntwistle_DontYouEver",
+    "fx_chain": "[{'name': 'panner', 'params': {'pan': -0.8}}, {'name': 'stereo_widener', 'params': {'width': 0.2}}, {'name': 'compressor', 'params': {'threshold_db': -35.0, 'ratio': 4.0, 'attack_ms': 290.0, 'release_ms': 150.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 6.0, 'low_cutoff_freq': 120.0, 'low_q_factor': 1.1, 'mid_gain_db': -12.0, 'mid_cutoff_freq': 3000.0, 'mid_q_factor': 1.1, 'high_gain_db': 4.0, 'high_cutoff_freq': 19000.0, 'high_q_factor': 3.1}}, {'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.85, 'width': 0.3, 'mix_ratio': 0.7}}, {'name': 'distortion', 'params': {'drive_db': 18.0}}, {'name': 'gain', 'params': {'gain_db': -2.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Jazz male singer and I want to know the mixing style used. Can you provide the audio effect parameters and explain the chain?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The chain includes panning, stereo widening, compression, equalization, reverb, distortion, and gain control. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Panning should be set to a leftward position for stereo placement. Apply subtle stereo widening to enhance the spatial feel. Use a compressor with a moderate threshold and ratio for dynamic control. The EQ should enhance low frequencies for warmth, reduce mid frequencies for clarity, and boost high frequencies for brightness. Add reverb with a small room size and high damping for a natural ambiance. Apply light distortion for harmonic richness. Finally, adjust gain to balance the overall level.",
+            "tools": [
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.8
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.2
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -35.0,
+                        "ratio": 4.0,
+                        "attack_ms": 290.0,
+                        "release_ms": 150.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 6.0,
+                        "low_cutoff_freq": 120.0,
+                        "low_q_factor": 1.1,
+                        "mid_gain_db": -12.0,
+                        "mid_cutoff_freq": 3000.0,
+                        "mid_q_factor": 1.1,
+                        "high_gain_db": 4.0,
+                        "high_cutoff_freq": 19000.0,
+                        "high_q_factor": 3.1
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.85,
+                        "width": 0.3,
+                        "mix_ratio": 0.7
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 18.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -2.0
+                    }
+                }
+            ],
+            "content": "The plugin chain starts with panning to the left (-0.8), followed by subtle stereo widening. A compressor shapes the dynamics with a moderate ratio and slower attack/release. The EQ boosts low frequencies (120 Hz) for warmth, cuts mid frequencies (3000 Hz) for clarity, and adds high-end presence (19000 Hz). Reverb adds a small room ambiance with high damping. Distortion adds light drive for character, and a final gain stage slightly lowers the overall level for balance."
+        }
+    ]
+}

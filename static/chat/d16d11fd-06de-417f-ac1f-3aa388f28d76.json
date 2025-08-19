@@ -1,0 +1,56 @@
+{
+    "id": "d16d11fd-06de-417f-ac1f-3aa388f28d76",
+    "filename": "TrevorAndTheSoundwaves_AloneAndSad_RAW_03_04",
+    "instrument": "clean electric guitar",
+    "genre": "Rock",
+    "fname": "TrevorAndTheSoundwaves_AloneAndSad",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -16.0, 'ratio': 2.5, 'attack_ms': 20.0, 'release_ms': 100.0}}, {'name': 'stereo_widener', 'params': {'width': 1.1}}, {'name': 'equalizer', 'params': {'low_gain_db': -2.0, 'low_cutoff_freq': 100.0, 'low_q_factor': 2.0, 'mid_gain_db': -2.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 2.5, 'high_gain_db': -2.0, 'high_cutoff_freq': 7500.0, 'high_q_factor': 1.5}}, {'name': 'distortion', 'params': {'drive_db': 8.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with a Rock clean electric guitar sound. Can you help me understand the mixing style and suggest the audio effect parameters used in the reference audio?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the audio effects in the chain are compressor, stereo_widener, equalizer, and distortion. The order suggests dynamic control first, followed by spatial enhancement, frequency shaping, and finally subtle harmonic addition. Step 2. For the compressor, focus on reducing dynamic range with a moderate threshold and ratio, fast attack, and controlled release. For the stereo_widener, slightly increase the width to enhance the stereo image. For the equalizer, apply gentle cuts or boosts to shape the tone, emphasizing clarity and presence. For the distortion, use a low drive to add subtle saturation without overpowering the clean sound.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -16.0,
+                        "ratio": 2.5,
+                        "attack_ms": 20.0,
+                        "release_ms": 100.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -2.0,
+                        "low_cutoff_freq": 100.0,
+                        "low_q_factor": 2.0,
+                        "mid_gain_db": -2.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 2.5,
+                        "high_gain_db": -2.0,
+                        "high_cutoff_freq": 7500.0,
+                        "high_q_factor": 1.5
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 8.0
+                    }
+                }
+            ],
+            "content": "The suggested plugin chain includes a compressor to control dynamics, a stereo widener for a wider image, an equalizer to shape the tone, and a light distortion for subtle grit. Parameters are set to emphasize clarity and presence typical of a clean electric guitar in a Rock mix."
+        }
+    ]
+}

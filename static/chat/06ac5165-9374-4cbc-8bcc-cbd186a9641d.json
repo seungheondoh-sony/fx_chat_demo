@@ -1,0 +1,54 @@
+{
+    "id": "06ac5165-9374-4cbc-8bcc-cbd186a9641d",
+    "filename": "MutualBenefit_NotForNothing_RAW_04_01",
+    "instrument": "acoustic guitar",
+    "genre": "Singer/Songwriter",
+    "fname": "MutualBenefit_NotForNothing",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 8.0}}, {'name': 'limiter', 'params': {'threshold_db': -19.0, 'release_ms': 900.0}}, {'name': 'panner', 'params': {'pan': 0.9}}, {'name': 'equalizer', 'params': {'low_gain_db': -2.0, 'low_cutoff_freq': 280.0, 'low_q_factor': 1.1, 'mid_gain_db': 14.0, 'mid_cutoff_freq': 3250.0, 'mid_q_factor': 4.6, 'high_gain_db': 16.0, 'high_cutoff_freq': 8000.0, 'high_q_factor': 2.1}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file of a Singer/Songwriter acoustic guitar track, and I want to know the mixing style of the track. Can you provide a plugin chain with audio effect parameters that might be used in the reference audio?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are: distortion, equalizer, panner, and limiter. Step 2. The FX parameter prediction plan begins with distortion to add warmth by adjusting drive_db to a moderate value. The equalizer will then shape the tone by adjusting low_gain_db to reduce muddiness, mid_gain_db to enhance presence, and high_gain_db to add clarity. The panner will set the stereo position using pan. Finally, the limiter will control dynamics by adjusting threshold_db and release_ms to manage peaks and ensure consistent loudness.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 8.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -19.0,
+                        "release_ms": 900.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.9
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -2.0,
+                        "low_cutoff_freq": 280.0,
+                        "low_q_factor": 1.1,
+                        "mid_gain_db": 14.0,
+                        "mid_cutoff_freq": 3250.0,
+                        "mid_q_factor": 4.6,
+                        "high_gain_db": 16.0,
+                        "high_cutoff_freq": 8000.0,
+                        "high_q_factor": 2.1
+                    }
+                }
+            ],
+            "content": "The suggested plugin chain starts with a distortion to add subtle warmth (drive set to 8 dB), followed by an equalizer to shape the tone (cut low frequencies at 280 Hz, boost mid at 3250 Hz, and high at 8000 Hz). A panner is used to position the sound in the stereo field (pan at 0.9), and a limiter ensures dynamic control (threshold at -19 dB, release at 900 ms)."
+        }
+    ]
+}

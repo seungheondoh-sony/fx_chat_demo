@@ -1,0 +1,84 @@
+{
+    "id": "dbfde34f-1418-4d3a-84dd-a81b059746e3",
+    "filename": "BigTroubles_Phantom_RAW_06_01",
+    "instrument": "male singer",
+    "genre": "Rock",
+    "fname": "BigTroubles_Phantom",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -20.0, 'ratio': 3.5, 'attack_ms': 385.0, 'release_ms': 250.0}}, {'name': 'stereo_widener', 'params': {'width': 1.3}}, {'name': 'distortion', 'params': {'drive_db': 18.0}}, {'name': 'panner', 'params': {'pan': 0.3}}, {'name': 'gain', 'params': {'gain_db': 4.0}}, {'name': 'reverb', 'params': {'room_size': 0.85, 'damping': 0.55, 'width': 0.5, 'mix_ratio': 0.5}}, {'name': 'limiter', 'params': {'threshold_db': -17.0, 'release_ms': 300.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 20.0, 'low_cutoff_freq': 280.0, 'low_q_factor': 2.6, 'mid_gain_db': -18.0, 'mid_cutoff_freq': 3250.0, 'mid_q_factor': 5.1, 'high_gain_db': -6.0, 'high_cutoff_freq': 14000.0, 'high_q_factor': 3.1}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Rock male singer and I want to know the mixing style and the audio effect parameters used in it. Can you help me?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio of a Rock male singer, the audio effects are typically ordered as follows: gain to set the input level, equalizer to shape the tone, compressor to control dynamics, distortion to add saturation, reverb to create space, stereo widener to enhance width, panner for stereo positioning, and limiter to ensure the output doesn't clip. Step 2. The FX parameter prediction plan involves starting with gain to normalize the input, using the equalizer to boost low frequencies for warmth and cut harsh mids, applying compression to even out dynamics, adding distortion for a gritty edge, using reverb to add depth and ambiance, widening the stereo image slightly, panning to place the vocal in the mix, and finally using a limiter to control the final output level.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "ratio": 3.5,
+                        "attack_ms": 385.0,
+                        "release_ms": 250.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.3
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 18.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.3
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 4.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.85,
+                        "damping": 0.55,
+                        "width": 0.5,
+                        "mix_ratio": 0.5
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -17.0,
+                        "release_ms": 300.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 20.0,
+                        "low_cutoff_freq": 280.0,
+                        "low_q_factor": 2.6,
+                        "mid_gain_db": -18.0,
+                        "mid_cutoff_freq": 3250.0,
+                        "mid_q_factor": 5.1,
+                        "high_gain_db": -6.0,
+                        "high_cutoff_freq": 14000.0,
+                        "high_q_factor": 3.1
+                    }
+                }
+            ],
+            "content": "The plugin chain begins with a compressor to control dynamic range, followed by a stereo widener to enhance spatial depth. A distortion plugin adds grit, and a panner slightly shifts the sound to the right. A gain plugin boosts the overall level, followed by reverb to add room ambience. The chain ends with a limiter to prevent clipping and an equalizer to shape the tone with boosted lows, reduced mids, and slightly reduced highs."
+        }
+    ]
+}

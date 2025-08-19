@@ -1,0 +1,60 @@
+{
+    "id": "48e15051-581b-4ab2-b619-dbe84da10bd8",
+    "filename": "FruitCathedral_KeepMeRunnin_RAW_04_01",
+    "instrument": "vocalists",
+    "genre": "Singer/Songwriter",
+    "fname": "FruitCathedral_KeepMeRunnin",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 1.2}}, {'name': 'equalizer', 'params': {'low_gain_db': -6.0, 'low_cutoff_freq': 100.0, 'low_q_factor': 2.5, 'mid_gain_db': -5.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 3.0, 'high_gain_db': -4.0, 'high_cutoff_freq': 8000.0, 'high_q_factor': 0.5}}, {'name': 'panner', 'params': {'pan': 0.0}}, {'name': 'limiter', 'params': {'threshold_db': -10.0, 'release_ms': 75.0}}, {'name': 'distortion', 'params': {'drive_db': 6.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Singer/Songwriter track and I want to match the mixing style. Can you help me identify the audio effect parameters used in the track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The typical plugin chain for a Singer/Songwriter vocal track includes a stereo widener, equalizer, panner, distortion, and limiter in that order. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The stereo widener should enhance the stereo image slightly. The equalizer should cut lows for clarity, reduce mids for sibilance, and cut highs for harshness. The panner should keep the vocals centered. The distortion should add subtle warmth and character. The limiter should control peaks and ensure consistent loudness.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -6.0,
+                        "low_cutoff_freq": 100.0,
+                        "low_q_factor": 2.5,
+                        "mid_gain_db": -5.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 3.0,
+                        "high_gain_db": -4.0,
+                        "high_cutoff_freq": 8000.0,
+                        "high_q_factor": 0.5
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "release_ms": 75.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 6.0
+                    }
+                }
+            ],
+            "content": "Here\u2019s a typical plugin chain for a Singer/Songwriter vocal track. The signal starts with a stereo widener to enhance the sense of space, followed by an equalizer to shape the frequency balance: low-cut at 100Hz (-6dB), mid-cut at 750Hz (-5dB), and high-cut at 8kHz (-4dB). A panner is used to center the vocals. Distortion adds subtle warmth with 6dB of drive, and a limiter controls peaks with a -10dB threshold and 75ms release."
+        }
+    ]
+}

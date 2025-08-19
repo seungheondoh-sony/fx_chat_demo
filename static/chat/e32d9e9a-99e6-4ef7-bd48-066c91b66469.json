@@ -1,0 +1,62 @@
+{
+    "id": "e32d9e9a-99e6-4ef7-bd48-066c91b66469",
+    "filename": "TheDistricts_Vermont_RAW_03_03",
+    "instrument": "drum set",
+    "genre": "Rock",
+    "fname": "TheDistricts_Vermont",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 2.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 12.0, 'low_cutoff_freq': 100.0, 'low_q_factor': 5.6, 'mid_gain_db': -14.0, 'mid_cutoff_freq': 1750.0, 'mid_q_factor': 2.6, 'high_gain_db': -18.0, 'high_cutoff_freq': 9000.0, 'high_q_factor': 4.1}}, {'name': 'stereo_widener', 'params': {'width': 0.8}}, {'name': 'compressor', 'params': {'threshold_db': -15.0, 'ratio': 1.0, 'attack_ms': 320.0, 'release_ms': 500.0}}, {'name': 'panner', 'params': {'pan': 0.2}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Rock drum set and I want to know the mixing style. Can you provide the audio effect parameters used in the reference audio?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the identified effect chain for the Rock drum set is: gain, distortion, equalizer, stereo_widener, compressor, panner, and limiter. Step 2. For the FX parameter prediction plan, the gain should be adjusted to ensure a clean and balanced input level. The distortion can be used sparingly to add warmth, so a low drive value is expected. The equalizer will likely boost low frequencies for body, cut mids for clarity, and roll off highs for a smoother sound. The stereo widener will enhance the stereo image slightly. The compressor will be set to tame dynamics with a moderate threshold and fast attack, while the panner will center or slightly offset the drum. The limiter will be used to prevent clipping and maintain loudness without over-compression.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 2.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 12.0,
+                        "low_cutoff_freq": 100.0,
+                        "low_q_factor": 5.6,
+                        "mid_gain_db": -14.0,
+                        "mid_cutoff_freq": 1750.0,
+                        "mid_q_factor": 2.6,
+                        "high_gain_db": -18.0,
+                        "high_cutoff_freq": 9000.0,
+                        "high_q_factor": 4.1
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.8
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -15.0,
+                        "ratio": 1.0,
+                        "attack_ms": 320.0,
+                        "release_ms": 500.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.2
+                    }
+                }
+            ],
+            "content": "The mixing style for the Rock drum set uses a distortion plugin with 2 dB of drive to add subtle warmth. An equalizer boosts the low frequencies at 100 Hz (12 dB, Q 5.6), cuts mid frequencies at 1750 Hz (-14 dB, Q 2.6), and attenuates high frequencies at 9000 Hz (-18 dB, Q 4.1) to shape the drum's tonal balance. A stereo widener increases the width slightly (0.8). A compressor with a -15 dB threshold and 1:1 ratio, 320 ms attack, and 500 ms release is used to control dynamics. Finally, a panner places the sound slightly to the right (0.2)."
+        }
+    ]
+}

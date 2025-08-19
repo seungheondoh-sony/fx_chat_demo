@@ -1,0 +1,59 @@
+{
+    "id": "bbdc4d59-318f-443a-bedb-4f42a9c943fb",
+    "filename": "DreamersOfTheGhetto_HeavyLove_RAW_04_02",
+    "instrument": "tambourine",
+    "genre": "Pop",
+    "fname": "DreamersOfTheGhetto_HeavyLove",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.18, 'feedback': 0.25, 'mix_ratio': 0.1}}, {'name': 'panner', 'params': {'pan': -0.1}}, {'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.35, 'width': 0.4, 'mix_ratio': 0.6}}, {'name': 'stereo_widener', 'params': {'width': 1.2}}, {'name': 'compressor', 'params': {'threshold_db': -12.0, 'ratio': 2.5, 'attack_ms': 7.0, 'release_ms': 250.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Pop tambourine and I want to know the mixing style of the audio. Can you tell me the audio effect parameters used in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the audio effects used in the chain are delay, panner, reverb, stereo_widener, and compressor. The order of the chain appears to be delay first, followed by panning, then reverb, stereo widening, and finally compression. Step 2. The FX parameter prediction plan will focus on adjusting the delay to create subtle echoes with a short delay time and low feedback; panning the sound slightly to the left for stereo placement; applying reverb to add a small sense of space with moderate mix and damping; using stereo widening to enhance the spatial width; and employing compression to control the dynamic range with a moderate threshold and ratio, allowing for natural-sounding transients.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.18,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.1
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.1
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.35,
+                        "width": 0.4,
+                        "mix_ratio": 0.6
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -12.0,
+                        "ratio": 2.5,
+                        "attack_ms": 7.0,
+                        "release_ms": 250.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the Pop tambourine includes a delay with 0.18 seconds delay time, 25% feedback, and 10% mix; a panner set slightly to the left (-0.1 pan); a reverb with a small room size (0.3), 35% damping, 40% width, and 60% mix; a stereo widener boosting the width by 20%; and a compressor with -12 dB threshold, 2.5 ratio, 7 ms attack, and 250 ms release."
+        }
+    ]
+}

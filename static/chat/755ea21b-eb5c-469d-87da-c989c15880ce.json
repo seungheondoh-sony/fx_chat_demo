@@ -1,0 +1,35 @@
+{
+    "id": "755ea21b-eb5c-469d-87da-c989c15880ce",
+    "filename": "TablaBreakbeatScience_Vger_RAW_09_02",
+    "instrument": "tabla",
+    "genre": "Electronic/Fusion",
+    "fname": "TablaBreakbeatScience_Vger",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.02, 'feedback': 0.01, 'mix_ratio': 0.7}}, {'name': 'stereo_widener', 'params': {'width': 1.2}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Electronic/Fusion tabla sounds. Can you help me identify the mixing style and suggest the audio effects used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The chain likely begins with a gain stage to set the input level, followed by a compressor to control dynamics, an equalizer to shape the frequency response, a distortion unit for harmonic saturation, a reverb to add spatial depth, and a limiter for final level control. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The gain should be used to bring the signal to an optimal level before processing. The compressor should use a moderate threshold and ratio with fast attack and medium release to control peaks. The equalizer can boost lows for warmth and highs for clarity while cutting mids if needed. The distortion should be set to a subtle drive to add richness without harshness. The reverb should have a small to medium room size with low damping and a balanced mix to add depth without overwhelming the signal. Finally, the limiter should be set just below 0 dB to prevent clipping while allowing dynamic expression.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.02,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.7
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                }
+            ],
+            "content": "The reference audio likely uses a subtle delay to add depth to the tabla sounds, with a short delay time and low feedback. A stereo widener is also applied to enhance the spatial width. These effects help create a rich and immersive mix typical for electronic/fusion genres."
+        }
+    ]
+}

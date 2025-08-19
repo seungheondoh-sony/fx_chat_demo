@@ -1,0 +1,57 @@
+{
+    "id": "61f1b8eb-1dba-4d7c-a4ba-62a54166ab31",
+    "filename": "SweetLights_YouLetMeDown_RAW_06_14",
+    "instrument": "snare drum",
+    "genre": "Pop",
+    "fname": "SweetLights_YouLetMeDown",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 0.3}}, {'name': 'limiter', 'params': {'threshold_db': -18.0, 'release_ms': 300.0}}, {'name': 'compressor', 'params': {'threshold_db': -10.0, 'ratio': 3.0, 'attack_ms': 245.0, 'release_ms': 50.0}}, {'name': 'distortion', 'params': {'drive_db': 4.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.5, 'feedback': 0.01, 'mix_ratio': 0.9}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Pop snare drum. I want to understand its mixing style and know the audio effect parameters used. Can you help me with that?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are: distortion, compressor, stereo widener, delay, and limiter. Step 2. The FX parameter prediction plan is as follows: Distortion will use a low to moderate drive for subtle saturation; the compressor will have a moderate threshold and ratio with fast attack and medium release for tight dynamics control; the stereo widener will add a mild increase in width for a fuller sound; the delay will use a short to medium delay time with low feedback and a high dry/wet mix for subtle spatial depth; the limiter will be set with a moderate threshold and medium release to prevent clipping while maintaining dynamics.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.3
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -18.0,
+                        "release_ms": 300.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "ratio": 3.0,
+                        "attack_ms": 245.0,
+                        "release_ms": 50.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 4.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.5,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.9
+                    }
+                }
+            ],
+            "content": "The mixing style for the Pop snare drum uses a typical post-production chain: first, a light distortion with 4.0 dB drive for subtle grit. Then a compressor with a threshold of -10 dB, ratio of 3:1, and fast attack/release to control dynamics. A stereo widener adds 0.3 width for a fuller sound. Finally, a limiter at -18 dB threshold ensures consistent loudness, and a short delay with 0.5 seconds delay time and 0.01 feedback adds subtle depth."
+        }
+    ]
+}

@@ -1,0 +1,41 @@
+{
+    "id": "ab1d040a-a8bb-44ab-b5dd-0398afebd047",
+    "filename": "MusicDelta_FusionJazz_RAW_06_01",
+    "instrument": "trumpet",
+    "genre": "Jazz",
+    "fname": "MusicDelta_FusionJazz",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': 4.0, 'low_cutoff_freq': 380.0, 'low_q_factor': 0.6, 'mid_gain_db': -8.0, 'mid_cutoff_freq': 4250.0, 'mid_q_factor': 1.6, 'high_gain_db': -14.0, 'high_cutoff_freq': 9000.0, 'high_q_factor': 1.1}}, {'name': 'stereo_widener', 'params': {'width': 1.3}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with a Jazz trumpet sound. Can you help me find out the mixing style and the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. Based on the previous response, the chain includes an equalizer and a stereo widener. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The equalizer should focus on enhancing low-end warmth, reducing mid-range harshness, and slightly attenuating high frequencies for a natural and open sound. The stereo widener should increase the stereo width to create a more immersive and spatially rich Jazz trumpet mix.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 4.0,
+                        "low_cutoff_freq": 380.0,
+                        "low_q_factor": 0.6,
+                        "mid_gain_db": -8.0,
+                        "mid_cutoff_freq": 4250.0,
+                        "mid_q_factor": 1.6,
+                        "high_gain_db": -14.0,
+                        "high_cutoff_freq": 9000.0,
+                        "high_q_factor": 1.1
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.3
+                    }
+                }
+            ],
+            "content": "The plugin chain includes an equalizer and a stereo widener. The equalizer boosts low frequencies for warmth, cuts mid frequencies to reduce harshness, and gently attenuates high frequencies for clarity. The stereo widener enhances the spatial width to give a more immersive sound. This setup is typical for a clean, open Jazz trumpet mix."
+        }
+    ]
+}

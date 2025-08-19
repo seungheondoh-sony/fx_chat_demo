@@ -1,0 +1,85 @@
+{
+    "id": "a477f43f-ad1f-47b0-8a4a-dacee59229ed",
+    "filename": "MusicDelta_FunkJazz_RAW_03_01",
+    "instrument": "electric piano",
+    "genre": "Jazz",
+    "fname": "MusicDelta_FunkJazz",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.17, 'feedback': 0.25, 'mix_ratio': 0.8}}, {'name': 'gain', 'params': {'gain_db': 6.0}}, {'name': 'compressor', 'params': {'threshold_db': -13.0, 'ratio': 1.0, 'attack_ms': 16.0, 'release_ms': 250.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 3.0, 'low_cutoff_freq': 100.0, 'low_q_factor': 0.5, 'mid_gain_db': -6.0, 'mid_cutoff_freq': 1000.0, 'mid_q_factor': 1.0, 'high_gain_db': 3.0, 'high_cutoff_freq': 3000.0, 'high_q_factor': 3.0}}, {'name': 'reverb', 'params': {'room_size': 0.4, 'damping': 0.3, 'width': 0.3, 'mix_ratio': 0.2}}, {'name': 'stereo_widener', 'params': {'width': 1.1}}, {'name': 'panner', 'params': {'pan': -0.1}}, {'name': 'distortion', 'params': {'drive_db': 9.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Jazz electric piano sounds, and I want to know the mixing style and the audio effect parameters used. Can you help me?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. Based on the reference audio and the previous plugin chain, the typical order for a Jazz electric piano mix includes gain adjustment, compression, equalization, distortion, delay, reverb, stereo widening, and panning. Step 2. The FX parameter prediction plan should generally follow these directions: start with a moderate gain boost to set the signal level, use a compressor with a soft threshold and fast attack to smooth dynamics, apply a three-band EQ to enhance low-end warmth, reduce harsh mids, and add high-frequency clarity, add subtle distortion to enrich harmonics, use a short delay for rhythmic depth, apply a small room reverb for natural ambience, widen the stereo image slightly, and pan the sound slightly to the left for spatial placement.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.17,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.8
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 6.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -13.0,
+                        "ratio": 1.0,
+                        "attack_ms": 16.0,
+                        "release_ms": 250.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 3.0,
+                        "low_cutoff_freq": 100.0,
+                        "low_q_factor": 0.5,
+                        "mid_gain_db": -6.0,
+                        "mid_cutoff_freq": 1000.0,
+                        "mid_q_factor": 1.0,
+                        "high_gain_db": 3.0,
+                        "high_cutoff_freq": 3000.0,
+                        "high_q_factor": 3.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.4,
+                        "damping": 0.3,
+                        "width": 0.3,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.1
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 9.0
+                    }
+                }
+            ],
+            "content": "The plugin chain is designed for a Jazz electric piano mix. It starts with a gain boost of 6 dB, followed by compression to control dynamics with a soft threshold of -13 dB. The EQ adds warmth in the low end, tames mids at 1 kHz, and enhances clarity in the highs. A subtle delay with 0.17 seconds and reverb with a small room size add depth. The stereo widener expands the image slightly, and a panner shifts the sound slightly left. Light distortion adds harmonic richness."
+        }
+    ]
+}

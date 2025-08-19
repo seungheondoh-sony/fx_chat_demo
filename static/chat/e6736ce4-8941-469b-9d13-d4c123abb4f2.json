@@ -1,0 +1,70 @@
+{
+    "id": "e6736ce4-8941-469b-9d13-d4c123abb4f2",
+    "filename": "BigTroubles_Phantom_RAW_06_01",
+    "instrument": "male singer",
+    "genre": "Rock",
+    "fname": "BigTroubles_Phantom",
+    "fx_chain": "[{'name': 'limiter', 'params': {'threshold_db': -18.0, 'release_ms': 550.0}}, {'name': 'compressor', 'params': {'threshold_db': -20.0, 'ratio': 5.0, 'attack_ms': 55.0, 'release_ms': 650.0}}, {'name': 'stereo_widener', 'params': {'width': 1.1}}, {'name': 'panner', 'params': {'pan': -0.6}}, {'name': 'gain', 'params': {'gain_db': -6.0}}, {'name': 'reverb', 'params': {'room_size': 0.15, 'damping': 0.3, 'width': 0.65, 'mix_ratio': 1.0}}, {'name': 'distortion', 'params': {'drive_db': 16.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Rock male singer and want to know the mixing style of it. Can you provide the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The plugin chain order is: gain, panner, compressor, distortion, reverb, stereo_widener, and limiter.\\n\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For gain, reduce the input level slightly to avoid clipping. For panner, set the pan to a leftward position for stereo balance. For compressor, set a low threshold and a medium ratio to control dynamics effectively. For distortion, apply moderate drive to add warmth and character. For reverb, use a small room size and low mix ratio to add subtle depth. For stereo_widener, apply a slight enhancement to widen the stereo image. For limiter, set a threshold just above the peak level with a medium release to prevent distortion and ensure a clean output.",
+            "tools": [
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -18.0,
+                        "release_ms": 550.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "ratio": 5.0,
+                        "attack_ms": 55.0,
+                        "release_ms": 650.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.6
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -6.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.15,
+                        "damping": 0.3,
+                        "width": 0.65,
+                        "mix_ratio": 1.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 16.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the Rock male singer uses a typical plugin chain: gain adjustment, panning, compression, distortion, stereo widening, reverb, and limiting. The compressor controls dynamics with a 5:1 ratio, the distortion adds warmth with 16 dB drive, and the reverb adds subtle room depth. The limiter prevents clipping with a -18 dB threshold and 550 ms release. The overall setup enhances presence, clarity, and rock energy."
+        }
+    ]
+}

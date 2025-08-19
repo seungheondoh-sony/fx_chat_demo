@@ -1,0 +1,92 @@
+{
+    "id": "77191093-19d3-4e6d-8f09-f1b268139297",
+    "filename": "Meaxic_YouListen_RAW_07_02",
+    "instrument": "kick drum",
+    "genre": "Rock",
+    "fname": "Meaxic_YouListen",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': 6.0, 'low_cutoff_freq': 70.0, 'low_q_factor': 3.0, 'mid_gain_db': 1.0, 'mid_cutoff_freq': 1000.0, 'mid_q_factor': 1.5, 'high_gain_db': -3.0, 'high_cutoff_freq': 4500.0, 'high_q_factor': 1.0}}, {'name': 'gain', 'params': {'gain_db': 1.0}}, {'name': 'panner', 'params': {'pan': 0.4}}, {'name': 'compressor', 'params': {'threshold_db': -19.0, 'ratio': 2.5, 'attack_ms': 29.0, 'release_ms': 175.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.11, 'feedback': 0.01, 'mix_ratio': 0.4}}, {'name': 'limiter', 'params': {'threshold_db': -3.0, 'release_ms': 200.0}}, {'name': 'reverb', 'params': {'room_size': 0.5, 'damping': 0.55, 'width': 0.4, 'mix_ratio': 0.6}}, {'name': 'stereo_widener', 'params': {'width': 1.2}}, {'name': 'distortion', 'params': {'drive_db': 8.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Rock kick drum and I would like to know the mixing style used. Can you provide the audio effect parameters that match the reference sound?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are: Equalizer, Gain, Panner, Compressor, Delay, Limiter, Reverb, Stereo Widener, and Distortion. Step 2. The FX parameter prediction plan involves boosting low frequencies with the equalizer, adjusting volume with the gain, panning the kick for stereo placement, using the compressor to manage dynamics, adding subtle delay for depth, applying the limiter to control peaks, using reverb to add space, enhancing stereo width with the stereo widener, and adding slight distortion for warmth and presence.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 6.0,
+                        "low_cutoff_freq": 70.0,
+                        "low_q_factor": 3.0,
+                        "mid_gain_db": 1.0,
+                        "mid_cutoff_freq": 1000.0,
+                        "mid_q_factor": 1.5,
+                        "high_gain_db": -3.0,
+                        "high_cutoff_freq": 4500.0,
+                        "high_q_factor": 1.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 1.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.4
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -19.0,
+                        "ratio": 2.5,
+                        "attack_ms": 29.0,
+                        "release_ms": 175.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.11,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -3.0,
+                        "release_ms": 200.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.5,
+                        "damping": 0.55,
+                        "width": 0.4,
+                        "mix_ratio": 0.6
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 8.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the Rock kick drum includes an equalizer to boost low frequencies, a compressor for dynamic control, a limiter for peak management, reverb for space, and a stereo widener to enhance width. The chain is ordered as: Equalizer -> Gain -> Panner -> Compressor -> Delay -> Limiter -> Reverb -> Stereo Widener -> Distortion. Parameters are adjusted to enhance punch, clarity, and presence."
+        }
+    ]
+}

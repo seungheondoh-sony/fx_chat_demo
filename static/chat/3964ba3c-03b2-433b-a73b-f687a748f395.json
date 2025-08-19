@@ -1,0 +1,63 @@
+{
+    "id": "3964ba3c-03b2-433b-a73b-f687a748f395",
+    "filename": "AlexanderRoss_VelvetCurtain_RAW_07_02",
+    "instrument": "trumpet",
+    "genre": "Singer/Songwriter",
+    "fname": "AlexanderRoss_VelvetCurtain",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.55, 'feedback': 0.25, 'mix_ratio': 0.4}}, {'name': 'reverb', 'params': {'room_size': 0.5, 'damping': 0.15, 'width': 0.75, 'mix_ratio': 0.4}}, {'name': 'limiter', 'params': {'threshold_db': -3.0, 'release_ms': 50.0}}, {'name': 'gain', 'params': {'gain_db': -16.0}}, {'name': 'distortion', 'params': {'drive_db': 10.0}}, {'name': 'panner', 'params': {'pan': -0.2}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track of a Singer/Songwriter trumpet sound and I want to know the mixing style. Can you provide the audio effect parameters used in the track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The typical mixing order for a trumpet in a Singer/Songwriter context would start with gain control to set the input level, followed by distortion for warmth, panning for stereo placement, delay for rhythmic echoes, reverb for spatial depth, and a limiter for final dynamic control. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Gain should be used to set a suitable input level without clipping. Distortion should be applied at a moderate drive to add warmth without overpowering the natural tone. Panning should be set to a moderate left position to avoid center congestion. Delay should use a medium delay time with low feedback and a balanced mix to avoid overwhelming the dry signal. Reverb should use a medium room size, low damping, and wide stereo width for a natural space without muddying the mix. The limiter should be set with a threshold just below 0 dB to prevent clipping and a moderate release time to allow for dynamic breathing.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.55,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.5,
+                        "damping": 0.15,
+                        "width": 0.75,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -3.0,
+                        "release_ms": 50.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -16.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 10.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.2
+                    }
+                }
+            ],
+            "content": "The mixing chain for the Singer/Songwriter trumpet includes a delay with a 0.55-second time, 25% feedback, and 40% mix. Reverb adds a medium room size (50%), 15% damping, and 75% width with 40% mix. A limiter at -3 dB threshold and 50 ms release ensures dynamic control. The signal is reduced by -16 dB with gain, followed by 10 dB of distortion for warmth. Finally, the trumpet is panned slightly left (-20%)."
+        }
+    ]
+}

@@ -1,0 +1,92 @@
+{
+    "id": "d0063592-5494-44e1-bd2b-1bd315f4fdf0",
+    "filename": "PatternIsMovement_SaveMe_RAW_08_02",
+    "instrument": "electronic organ",
+    "genre": "Electronic/Fusion",
+    "fname": "PatternIsMovement_SaveMe",
+    "fx_chain": "[{'name': 'limiter', 'params': {'threshold_db': -6.0, 'release_ms': 350.0}}, {'name': 'distortion', 'params': {'drive_db': 20.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.1, 'feedback': 0.25, 'mix_ratio': 1.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -4.0, 'low_cutoff_freq': 280.0, 'low_q_factor': 5.6, 'mid_gain_db': -14.0, 'mid_cutoff_freq': 4250.0, 'mid_q_factor': 2.6, 'high_gain_db': -16.0, 'high_cutoff_freq': 7000.0, 'high_q_factor': 5.6}}, {'name': 'panner', 'params': {'pan': 0.5}}, {'name': 'stereo_widener', 'params': {'width': 0.2}}, {'name': 'reverb', 'params': {'room_size': 0.5, 'damping': 0.15, 'width': 0.65, 'mix_ratio': 0.4}}, {'name': 'gain', 'params': {'gain_db': 6.0}}, {'name': 'compressor', 'params': {'threshold_db': -20.0, 'ratio': 3.0, 'attack_ms': 315.0, 'release_ms': 150.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file that contains electronic/fusion electronic organ sounds. Can you analyze and tell me the mixing style and suggest the audio effect parameters used in the reference audio?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The signal chain appears to be: gain, compressor, equalizer, panner, stereo widener, distortion, reverb, delay, and limiter. This order ensures level balancing, dynamic control, frequency shaping, spatial positioning, harmonic addition, and final limiting. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Start with a gain stage to set the input level for the following processing. Use the compressor to manage the dynamic range, focusing on a moderate threshold and ratio with fast attack and slower release. The equalizer should emphasize clarity by cutting low muddiness and high harshness while boosting or attenuating mid frequencies as needed. The panner and stereo widener should work together to widen the stereo image slightly for a natural spatial feel. The distortion adds subtle harmonic content to enrich the tone. Reverb and delay should add depth and texture without overwhelming the original sound. Finally, the limiter ensures the signal stays within the desired output ceiling with a reasonable release time to avoid pumping.",
+            "tools": [
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -6.0,
+                        "release_ms": 350.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 20.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.1,
+                        "feedback": 0.25,
+                        "mix_ratio": 1.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -4.0,
+                        "low_cutoff_freq": 280.0,
+                        "low_q_factor": 5.6,
+                        "mid_gain_db": -14.0,
+                        "mid_cutoff_freq": 4250.0,
+                        "mid_q_factor": 2.6,
+                        "high_gain_db": -16.0,
+                        "high_cutoff_freq": 7000.0,
+                        "high_q_factor": 5.6
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.5
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.2
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.5,
+                        "damping": 0.15,
+                        "width": 0.65,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 6.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "ratio": 3.0,
+                        "attack_ms": 315.0,
+                        "release_ms": 150.0
+                    }
+                }
+            ],
+            "content": "The mixing style emphasizes clarity and warmth for electronic/fusion electronic organ sounds. The signal chain includes a compressor to control dynamics, followed by an equalizer to carve out space in the low, mid, and high frequencies. A stereo widener and panner are used to enhance spatial imaging. A subtle reverb and delay add depth and texture. Distortion adds mild harmonic richness, while a limiter ensures clean headroom. Gain is adjusted to balance the level."
+        }
+    ]
+}

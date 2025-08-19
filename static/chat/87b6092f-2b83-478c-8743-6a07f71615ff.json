@@ -1,0 +1,46 @@
+{
+    "id": "87b6092f-2b83-478c-8743-6a07f71615ff",
+    "filename": "FilthyBird_IdLikeToKnow_RAW_07_01",
+    "instrument": "distorted electric guitar",
+    "genre": "Rock",
+    "fname": "FilthyBird_IdLikeToKnow",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 3.0}}, {'name': 'panner', 'params': {'pan': -0.3}}, {'name': 'gain', 'params': {'gain_db': 3.0}}, {'name': 'limiter', 'params': {'threshold_db': -4.0, 'release_ms': 25.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock distorted electric guitar sounds. Can you tell me the mixing style and the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the typical Rock distorted electric guitar effect chain includes gain for input level, distortion for tone shaping, equalizer for frequency balance, panning for stereo positioning, delay for spatial depth, reverb for ambience, and limiter for final dynamic control. Step 2. For the FX parameters, increase gain to boost signal before distortion, set moderate drive for grit, use the equalizer to cut muddiness and enhance clarity, pan slightly left for stereo spread, add subtle delay with low feedback for depth, apply reverb with medium room size for space, and set limiter threshold to prevent clipping while allowing dynamic expression.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 3.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.3
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 3.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -4.0,
+                        "release_ms": 25.0
+                    }
+                }
+            ],
+            "content": "The mixing style uses a typical Rock guitar chain: distortion for grit, panning to the left for stereo placement, gain for volume balance, and a limiter to control dynamics. The parameters are set to add moderate distortion, left panning, slight volume boost, and dynamic control."
+        }
+    ]
+}

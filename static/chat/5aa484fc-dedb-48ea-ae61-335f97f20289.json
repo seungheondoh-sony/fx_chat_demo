@@ -1,0 +1,77 @@
+{
+    "id": "5aa484fc-dedb-48ea-ae61-335f97f20289",
+    "filename": "MusicDelta_GriegTrolltog_RAW_17_01",
+    "instrument": "timpani",
+    "genre": "Classical",
+    "fname": "MusicDelta_GriegTrolltog",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': 2.0}}, {'name': 'distortion', 'params': {'drive_db': 4.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -6.0, 'low_cutoff_freq': 110.0, 'low_q_factor': 1.0, 'mid_gain_db': 6.0, 'mid_cutoff_freq': 250.0, 'mid_q_factor': 1.5, 'high_gain_db': -3.0, 'high_cutoff_freq': 4000.0, 'high_q_factor': 1.0}}, {'name': 'stereo_widener', 'params': {'width': 1.2}}, {'name': 'reverb', 'params': {'room_size': 0.55, 'damping': 0.4, 'width': 0.5, 'mix_ratio': 0.3}}, {'name': 'compressor', 'params': {'threshold_db': -18.0, 'ratio': 2.5, 'attack_ms': 2.0, 'release_ms': 75.0}}, {'name': 'panner', 'params': {'pan': 0.4}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with classical timpani sounds, and I want to know the mixing style used. Can you provide the audio effect parameters that match the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the effect chain consists of the following VSTs in order: gain, distortion, equalizer, stereo_widener, reverb, compressor, and panner. Step 2. The FX parameter prediction plan involves boosting the signal slightly with gain, applying a subtle distortion for warmth, using the equalizer to enhance clarity and presence while reducing rumble, widening the stereo image, adding a moderate amount of reverb for depth, applying compression to control dynamics, and panning the timpani slightly to the right for spatial placement.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 2.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 4.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -6.0,
+                        "low_cutoff_freq": 110.0,
+                        "low_q_factor": 1.0,
+                        "mid_gain_db": 6.0,
+                        "mid_cutoff_freq": 250.0,
+                        "mid_q_factor": 1.5,
+                        "high_gain_db": -3.0,
+                        "high_cutoff_freq": 4000.0,
+                        "high_q_factor": 1.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.55,
+                        "damping": 0.4,
+                        "width": 0.5,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -18.0,
+                        "ratio": 2.5,
+                        "attack_ms": 2.0,
+                        "release_ms": 75.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.4
+                    }
+                }
+            ],
+            "content": "The plugin chain starts with a gain boost of 2 dB to increase the timpani's volume. A light distortion of 4 dB adds subtle warmth. The equalizer cuts low frequencies below 110 Hz by -6 dB to reduce rumble, boosts mids at 250 Hz by +6 dB for presence, and gently cuts high frequencies above 4000 Hz by -3 dB for clarity. The stereo widener expands the image slightly. A reverb with a medium room size and 30% wet mix adds space. A compressor with a threshold of -18 dB and a 2.5:1 ratio tames dynamics. Finally, the panner places the timpani slightly to the right."
+        }
+    ]
+}

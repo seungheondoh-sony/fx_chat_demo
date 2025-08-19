@@ -1,0 +1,57 @@
+{
+    "id": "b5509dd5-303a-4956-a96c-ad3658f3536c",
+    "filename": "AimeeNorwich_Child_RAW_01_07",
+    "instrument": "toms",
+    "genre": "Singer/Songwriter",
+    "fname": "AimeeNorwich_Child",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': -4.0}}, {'name': 'compressor', 'params': {'threshold_db': -30.0, 'ratio': 5.5, 'attack_ms': 295.0, 'release_ms': 150.0}}, {'name': 'limiter', 'params': {'threshold_db': -7.0, 'release_ms': 600.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.2, 'feedback': 0.25, 'mix_ratio': 0.1}}, {'name': 'stereo_widener', 'params': {'width': 0.5}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Singer/Songwriter track with toms. Can you help me understand the mixing style and suggest audio effect parameters used in the track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1: Based on the reference audio of a Singer/Songwriter track with toms, the effects used in the chain are Gain, Compressor, Limiter, Delay, and Stereo Widener. These effects follow a typical mixing and mastering order, ensuring level control, dynamic shaping, peak prevention, depth creation, and spatial enhancement. Step 2: The gain is used to set an appropriate input level for the rest of the chain. The compressor is applied to tame the dynamic range and add consistency to the toms. A limiter is added to avoid clipping during loud transients. A delay is used to create subtle echoes and depth, while a stereo widener is employed to enhance the spatial width of the toms without over-processing.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -4.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -30.0,
+                        "ratio": 5.5,
+                        "attack_ms": 295.0,
+                        "release_ms": 150.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -7.0,
+                        "release_ms": 600.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.2,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.1
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.5
+                    }
+                }
+            ],
+            "content": "The mixing style for the Singer/Songwriter toms involves a clean and balanced approach. A gain stage sets the level, followed by a compressor to control dynamics. A limiter prevents clipping, while a subtle delay adds depth. A stereo widener enhances the spatial feel. Parameters are adjusted for a natural, warm tom sound."
+        }
+    ]
+}

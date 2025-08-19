@@ -1,0 +1,35 @@
+{
+    "id": "26c40a6d-99ac-4eb7-ac49-0d06226accf4",
+    "filename": "MatthewEntwistle_DontYouEver_RAW_07_01",
+    "instrument": "male singer",
+    "genre": "Jazz",
+    "fname": "MatthewEntwistle_DontYouEver",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': 2.0, 'low_cutoff_freq': 100.0, 'low_q_factor': 2.5, 'mid_gain_db': -5.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 2.0, 'high_gain_db': -3.0, 'high_cutoff_freq': 2500.0, 'high_q_factor': 0.5}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Jazz male singer and I want to know the mixing style of it. Can you tell me what audio effects and parameters might be used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. A typical chain for a Jazz male singer might start with a gain to adjust the overall level, followed by an equalizer to shape the tone, a compressor to control dynamics, a reverb to add depth and space, and a limiter to ensure the final output doesn't clip. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Gain may be used to bring the vocal to a suitable level. The equalizer will likely boost low frequencies for warmth, cut mids for clarity, and slightly reduce highs for a smoother sound. The compressor will aim for a moderate ratio and threshold to tame peaks without squashing the dynamic feel. Reverb settings will prioritize a moderate room size and damping to add a sense of space without overwhelming the vocal. Finally, the limiter will be set just below 0 dB to prevent clipping while maintaining headroom.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 2.0,
+                        "low_cutoff_freq": 100.0,
+                        "low_q_factor": 2.5,
+                        "mid_gain_db": -5.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 2.0,
+                        "high_gain_db": -3.0,
+                        "high_cutoff_freq": 2500.0,
+                        "high_q_factor": 0.5
+                    }
+                }
+            ],
+            "content": "A typical mixing approach for a Jazz male singer may include an equalizer to shape the tone. This example boosts low frequencies slightly for warmth, cuts mid frequencies to reduce muddiness, and gently reduces high frequencies for a smoother top end. These settings aim to create a natural and balanced vocal sound suitable for Jazz."
+        }
+    ]
+}

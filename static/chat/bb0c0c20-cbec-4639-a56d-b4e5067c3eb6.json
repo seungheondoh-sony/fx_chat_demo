@@ -1,0 +1,57 @@
+{
+    "id": "bb0c0c20-cbec-4639-a56d-b4e5067c3eb6",
+    "filename": "HezekiahJones_BorrowedHeart_RAW_07_01",
+    "instrument": "cymbal",
+    "genre": "Singer/Songwriter",
+    "fname": "HezekiahJones_BorrowedHeart",
+    "fx_chain": "[{'name': 'limiter', 'params': {'threshold_db': -9.0, 'release_ms': 50.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.17, 'feedback': 0.01, 'mix_ratio': 0.7}}, {'name': 'compressor', 'params': {'threshold_db': -13.0, 'ratio': 3.0, 'attack_ms': 24.0, 'release_ms': 300.0}}, {'name': 'gain', 'params': {'gain_db': -2.0}}, {'name': 'panner', 'params': {'pan': -0.2}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with cymbal sounds from a Singer/Songwriter track. Can you tell me the mixing style and the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the effect chain consists of gain, compression, delay, panning, and limiting. The order suggests a typical mixing workflow: gain adjustment first, followed by compression for dynamic control, delay for spatial depth, panning for stereo placement, and limiting for final loudness management. Step 2. The FX parameter prediction plan involves adjusting the gain to set a proper level, applying compression to tame peaks with a moderate threshold and ratio, using a short delay with low feedback for a natural spatial effect, panning to position the cymbals in the stereo field, and finally using a limiter to ensure the signal does not exceed the desired ceiling.",
+            "tools": [
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -9.0,
+                        "release_ms": 50.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.17,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.7
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -13.0,
+                        "ratio": 3.0,
+                        "attack_ms": 24.0,
+                        "release_ms": 300.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -2.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.2
+                    }
+                }
+            ],
+            "content": "The mixing style applies a gain reduction of -2 dB to balance the cymbal level, followed by compression with a threshold of -13 dB and a 3:1 ratio to control dynamics. A short delay of 0.17 seconds with low feedback and 70% mix adds subtle space. The cymbals are panned slightly left (-0.2) and a limiter with a threshold of -9 dB and 50 ms release ensures consistent loudness."
+        }
+    ]
+}

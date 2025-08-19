@@ -1,0 +1,85 @@
+{
+    "id": "24774c71-33fe-475d-b771-3b1b64563b5d",
+    "filename": "MutualBenefit_NotForNothing_RAW_04_01",
+    "instrument": "acoustic guitar",
+    "genre": "Singer/Songwriter",
+    "fname": "MutualBenefit_NotForNothing",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': 10.0, 'low_cutoff_freq': 180.0, 'low_q_factor': 2.6, 'mid_gain_db': 6.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 0.6, 'high_gain_db': 14.0, 'high_cutoff_freq': 8000.0, 'high_q_factor': 2.6}}, {'name': 'gain', 'params': {'gain_db': -6.0}}, {'name': 'reverb', 'params': {'room_size': 0.8, 'damping': 0.3, 'width': 0.25, 'mix_ratio': 1.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.55, 'feedback': 0.01, 'mix_ratio': 0.8}}, {'name': 'stereo_widener', 'params': {'width': 0.3}}, {'name': 'compressor', 'params': {'threshold_db': -40.0, 'ratio': 2.5, 'attack_ms': 360.0, 'release_ms': 900.0}}, {'name': 'distortion', 'params': {'drive_db': 2.0}}, {'name': 'panner', 'params': {'pan': 0.9}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file of an acoustic guitar performance from a Singer/Songwriter genre. Can you help me determine the mixing style and provide the audio effect parameters used in the reference audio?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. Based on the reference audio, the audio effects are ordered as: equalizer, gain, distortion, compressor, delay, reverb, stereo_widener, panner. This order ensures frequency shaping first, followed by level adjustments, dynamic control, spatial effects, and stereo placement. Step 2. The FX parameter prediction plan involves boosting low and high frequencies with the equalizer for warmth and clarity. The gain stage will reduce the signal to prevent clipping. Distortion will add subtle harmonic content. The compressor will tame dynamic range with a gentle ratio and slower attack/release for a natural feel. Delay will add subtle echoes with a short time and low feedback. Reverb will create a sense of space with a small room size and tight decay. The stereo widener will enhance the stereo image slightly, and the panner will place the guitar in the stereo field.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 10.0,
+                        "low_cutoff_freq": 180.0,
+                        "low_q_factor": 2.6,
+                        "mid_gain_db": 6.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 0.6,
+                        "high_gain_db": 14.0,
+                        "high_cutoff_freq": 8000.0,
+                        "high_q_factor": 2.6
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -6.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.8,
+                        "damping": 0.3,
+                        "width": 0.25,
+                        "mix_ratio": 1.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.55,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.8
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.3
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -40.0,
+                        "ratio": 2.5,
+                        "attack_ms": 360.0,
+                        "release_ms": 900.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 2.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.9
+                    }
+                }
+            ],
+            "content": "The mixing style for the acoustic guitar in the reference audio uses an equalizer to boost low and high frequencies for warmth and clarity. A gain stage reduces overall volume slightly. Reverb adds a small sense of space with a tight mix. A short delay with low feedback provides subtle depth. The stereo widener adds a slight sense of width. A compressor with a gentle ratio controls dynamics. Light distortion adds subtle harmonic richness. The panner is set to a right-side position for stereo placement."
+        }
+    ]
+}

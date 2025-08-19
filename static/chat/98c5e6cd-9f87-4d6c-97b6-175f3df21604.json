@@ -1,0 +1,78 @@
+{
+    "id": "98c5e6cd-9f87-4d6c-97b6-175f3df21604",
+    "filename": "MusicDelta_Vivaldi_RAW_03_01",
+    "instrument": "cello",
+    "genre": "Classical",
+    "fname": "MusicDelta_Vivaldi",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -18.0, 'ratio': 2.5, 'attack_ms': 8.0, 'release_ms': 300.0}}, {'name': 'reverb', 'params': {'room_size': 0.5, 'damping': 0.55, 'width': 0.45, 'mix_ratio': 0.9}}, {'name': 'equalizer', 'params': {'low_gain_db': -4.0, 'low_cutoff_freq': 60.0, 'low_q_factor': 2.0, 'mid_gain_db': 3.0, 'mid_cutoff_freq': 500.0, 'mid_q_factor': 3.0, 'high_gain_db': 1.0, 'high_cutoff_freq': 7000.0, 'high_q_factor': 0.5}}, {'name': 'limiter', 'params': {'threshold_db': -2.0, 'release_ms': 225.0}}, {'name': 'distortion', 'params': {'drive_db': 2.0}}, {'name': 'gain', 'params': {'gain_db': -5.0}}, {'name': 'stereo_widener', 'params': {'width': 1.2}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with classical cello sounds. I want to know the mixing style of this reference. Can you provide the audio effect parameters that might be used in the mix?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The effects used are typically ordered as follows: gain, distortion, compressor, equalizer, reverb, stereo widener, and limiter. This sequence ensures that the signal is appropriately leveled, warmed, dynamically controlled, tonally shaped, spatially enhanced, and finally limited for loudness. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The gain stage should bring the signal to a consistent level. Distortion should be subtle to add warmth. The compressor should gently control dynamics without squashing the natural cello character. The equalizer should carve out space in the low-end and enhance the mid and high frequencies. Reverb should add a sense of depth and space without overpowering the dry signal. The stereo widener should enhance the stereo image subtly. Finally, the limiter should ensure the signal does not clip and maintains a consistent output level.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -18.0,
+                        "ratio": 2.5,
+                        "attack_ms": 8.0,
+                        "release_ms": 300.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.5,
+                        "damping": 0.55,
+                        "width": 0.45,
+                        "mix_ratio": 0.9
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -4.0,
+                        "low_cutoff_freq": 60.0,
+                        "low_q_factor": 2.0,
+                        "mid_gain_db": 3.0,
+                        "mid_cutoff_freq": 500.0,
+                        "mid_q_factor": 3.0,
+                        "high_gain_db": 1.0,
+                        "high_cutoff_freq": 7000.0,
+                        "high_q_factor": 0.5
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -2.0,
+                        "release_ms": 225.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 2.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -5.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                }
+            ],
+            "content": "The suggested mixing chain for the classical cello reference includes a compressor to control dynamics, followed by an equalizer to shape the tonal balance. A subtle reverb adds space, while a limiter ensures loudness. A small amount of distortion adds warmth, and a gain stage adjusts the overall level. Finally, a stereo widener enhances the spatial width. This setup aims to preserve the natural character of the cello while enhancing clarity and depth."
+        }
+    ]
+}

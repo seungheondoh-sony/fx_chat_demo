@@ -1,0 +1,63 @@
+{
+    "id": "9c30abde-4db3-4a96-a0b9-70a66f3c6efa",
+    "filename": "PortStWillow_StayEven_RAW_03_06",
+    "instrument": "kick drum",
+    "genre": "Singer/Songwriter",
+    "fname": "PortStWillow_StayEven",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 8.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.3, 'feedback': 0.25, 'mix_ratio': 0.8}}, {'name': 'limiter', 'params': {'threshold_db': -20.0, 'release_ms': 750.0}}, {'name': 'gain', 'params': {'gain_db': 4.0}}, {'name': 'panner', 'params': {'pan': 0.8}}, {'name': 'compressor', 'params': {'threshold_db': -5.0, 'ratio': 1.5, 'attack_ms': 370.0, 'release_ms': 850.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with a Singer/Songwriter kick drum sound and I would like to know the mixing style used. Can you provide the audio effect parameters for it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The effect chain likely follows a typical kick drum processing workflow: gain to set level, compression to tame dynamics, distortion to add character, delay for subtle spatial depth, panning for stereo placement, and limiting for final loudness control.\\n\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The gain is set to increase the level slightly. The compressor uses a moderate threshold and a low ratio to gently control dynamics without over-compression. The distortion is applied subtly to add warmth. The delay has a short time and low feedback for a natural echo effect. The panner is set to place the kick slightly to one side in the stereo field. The limiter is set to a lower threshold with a longer release to allow for dynamic transients while maintaining loudness.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 8.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.3,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.8
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "release_ms": 750.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 4.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.8
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -5.0,
+                        "ratio": 1.5,
+                        "attack_ms": 370.0,
+                        "release_ms": 850.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the Singer/Songwriter kick drum involves a gain boost of 4 dB to increase level, followed by light compression with a threshold of -5 dB and a ratio of 1.5:1 to control dynamics. A distortion plugin with 8 dB of drive adds warmth, while a delay with 0.3 seconds of time and 25% feedback creates subtle spatial depth. The signal is panned 80% to the right for stereo placement, and a limiter with a threshold of -20 dB and a 750 ms release ensures consistent loudness."
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "id": "58f929c2-c06d-4ef5-a080-72b2ef995699",
+    "filename": "TablaBreakbeatScience_MiloVsMongo_RAW_09_02",
+    "instrument": "tabla",
+    "genre": "Electronic/Fusion",
+    "fname": "TablaBreakbeatScience_MiloVsMongo",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 1.1}}, {'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.5, 'width': 0.35, 'mix_ratio': 0.8}}, {'name': 'delay', 'params': {'delay_seconds': 0.04, 'feedback': 0.01, 'mix_ratio': 0.2}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio that contains Electronic/Fusion tabla sounds. Can you help me understand the mixing style and provide audio effect parameters similar to the reference audio?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The existing chain includes stereo_widener, reverb, and delay. These effects enhance spatial width, add depth, and introduce subtle rhythmic texture. Additional effects such as equalizer, compressor, or gain may be necessary for tonal shaping, dynamic control, and volume balancing. Step 2. Create an FX parameter prediction plan. The equalizer should focus on boosting or cutting specific frequency ranges to carve out space for the tabla in the mix. The compressor should gently reduce dynamic range with a medium threshold, ratio, and moderate attack and release times. Gain may be used to adjust the overall level to match the reference audio. No exact values are specified at this stage.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.5,
+                        "width": 0.35,
+                        "mix_ratio": 0.8
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.04,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.2
+                    }
+                }
+            ],
+            "content": "The mixing style includes a stereo widener to enhance the spatial width of the tabla sounds, a reverb with a small room size and moderate damping to add depth without muddying the mix, and a subtle delay with minimal feedback for a slight rhythmic texture. The effects are applied in the order: stereo widener -> reverb -> delay."
+        }
+    ]
+}

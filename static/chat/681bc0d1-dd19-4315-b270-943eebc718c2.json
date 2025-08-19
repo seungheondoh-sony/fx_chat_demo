@@ -1,0 +1,65 @@
+{
+    "id": "681bc0d1-dd19-4315-b270-943eebc718c2",
+    "filename": "Meaxic_YouListen_RAW_07_02",
+    "instrument": "kick drum",
+    "genre": "Rock",
+    "fname": "Meaxic_YouListen",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 0.4}}, {'name': 'distortion', 'params': {'drive_db': 4.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.65, 'feedback': 0.01, 'mix_ratio': 0.3}}, {'name': 'panner', 'params': {'pan': 0.1}}, {'name': 'compressor', 'params': {'threshold_db': -25.0, 'ratio': 5.5, 'attack_ms': 75.0, 'release_ms': 400.0}}, {'name': 'reverb', 'params': {'room_size': 0.85, 'damping': 0.8, 'width': 0.75, 'mix_ratio': 0.1}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock kick drum sounds. Can you help me understand the mixing style and provide the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. Based on the reference audio and previous response, the effect chain for the Rock kick drum includes the following order of VST effects: compressor, distortion, panner, stereo_widener, delay, reverb. Step 2. For the FX parameter prediction plan, the general direction is to use a compressor with a low threshold and high ratio for dynamic control, a moderate amount of distortion for harmonic richness, a slight left panning for stereo placement, a subtle stereo widener to add space, a short delay with low feedback for rhythm, and a reverb with moderate room size and low mix for natural depth.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.4
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 4.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.65,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.1
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -25.0,
+                        "ratio": 5.5,
+                        "attack_ms": 75.0,
+                        "release_ms": 400.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.85,
+                        "damping": 0.8,
+                        "width": 0.75,
+                        "mix_ratio": 0.1
+                    }
+                }
+            ],
+            "content": "The mixing style for the Rock kick drum involves a compressor with a threshold of -25 dB, ratio of 5.5, and attack/release times of 75 and 400 ms, respectively. It is followed by a distortion effect with 4 dB of drive to add character, a panner set slightly to the left (pan = 0.1), a stereo widener (width = 0.4) to enhance spatiality, a short delay (0.65 seconds, 0.3 mix ratio), and a reverb with a room size of 0.85, damping of 0.8, and a subtle 0.1 mix ratio for depth."
+        }
+    ]
+}

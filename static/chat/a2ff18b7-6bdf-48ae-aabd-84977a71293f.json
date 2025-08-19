@@ -1,0 +1,72 @@
+{
+    "id": "a2ff18b7-6bdf-48ae-aabd-84977a71293f",
+    "filename": "Meaxic_YouListen_RAW_07_02",
+    "instrument": "kick drum",
+    "genre": "Rock",
+    "fname": "Meaxic_YouListen",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': 2.0, 'low_cutoff_freq': 320.0, 'low_q_factor': 5.1, 'mid_gain_db': -18.0, 'mid_cutoff_freq': 1250.0, 'mid_q_factor': 1.1, 'high_gain_db': -16.0, 'high_cutoff_freq': 12000.0, 'high_q_factor': 2.1}}, {'name': 'panner', 'params': {'pan': -1.0}}, {'name': 'stereo_widener', 'params': {'width': 0.5}}, {'name': 'reverb', 'params': {'room_size': 0.1, 'damping': 0.55, 'width': 0.4, 'mix_ratio': 1.0}}, {'name': 'compressor', 'params': {'threshold_db': -5.0, 'ratio': 2.0, 'attack_ms': 60.0, 'release_ms': 950.0}}, {'name': 'limiter', 'params': {'threshold_db': -2.0, 'release_ms': 900.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Rock kick drum and I want to know the mixing style. Can you provide the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the effect chain is: equalizer, panner, stereo_widener, reverb, compressor, limiter. Step 2. The FX parameter prediction plan involves boosting low frequencies with the equalizer, panning left, subtly narrowing the stereo image, adding minimal reverb for space, compressing to control dynamics, and limiting to prevent clipping.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 2.0,
+                        "low_cutoff_freq": 320.0,
+                        "low_q_factor": 5.1,
+                        "mid_gain_db": -18.0,
+                        "mid_cutoff_freq": 1250.0,
+                        "mid_q_factor": 1.1,
+                        "high_gain_db": -16.0,
+                        "high_cutoff_freq": 12000.0,
+                        "high_q_factor": 2.1
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -1.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.5
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.1,
+                        "damping": 0.55,
+                        "width": 0.4,
+                        "mix_ratio": 1.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -5.0,
+                        "ratio": 2.0,
+                        "attack_ms": 60.0,
+                        "release_ms": 950.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -2.0,
+                        "release_ms": 900.0
+                    }
+                }
+            ],
+            "content": "The effect chain includes an equalizer to boost low frequencies, cut mids, and slightly reduce highs. A panner places the sound to the left, a stereo widener adds subtle width, reverb adds a small room ambiance, a compressor controls dynamics, and a limiter ensures the level stays within safe limits."
+        }
+    ]
+}

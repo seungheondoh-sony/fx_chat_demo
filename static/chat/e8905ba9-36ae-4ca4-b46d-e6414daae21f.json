@@ -1,0 +1,58 @@
+{
+    "id": "e8905ba9-36ae-4ca4-b46d-e6414daae21f",
+    "filename": "HezekiahJones_BorrowedHeart_RAW_07_01",
+    "instrument": "cymbal",
+    "genre": "Singer/Songwriter",
+    "fname": "HezekiahJones_BorrowedHeart",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.55, 'feedback': 0.25, 'mix_ratio': 0.1}}, {'name': 'equalizer', 'params': {'low_gain_db': 14.0, 'low_cutoff_freq': 400.0, 'low_q_factor': 4.6, 'mid_gain_db': -6.0, 'mid_cutoff_freq': 1750.0, 'mid_q_factor': 1.1, 'high_gain_db': -16.0, 'high_cutoff_freq': 7000.0, 'high_q_factor': 2.6}}, {'name': 'stereo_widener', 'params': {'width': 1.2}}, {'name': 'compressor', 'params': {'threshold_db': -10.0, 'ratio': 5.0, 'attack_ms': 285.0, 'release_ms': 1000.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track of a Singer/Songwriter piece and I want to understand the mixing style used, especially for the cymbal sounds. Can you tell me the audio effect parameters used in this mix?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the cymbal processing chain includes: equalizer, stereo_widener, compressor, and delay. Step 2. For parameter prediction, the equalizer likely boosts low frequencies and cuts mids and highs for clarity. The stereo_widener enhances the stereo image. The compressor tames dynamics, and the delay adds subtle spatial depth with low feedback and mix.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.55,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.1
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 14.0,
+                        "low_cutoff_freq": 400.0,
+                        "low_q_factor": 4.6,
+                        "mid_gain_db": -6.0,
+                        "mid_cutoff_freq": 1750.0,
+                        "mid_q_factor": 1.1,
+                        "high_gain_db": -16.0,
+                        "high_cutoff_freq": 7000.0,
+                        "high_q_factor": 2.6
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "ratio": 5.0,
+                        "attack_ms": 285.0,
+                        "release_ms": 1000.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the cymbals in the reference audio uses a delay effect with 0.55 seconds of delay, 25% feedback, and 10% mix. An equalizer boosts low frequencies at 400Hz by 14dB, cuts mid at 1750Hz by 6dB, and reduces high frequencies at 7000Hz by 16dB. A stereo widener increases the width to 1.2 for a broader sound. Finally, a compressor limits peaks with a -10dB threshold, 5:1 ratio, 285ms attack, and 1000ms release."
+        }
+    ]
+}

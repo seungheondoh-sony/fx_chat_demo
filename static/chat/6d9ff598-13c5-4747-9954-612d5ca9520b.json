@@ -1,0 +1,57 @@
+{
+    "id": "6d9ff598-13c5-4747-9954-612d5ca9520b",
+    "filename": "AClassicEducation_NightOwl_RAW_04_01",
+    "instrument": "distorted electric guitar",
+    "genre": "Singer/Songwriter",
+    "fname": "AClassicEducation_NightOwl",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.1, 'feedback': 0.01, 'mix_ratio': 0.5}}, {'name': 'compressor', 'params': {'threshold_db': -40.0, 'ratio': 6.0, 'attack_ms': 320.0, 'release_ms': 100.0}}, {'name': 'stereo_widener', 'params': {'width': 0.1}}, {'name': 'limiter', 'params': {'threshold_db': -17.0, 'release_ms': 1000.0}}, {'name': 'gain', 'params': {'gain_db': -6.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Singer/Songwriter distorted electric guitar sounds, and I want to know the mixing style and the audio effect parameters used in it. Can you help me?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The effects are ordered as Gain, Distortion, Equalizer, Compressor, Delay, Reverb, Stereo Widener, and Limiter. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Start with a moderate gain adjustment to set the base level, apply distortion for harmonic richness, use the equalizer to carve out space in the frequency spectrum, use a compressor to control dynamics, add a subtle delay for depth, apply reverb for spatial character, widen the stereo image with the stereo widener, and use a limiter to ensure the final level stays within safe limits.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.1,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.5
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -40.0,
+                        "ratio": 6.0,
+                        "attack_ms": 320.0,
+                        "release_ms": 100.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.1
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -17.0,
+                        "release_ms": 1000.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -6.0
+                    }
+                }
+            ],
+            "content": "The mixing style uses a subtle delay (100ms, 1% feedback, 50% mix), followed by a compressor (-40dB threshold, 6:1 ratio, 320ms attack, 100ms release) to control dynamics. A mild stereo widener (10% width) adds space, while a limiter (-17dB threshold, 1000ms release) ensures clean peaks. A final -6dB gain adjustment balances the overall level. This setup preserves clarity while enhancing presence and depth."
+        }
+    ]
+}

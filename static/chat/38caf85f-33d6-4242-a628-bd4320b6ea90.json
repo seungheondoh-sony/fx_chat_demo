@@ -1,0 +1,56 @@
+{
+    "id": "38caf85f-33d6-4242-a628-bd4320b6ea90",
+    "filename": "NightPanther_Fire_RAW_06_05",
+    "instrument": "brass section",
+    "genre": "Pop",
+    "fname": "NightPanther_Fire",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 1.0}}, {'name': 'panner', 'params': {'pan': -0.9}}, {'name': 'compressor', 'params': {'threshold_db': -5.0, 'ratio': 3.5, 'attack_ms': 280.0, 'release_ms': 200.0}}, {'name': 'gain', 'params': {'gain_db': 2.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.25, 'feedback': 0.01, 'mix_ratio': 0.4}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference Pop brass section audio. Can you tell me what audio effect parameters were used in its mixing style?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. Based on the reference Pop brass section, the typical effect order in the chain is: gain, panner, compressor, delay, and stereo widener. Step 2. For the FX parameters, begin with a slight gain boost to set the level, use the panner to position the brass to the left, apply moderate compression to control dynamics with a medium attack and release, add a short delay for subtle depth with low feedback, and widen the stereo image slightly to enhance the brass presence.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.9
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -5.0,
+                        "ratio": 3.5,
+                        "attack_ms": 280.0,
+                        "release_ms": 200.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 2.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.25,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.4
+                    }
+                }
+            ],
+            "content": "The mixing style of the Pop brass section uses a stereo widener to enhance width, a panner to shift the sound left, a compressor for dynamic control, a gain boost to increase volume, and a short delay for subtle spatial depth."
+        }
+    ]
+}

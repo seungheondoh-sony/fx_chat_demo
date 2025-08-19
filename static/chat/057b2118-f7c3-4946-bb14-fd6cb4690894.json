@@ -1,0 +1,56 @@
+{
+    "id": "057b2118-f7c3-4946-bb14-fd6cb4690894",
+    "filename": "DeadMilkmen_PrisonersCinema_RAW_05_01",
+    "instrument": "shaker",
+    "genre": "Rock",
+    "fname": "DeadMilkmen_PrisonersCinema",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': -18.0, 'low_cutoff_freq': 160.0, 'low_q_factor': 1.6, 'mid_gain_db': 2.0, 'mid_cutoff_freq': 4500.0, 'mid_q_factor': 1.1, 'high_gain_db': 6.0, 'high_cutoff_freq': 13000.0, 'high_q_factor': 0.1}}, {'name': 'reverb', 'params': {'room_size': 0.7, 'damping': 0.8, 'width': 0.7, 'mix_ratio': 0.2}}, {'name': 'gain', 'params': {'gain_db': 2.0}}, {'name': 'distortion', 'params': {'drive_db': 12.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock shaker sounds and I want to understand the mixing style. Can you provide the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. The reference audio uses an equalizer, reverb, gain, and distortion in that order. Step 2. The equalizer likely cuts low frequencies for clarity, boosts mid and high ranges to enhance presence. Reverb adds a subtle sense of space. Gain increases overall volume slightly. Distortion introduces a small amount of warmth and harmonic content without overpowering the sound.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -18.0,
+                        "low_cutoff_freq": 160.0,
+                        "low_q_factor": 1.6,
+                        "mid_gain_db": 2.0,
+                        "mid_cutoff_freq": 4500.0,
+                        "mid_q_factor": 1.1,
+                        "high_gain_db": 6.0,
+                        "high_cutoff_freq": 13000.0,
+                        "high_q_factor": 0.1
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.7,
+                        "damping": 0.8,
+                        "width": 0.7,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 2.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 12.0
+                    }
+                }
+            ],
+            "content": "The mixing chain includes an equalizer to cut low frequencies, boost mid and high ranges for clarity, followed by reverb to add space, a subtle gain boost, and light distortion for warmth. This setup enhances the Rock shaker's percussive character and presence in the mix."
+        }
+    ]
+}

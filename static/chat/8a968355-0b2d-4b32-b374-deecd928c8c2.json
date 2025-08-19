@@ -1,0 +1,69 @@
+{
+    "id": "8a968355-0b2d-4b32-b374-deecd928c8c2",
+    "filename": "CatMartino_IPromise_RAW_10_04",
+    "instrument": "electronic organ",
+    "genre": "Electronic/Fusion",
+    "fname": "CatMartino_IPromise",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': 8.0}}, {'name': 'stereo_widener', 'params': {'width': 0.1}}, {'name': 'panner', 'params': {'pan': 1.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 8.0, 'low_cutoff_freq': 100.0, 'low_q_factor': 5.1, 'mid_gain_db': -6.0, 'mid_cutoff_freq': 2750.0, 'mid_q_factor': 5.6, 'high_gain_db': -18.0, 'high_cutoff_freq': 4000.0, 'high_q_factor': 0.6}}, {'name': 'limiter', 'params': {'threshold_db': -15.0, 'release_ms': 400.0}}, {'name': 'reverb', 'params': {'room_size': 0.35, 'damping': 0.65, 'width': 0.65, 'mix_ratio': 0.2}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Electronic/Fusion electronic organ sounds, and I want to know the mixing style and effect parameters used in it. Can you help me?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are: gain, stereo widener, panner, equalizer, limiter, and reverb. Step 2. The FX parameter prediction plan involves boosting the gain to enhance the signal level, slightly widening the stereo field to add spatial depth, panning the organ to a specific side for stereo placement, using the equalizer to shape the tonal balance by boosting lows, cutting mids, and reducing highs, applying a limiter to control peaks and prevent distortion, and adding subtle reverb to give a sense of space without overpowering the mix.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 8.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.1
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 1.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 8.0,
+                        "low_cutoff_freq": 100.0,
+                        "low_q_factor": 5.1,
+                        "mid_gain_db": -6.0,
+                        "mid_cutoff_freq": 2750.0,
+                        "mid_q_factor": 5.6,
+                        "high_gain_db": -18.0,
+                        "high_cutoff_freq": 4000.0,
+                        "high_q_factor": 0.6
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -15.0,
+                        "release_ms": 400.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.35,
+                        "damping": 0.65,
+                        "width": 0.65,
+                        "mix_ratio": 0.2
+                    }
+                }
+            ],
+            "content": "The mixing style for the reference audio uses a typical chain: gain, stereo widener, panner, equalizer, limiter, and reverb. Gain is used to increase level (8 dB), stereo widener slightly enhances width (0.1), panner shifts the organ to the right (1.0). The equalizer boosts low frequencies (8 dB at 100 Hz), cuts mid frequencies (-6 dB at 2750 Hz), and attenuates high frequencies (-18 dB at 4000 Hz). A limiter prevents clipping (threshold -15 dB, release 400 ms), and reverb adds a subtle space (small room, 0.2 mix)."
+        }
+    ]
+}

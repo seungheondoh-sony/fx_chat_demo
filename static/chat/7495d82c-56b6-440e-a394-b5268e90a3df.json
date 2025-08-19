@@ -1,0 +1,44 @@
+{
+    "id": "7495d82c-56b6-440e-a394-b5268e90a3df",
+    "filename": "AimeeNorwich_Child_RAW_01_07",
+    "instrument": "toms",
+    "genre": "Singer/Songwriter",
+    "fname": "AimeeNorwich_Child",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.15, 'feedback': 0.01, 'mix_ratio': 0.5}}, {'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.35, 'width': 0.35, 'mix_ratio': 0.2}}, {'name': 'gain', 'params': {'gain_db': 2.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of Singer/Songwriter toms and want to know the mixing style. Can you provide the audio effect parameters used in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the identified effect chain for the Singer/Songwriter toms includes: delay, reverb, and gain. Step 2. The FX parameter prediction plan involves adjusting the delay for subtle depth with a short delay time and low feedback, applying a reverb with a small room size and moderate mix to add natural ambience, and using gain to provide a slight volume boost for presence.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.15,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.5
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.35,
+                        "width": 0.35,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 2.0
+                    }
+                }
+            ],
+            "content": "The mixing style includes a short delay with minimal feedback for subtle depth, a small room reverb for a natural ambience, and a slight gain boost to enhance the toms' presence."
+        }
+    ]
+}

@@ -1,0 +1,59 @@
+{
+    "id": "135f1aed-cedf-4138-9c16-250573e27b1a",
+    "filename": "Auctioneer_OurFutureFaces_RAW_07_02",
+    "instrument": "vibraphone",
+    "genre": "Singer/Songwriter",
+    "fname": "Auctioneer_OurFutureFaces",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': 4.0}}, {'name': 'distortion', 'params': {'drive_db': 5.0}}, {'name': 'panner', 'params': {'pan': 0.1}}, {'name': 'stereo_widener', 'params': {'width': 1.4}}, {'name': 'equalizer', 'params': {'low_gain_db': 5.0, 'low_cutoff_freq': 120.0, 'low_q_factor': 0.5, 'mid_gain_db': 5.0, 'mid_cutoff_freq': 500.0, 'mid_q_factor': 1.0, 'high_gain_db': -6.0, 'high_cutoff_freq': 5000.0, 'high_q_factor': 1.5}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file that features a Singer/Songwriter style with vibraphone sounds. Can you help me understand the mixing style and suggest the audio effect parameters used in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. Based on the reference audio for a Singer/Songwriter style with vibraphone, the typical plugin chain would start with gain for level control, followed by distortion for warmth, panning for stereo placement, stereo widening for spatial depth, and an equalizer for tonal shaping. Step 2. The gain should be set to a moderate boost to ensure the vibraphone sits well in the mix. Distortion parameters should be subtle to add harmonic richness without overpowering the natural tone. Panning should be slightly off-center for stereo placement. The stereo widener should be set to a moderate value to enhance the soundstage without causing phase issues. The equalizer should boost lows and mids for warmth and presence while gently cutting harsh highs for clarity.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 4.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 5.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.1
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 5.0,
+                        "low_cutoff_freq": 120.0,
+                        "low_q_factor": 0.5,
+                        "mid_gain_db": 5.0,
+                        "mid_cutoff_freq": 500.0,
+                        "mid_q_factor": 1.0,
+                        "high_gain_db": -6.0,
+                        "high_cutoff_freq": 5000.0,
+                        "high_q_factor": 1.5
+                    }
+                }
+            ],
+            "content": "The suggested plugin chain includes a gain boost to increase overall level, subtle distortion for warmth, a slight left pan for spatial placement, a stereo widener for a broader soundstage, and an equalizer to enhance low and mid frequencies while taming harsh highs. This setup supports the acoustic and melodic qualities of the vibraphone in a Singer/Songwriter context."
+        }
+    ]
+}

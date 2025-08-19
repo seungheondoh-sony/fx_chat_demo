@@ -1,0 +1,58 @@
+{
+    "id": "cd82b4ca-4d64-444d-bc87-d8cab31124cf",
+    "filename": "AimeeNorwich_Flying_RAW_01_05",
+    "instrument": "toms",
+    "genre": "World/Folk",
+    "fname": "AimeeNorwich_Flying",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 0.4}}, {'name': 'reverb', 'params': {'room_size': 0.15, 'damping': 0.7, 'width': 0.55, 'mix_ratio': 0.4}}, {'name': 'limiter', 'params': {'threshold_db': -13.0, 'release_ms': 850.0}}, {'name': 'distortion', 'params': {'drive_db': 6.0}}, {'name': 'compressor', 'params': {'threshold_db': -40.0, 'ratio': 3.0, 'attack_ms': 40.0, 'release_ms': 200.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with World/Folk toms sounds. Can you help me understand the mixing style of the reference audio and provide the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The chain includes: stereo_widener, reverb, distortion, compressor, and limiter.\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The stereo_widener should be set to a moderate width to enhance the stereo field without over-widening. The reverb should use a small room size with moderate damping and width to add subtle depth and space. The distortion should be set to a low drive to add warmth without harshness. The compressor should be set with a low threshold, moderate ratio, and fast attack with a medium release to control the dynamic range. The limiter should be set to a moderate threshold with a slow release to ensure consistent loudness without clipping.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.4
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.15,
+                        "damping": 0.7,
+                        "width": 0.55,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -13.0,
+                        "release_ms": 850.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 6.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -40.0,
+                        "ratio": 3.0,
+                        "attack_ms": 40.0,
+                        "release_ms": 200.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the World/Folk toms includes a stereo widening effect with moderate width (0.4), followed by a small room reverb (room size 0.15, damping 0.7, width 0.55, mix ratio 0.4) to add depth. A light distortion (6 dB drive) is applied for warmth, and a compressor (threshold -40 dB, ratio 3:1, attack 40 ms, release 200 ms) controls dynamics. Finally, a limiter (threshold -13 dB, release 850 ms) ensures consistent loudness."
+        }
+    ]
+}

@@ -1,0 +1,75 @@
+{
+    "id": "001a08b3-6972-4c85-9f1b-4dcb8bfe3669",
+    "filename": "TheKitchenettes_Alive_RAW_04_01",
+    "instrument": "violin",
+    "genre": "Pop",
+    "fname": "TheKitchenettes_Alive",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 3.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 3.0, 'low_cutoff_freq': 120.0, 'low_q_factor': 1.5, 'mid_gain_db': -6.0, 'mid_cutoff_freq': 250.0, 'mid_q_factor': 0.5, 'high_gain_db': -2.0, 'high_cutoff_freq': 2000.0, 'high_q_factor': 2.0}}, {'name': 'panner', 'params': {'pan': -0.2}}, {'name': 'limiter', 'params': {'threshold_db': -3.0, 'release_ms': 225.0}}, {'name': 'gain', 'params': {'gain_db': -3.0}}, {'name': 'stereo_widener', 'params': {'width': 1.2}}, {'name': 'compressor', 'params': {'threshold_db': -19.0, 'ratio': 3.0, 'attack_ms': 30.0, 'release_ms': 50.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with Pop violin sounds. Can you tell me the mixing style used in the audio and provide the audio effect parameters applied to it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The effect chain order is: gain, distortion, equalizer, panner, compressor, stereo_widener, limiter. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For gain, reduce the input level slightly. For distortion, add subtle warmth. For equalizer, boost lows and cut mids and high mids. For panner, position the sound slightly to the left. For compressor, tame the dynamics with a moderate ratio and fast attack. For stereo_widener, enhance the stereo image slightly. For limiter, control the output peaks to avoid clipping.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 3.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 3.0,
+                        "low_cutoff_freq": 120.0,
+                        "low_q_factor": 1.5,
+                        "mid_gain_db": -6.0,
+                        "mid_cutoff_freq": 250.0,
+                        "mid_q_factor": 0.5,
+                        "high_gain_db": -2.0,
+                        "high_cutoff_freq": 2000.0,
+                        "high_q_factor": 2.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.2
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -3.0,
+                        "release_ms": 225.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -3.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -19.0,
+                        "ratio": 3.0,
+                        "attack_ms": 30.0,
+                        "release_ms": 50.0
+                    }
+                }
+            ],
+            "content": "The mixing style uses a light distortion for warmth, an equalizer to boost low frequencies and reduce mids and high mids, a slight pan to the left, a limiter for peak control, a gain reduction for level adjustment, a stereo widener to enhance spatial depth, and a compressor to even out the dynamics. This setup is typical for adding clarity and presence to a Pop violin sound."
+        }
+    ]
+}

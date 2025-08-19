@@ -1,0 +1,58 @@
+{
+    "id": "a2a1d7eb-95c5-4c1d-a8a2-d3bfc5f924ff",
+    "filename": "PeterMatthewBauer_YouAlwaysLookForSomeoneLost_RAW_02_04",
+    "instrument": "toms",
+    "genre": "Singer/Songwriter",
+    "fname": "PeterMatthewBauer_YouAlwaysLookForSomeoneLost",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': 14.0}}, {'name': 'reverb', 'params': {'room_size': 0.7, 'damping': 0.3, 'width': 0.7, 'mix_ratio': 0.3}}, {'name': 'limiter', 'params': {'threshold_db': -11.0, 'release_ms': 650.0}}, {'name': 'compressor', 'params': {'threshold_db': -20.0, 'ratio': 3.0, 'attack_ms': 240.0, 'release_ms': 900.0}}, {'name': 'stereo_widener', 'params': {'width': 0.9}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of Singer/Songwriter toms sounds and I want to know the mixing style used. Can you provide the audio effect parameters used in the mix?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. Based on the reference audio of Singer/Songwriter toms, the mixing chain typically begins with a gain adjustment to set the optimal input level. This is followed by a compressor to control dynamics, a reverb to add space, a stereo widener to enhance the stereo image, and finally a limiter to prevent clipping. Step 2. The gain will be set to a moderate boost for clarity. The compressor will be configured with a low threshold and moderate ratio to gently reduce dynamic range. The reverb will use a medium room size with a subtle mix ratio for depth. The stereo widener will be adjusted to a slight enhancement of the stereo field. Lastly, the limiter will be set with a ceiling just above the peak levels to ensure headroom without distortion.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 14.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.7,
+                        "damping": 0.3,
+                        "width": 0.7,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -11.0,
+                        "release_ms": 650.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "ratio": 3.0,
+                        "attack_ms": 240.0,
+                        "release_ms": 900.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.9
+                    }
+                }
+            ],
+            "content": "The mixing chain for the Singer/Songwriter toms includes: a gain boost of 14 dB, followed by a reverb with a medium room size and 30% mix ratio, a compressor with a threshold of -20 dB and a 3:1 ratio, a limiter at -11 dB threshold, and a stereo widener to enhance spatiality."
+        }
+    ]
+}

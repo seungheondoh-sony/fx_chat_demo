@@ -1,0 +1,36 @@
+{
+    "id": "139de873-5004-476f-9bfb-f75fd0c1beed",
+    "filename": "MusicDelta_FunkJazz_RAW_03_01",
+    "instrument": "electric piano",
+    "genre": "Jazz",
+    "fname": "MusicDelta_FunkJazz",
+    "fx_chain": "[{'name': 'reverb', 'params': {'room_size': 0.85, 'damping': 0.3, 'width': 0.2, 'mix_ratio': 0.9}}, {'name': 'panner', 'params': {'pan': 0.2}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Jazz electric piano. Can you tell me the mixing style and the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The typical chain for a Jazz electric piano would start with a gain stage to set the level, followed by an equalizer to shape the tone, a compressor to control dynamics, a distortion unit for subtle saturation (if needed), a panner for stereo positioning, reverb to add space, and a limiter for final level control.\\n\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The gain should be adjusted to a suitable level for the track. The equalizer can emphasize the warm low-mids and bright highs typical of a Jazz piano. The compressor should have a moderate threshold and ratio to smooth out dynamics without over-processing. Distortion, if used, should be subtle with a low drive. The panner should place the piano slightly in the stereo field. The reverb should provide a natural sense of space with a moderate room size and low damping. Finally, the limiter should ensure the track doesn't clip while preserving dynamic expression.",
+            "tools": [
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.85,
+                        "damping": 0.3,
+                        "width": 0.2,
+                        "mix_ratio": 0.9
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.2
+                    }
+                }
+            ],
+            "content": "The mixing style for the Jazz electric piano typically uses a reverb to add space and a panner for stereo placement. The reverb is set to a medium-large room with slight damping to maintain clarity. The panner adds a subtle rightward placement for a natural stereo feel."
+        }
+    ]
+}

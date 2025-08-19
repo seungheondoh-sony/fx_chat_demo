@@ -1,0 +1,62 @@
+{
+    "id": "7045e88d-115e-4eed-a800-ee007ba363b8",
+    "filename": "DeadMilkmen_PrisonersCinema_RAW_05_01",
+    "instrument": "shaker",
+    "genre": "Rock",
+    "fname": "DeadMilkmen_PrisonersCinema",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': -1.0}}, {'name': 'panner', 'params': {'pan': -0.3}}, {'name': 'distortion', 'params': {'drive_db': 10.0}}, {'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.5, 'width': 0.35, 'mix_ratio': 0.6}}, {'name': 'equalizer', 'params': {'low_gain_db': -1.0, 'low_cutoff_freq': 110.0, 'low_q_factor': 1.5, 'mid_gain_db': -1.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 0.5, 'high_gain_db': 6.0, 'high_cutoff_freq': 4000.0, 'high_q_factor': 2.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock shaker sounds and I want to understand the mixing style. Can you tell me the audio effect parameters used for it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. The reference audio for the Rock shaker uses the following effects in the chain: gain, panner, distortion, reverb, and equalizer. Step 2. For the gain, reduce the overall volume slightly to control loudness. The panner should place the sound slightly to the left in the stereo field. The distortion adds harmonic content and saturation to the tone. The reverb creates a small, intimate room-like ambiance with moderate wet/dry balance. The equalizer should cut low and mid frequencies to clean up the mix and boost high frequencies to add clarity and brightness.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -1.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.3
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 10.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.5,
+                        "width": 0.35,
+                        "mix_ratio": 0.6
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -1.0,
+                        "low_cutoff_freq": 110.0,
+                        "low_q_factor": 1.5,
+                        "mid_gain_db": -1.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 0.5,
+                        "high_gain_db": 6.0,
+                        "high_cutoff_freq": 4000.0,
+                        "high_q_factor": 2.0
+                    }
+                }
+            ],
+            "content": "The Rock shaker sound is processed with a gain reduction of -1 dB, panned slightly left at -0.3, and driven with 10 dB of distortion. A reverb adds a small room ambiance with a mix ratio of 60%, and an equalizer cuts low frequencies below 110 Hz, reduces mids around 750 Hz, and boosts highs at 4000 Hz by 6 dB."
+        }
+    ]
+}

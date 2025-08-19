@@ -1,0 +1,76 @@
+{
+    "id": "153f1643-8e34-4163-a78e-463705e85b08",
+    "filename": "HeladoNegro_MitadDelMundo_RAW_10_03",
+    "instrument": "tack piano",
+    "genre": "Pop",
+    "fname": "HeladoNegro_MitadDelMundo",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 1.2}}, {'name': 'equalizer', 'params': {'low_gain_db': 6.0, 'low_cutoff_freq': 90.0, 'low_q_factor': 2.0, 'mid_gain_db': -1.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 2.0, 'high_gain_db': 6.0, 'high_cutoff_freq': 7000.0, 'high_q_factor': 2.5}}, {'name': 'compressor', 'params': {'threshold_db': -13.0, 'ratio': 2.0, 'attack_ms': 18.0, 'release_ms': 100.0}}, {'name': 'distortion', 'params': {'drive_db': 6.0}}, {'name': 'gain', 'params': {'gain_db': -6.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.06, 'feedback': 0.25, 'mix_ratio': 0.4}}, {'name': 'panner', 'params': {'pan': 0.2}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference Pop tack piano track and want to understand its mixing style. Can you provide a plugin chain with audio effect parameters that might be used for it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the plugin chain likely follows the order: gain, equalizer, distortion, compressor, delay, panner, stereo_widener, limiter. This sequence ensures level control first, followed by tonal shaping, dynamic control, spatial effects, and final stereo imaging and limiting. Step 2. The FX parameter prediction plan would focus on adjusting gain to set a proper input level, using the equalizer to enhance or cut specific frequencies, applying distortion for warmth or edge, using compression for dynamic control, adding delay for depth, panning for stereo placement, widening the stereo field, and finally using a limiter to control the output ceiling.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 6.0,
+                        "low_cutoff_freq": 90.0,
+                        "low_q_factor": 2.0,
+                        "mid_gain_db": -1.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 2.0,
+                        "high_gain_db": 6.0,
+                        "high_cutoff_freq": 7000.0,
+                        "high_q_factor": 2.5
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -13.0,
+                        "ratio": 2.0,
+                        "attack_ms": 18.0,
+                        "release_ms": 100.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 6.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -6.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.06,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.2
+                    }
+                }
+            ],
+            "content": "The suggested plugin chain starts with a stereo widener to enhance the width. Then, an equalizer boosts low and high frequencies while slightly cutting mids for clarity. A compressor adds dynamic control, followed by a subtle distortion for warmth. A gain stage reduces overall volume, and a short delay adds space. Finally, a panner slightly shifts the piano to the right."
+        }
+    ]
+}

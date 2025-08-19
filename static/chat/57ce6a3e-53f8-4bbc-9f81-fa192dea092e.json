@@ -1,0 +1,29 @@
+{
+    "id": "57ce6a3e-53f8-4bbc-9f81-fa192dea092e",
+    "filename": "MusicDelta_FusionJazz_RAW_06_01",
+    "instrument": "trumpet",
+    "genre": "Jazz",
+    "fname": "MusicDelta_FusionJazz",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.03, 'feedback': 0.25, 'mix_ratio': 0.6}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with a Jazz trumpet sound, and I want to know how to mix it. Can you help me with the audio effect parameters used in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the typical chain for a Jazz trumpet includes gain, equalizer, compressor, reverb, and delay. Step 2. For the gain, boost slightly to enhance presence. Use the equalizer to carve out low-end muddiness and enhance mid-range clarity and high-end brightness. Apply light compression to even out dynamics. Add reverb for a natural room feel with a moderate mix, and use delay as a final touch for depth without overpowering the sound.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.03,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.6
+                    }
+                }
+            ],
+            "content": "A delay effect is commonly used in Jazz trumpet mixes to add space and depth. This delay is set to 0.03 seconds for a subtle slapback effect, with 25% feedback to control repetition, and a 60% mix ratio to blend the delayed signal with the original."
+        }
+    ]
+}

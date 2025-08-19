@@ -1,0 +1,58 @@
+{
+    "id": "8e8d04ad-d4d1-4599-8683-d2a5da1219b4",
+    "filename": "TheSoSoGlos_Emergency_RAW_02_01",
+    "instrument": "vocalists",
+    "genre": "Rock",
+    "fname": "TheSoSoGlos_Emergency",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': 4.0, 'low_cutoff_freq': 80.0, 'low_q_factor': 1.5, 'mid_gain_db': 4.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 2.5, 'high_gain_db': -4.0, 'high_cutoff_freq': 4000.0, 'high_q_factor': 2.0}}, {'name': 'gain', 'params': {'gain_db': 3.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.15, 'feedback': 0.25, 'mix_ratio': 0.5}}, {'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.5, 'width': 0.3, 'mix_ratio': 0.2}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with a Rock vocal track, and I want to know the mixing style and the audio effect parameters used in the reference. Can you help me with that?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. Based on the reference audio, the typical effect chain for a Rock vocal track includes an equalizer for tonal shaping, a gain stage for level adjustment, a delay for rhythmic echo, and a reverb for spatial depth. Step 2. The EQ should emphasize low and mid frequencies while taming harsh highs. The gain should provide a moderate boost to ensure the vocal sits well in the mix. The delay should use short delay times with low feedback for a subtle echo. The reverb should use a small room size and low mix to add natural space without overwhelming the vocal.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 4.0,
+                        "low_cutoff_freq": 80.0,
+                        "low_q_factor": 1.5,
+                        "mid_gain_db": 4.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 2.5,
+                        "high_gain_db": -4.0,
+                        "high_cutoff_freq": 4000.0,
+                        "high_q_factor": 2.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 3.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.15,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.5
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.5,
+                        "width": 0.3,
+                        "mix_ratio": 0.2
+                    }
+                }
+            ],
+            "content": "The mixing style for the Rock vocal track uses a 4-band equalizer to enhance low and mid frequencies while reducing high frequencies, a gain booster to increase overall level, a short delay with moderate feedback, and a subtle reverb with a small room size. This setup provides clarity, presence, and a natural spatial feel to the vocal."
+        }
+    ]
+}

@@ -1,0 +1,71 @@
+{
+    "id": "40ee533d-1018-48e4-bd14-b381096c7fa5",
+    "filename": "PeterMatthewBauer_YouAlwaysLookForSomeoneLost_RAW_02_04",
+    "instrument": "toms",
+    "genre": "Singer/Songwriter",
+    "fname": "PeterMatthewBauer_YouAlwaysLookForSomeoneLost",
+    "fx_chain": "[{'name': 'reverb', 'params': {'room_size': 0.35, 'damping': 0.5, 'width': 0.55, 'mix_ratio': 1.0}}, {'name': 'panner', 'params': {'pan': -0.3}}, {'name': 'gain', 'params': {'gain_db': -2.0}}, {'name': 'compressor', 'params': {'threshold_db': -16.0, 'ratio': 1.5, 'attack_ms': 23.0, 'release_ms': 100.0}}, {'name': 'stereo_widener', 'params': {'width': 1.1}}, {'name': 'distortion', 'params': {'drive_db': 2.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.1, 'feedback': 0.25, 'mix_ratio': 0.4}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Singer/Songwriter toms, and I want to know the mixing style and the audio effect parameters used in it. Can you help me understand it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1: From the reference audio, the typical effect chain for Singer/Songwriter toms would begin with gain to set the level, followed by compression to control dynamics. Distortion can be added next for harmonic warmth, then panning to place the toms in the stereo field. Reverb and delay are often used to add spatial depth, with stereo widening applied after to enhance the stereo image. Step 2: The gain should be adjusted to a suitable level for the mix. The compressor should have a moderate threshold and low ratio with fast attack and medium release for natural dynamics. Distortion should use a low drive to add subtle warmth. The panner should position the toms slightly left or right to avoid center congestion. Reverb should have a small room size, moderate damping, and a balanced dry/wet mix. Delay should have a short time and low feedback for subtle echoes. Finally, stereo widening should be set to slightly enhance the stereo image without over-processing.",
+            "tools": [
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.35,
+                        "damping": 0.5,
+                        "width": 0.55,
+                        "mix_ratio": 1.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.3
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -2.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -16.0,
+                        "ratio": 1.5,
+                        "attack_ms": 23.0,
+                        "release_ms": 100.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 2.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.1,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.4
+                    }
+                }
+            ],
+            "content": "The mixing style for the Singer/Songwriter toms includes a reverb with a small room size and moderate damping to add subtle depth. The toms are panned slightly left and have a slight volume reduction for balance. A gentle compressor controls dynamics with fast attack and medium release. A stereo widener enhances the spatial feel, while a subtle distortion adds warmth. A short delay with low feedback provides a sense of space without overwhelming the mix."
+        }
+    ]
+}

@@ -1,0 +1,80 @@
+{
+    "id": "cdcd4ea1-a472-4708-bc21-77654b6dbd5e",
+    "filename": "DreamersOfTheGhetto_HeavyLove_RAW_04_02",
+    "instrument": "tambourine",
+    "genre": "Pop",
+    "fname": "DreamersOfTheGhetto_HeavyLove",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': 14.0}}, {'name': 'compressor', 'params': {'threshold_db': -25.0, 'ratio': 4.0, 'attack_ms': 240.0, 'release_ms': 1000.0}}, {'name': 'stereo_widener', 'params': {'width': 0.7}}, {'name': 'delay', 'params': {'delay_seconds': 0.45, 'feedback': 0.01, 'mix_ratio': 0.8}}, {'name': 'reverb', 'params': {'room_size': 0.9, 'damping': 0.2, 'width': 0.7, 'mix_ratio': 0.2}}, {'name': 'equalizer', 'params': {'low_gain_db': 4.0, 'low_cutoff_freq': 320.0, 'low_q_factor': 5.1, 'mid_gain_db': -4.0, 'mid_cutoff_freq': 3250.0, 'mid_q_factor': 0.6, 'high_gain_db': -18.0, 'high_cutoff_freq': 12000.0, 'high_q_factor': 0.6}}, {'name': 'limiter', 'params': {'threshold_db': -4.0, 'release_ms': 950.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference Pop track with tambourine sounds. Can you tell me the mixing style and the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. The reference track uses a typical tambourine mixing approach for pop music, with the effects ordered as: gain, compressor, stereo_widener, equalizer, delay, reverb, and limiter. Step 2. The FX parameter prediction plan would generally follow these directions: gain boosts the input level to an appropriate level; the compressor tames dynamics with a moderate threshold and ratio, and a slower attack and release for natural feel; the stereo widener slightly widens the stereo image; the equalizer boosts lows for body and cuts mids/highs for clarity; delay adds subtle echoes with low feedback and a balanced mix; reverb adds a sense of space with a large room size and low damping; and the limiter ensures the final output remains within a desired ceiling with a longer release for smooth transitions.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 14.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -25.0,
+                        "ratio": 4.0,
+                        "attack_ms": 240.0,
+                        "release_ms": 1000.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.7
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.45,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.8
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.9,
+                        "damping": 0.2,
+                        "width": 0.7,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 4.0,
+                        "low_cutoff_freq": 320.0,
+                        "low_q_factor": 5.1,
+                        "mid_gain_db": -4.0,
+                        "mid_cutoff_freq": 3250.0,
+                        "mid_q_factor": 0.6,
+                        "high_gain_db": -18.0,
+                        "high_cutoff_freq": 12000.0,
+                        "high_q_factor": 0.6
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -4.0,
+                        "release_ms": 950.0
+                    }
+                }
+            ],
+            "content": "The mixing style uses a clear and bright tambourine sound with a chain of gain, compression, stereo widening, delay, reverb, equalization, and limiting. The gain boosts the level, the compressor adds dynamic control, the stereo widener enhances width, the delay and reverb add depth, the equalizer shapes the tonal balance, and the limiter ensures a clean final output."
+        }
+    ]
+}

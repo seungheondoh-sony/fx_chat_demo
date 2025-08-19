@@ -1,0 +1,28 @@
+{
+    "id": "42ae52fe-5416-4ff5-83b1-0d26f07f2c67",
+    "filename": "TablaBreakbeatScience_Vger_RAW_09_02",
+    "instrument": "tabla",
+    "genre": "Electronic/Fusion",
+    "fname": "TablaBreakbeatScience_Vger",
+    "fx_chain": "[{'name': 'limiter', 'params': {'threshold_db': -9.0, 'release_ms': 600.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio that has Electronic/Fusion tabla sounds. Can you tell me the mixing style of the reference audio and what audio effect parameters should I use?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. Based on the reference audio, the typical effect chain for Electronic/Fusion tabla sounds would likely include: gain, equalizer, compressor, distortion, reverb, delay, stereo_widener, panner, and limiter. Step 2. The FX parameter prediction plan would involve: using gain to set a suitable input level, equalizer to enhance or cut specific frequency ranges for clarity, compressor to tame dynamics, distortion to add subtle saturation, reverb to add depth, delay for rhythmic echoes, stereo_widener to enhance spatiality, panner to place in the stereo field, and limiter to control the final output level.",
+            "tools": [
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -9.0,
+                        "release_ms": 600.0
+                    }
+                }
+            ],
+            "content": "For Electronic/Fusion tabla sounds, the typical mixing style involves clarity and punch with controlled dynamics. Use a limiter with a threshold of -9 dB and a release time of 600 ms to ensure loudness without distortion."
+        }
+    ]
+}

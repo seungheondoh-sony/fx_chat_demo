@@ -1,0 +1,62 @@
+{
+    "id": "806e0df7-b813-4894-8f4a-14f5639e740b",
+    "filename": "TablaBreakbeatScience_RockSteady_RAW_01_01",
+    "instrument": "drum machine",
+    "genre": "Electronic/Fusion",
+    "fname": "TablaBreakbeatScience_RockSteady",
+    "fx_chain": "[{'name': 'panner', 'params': {'pan': -0.5}}, {'name': 'equalizer', 'params': {'low_gain_db': -6.0, 'low_cutoff_freq': 110.0, 'low_q_factor': 2.5, 'mid_gain_db': -1.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 2.0, 'high_gain_db': 1.0, 'high_cutoff_freq': 2500.0, 'high_q_factor': 0.5}}, {'name': 'stereo_widener', 'params': {'width': 1.4}}, {'name': 'distortion', 'params': {'drive_db': 1.0}}, {'name': 'compressor', 'params': {'threshold_db': -12.0, 'ratio': 3.0, 'attack_ms': 28.0, 'release_ms': 25.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with Electronic/Fusion drum machine sounds. Can you tell me what audio effect parameters I should use to match its mixing style?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1: Based on the reference audio of Electronic/Fusion drum machine sounds, the audio effects in the chain are ordered as panner, equalizer, stereo_widener, distortion, and compressor. This sequence ensures spatial placement, frequency shaping, stereo enhancement, tonal character, and dynamic control. Step 2: The FX parameter prediction plan should follow a general direction: panner to place the sound in the stereo field; equalizer to shape the tone by adjusting low, mid, and high frequencies; stereo_widener to enhance the stereo image; distortion to add subtle harmonic content; and compressor to manage dynamics with appropriate threshold, ratio, attack, and release settings.",
+            "tools": [
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.5
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -6.0,
+                        "low_cutoff_freq": 110.0,
+                        "low_q_factor": 2.5,
+                        "mid_gain_db": -1.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 2.0,
+                        "high_gain_db": 1.0,
+                        "high_cutoff_freq": 2500.0,
+                        "high_q_factor": 0.5
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 1.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -12.0,
+                        "ratio": 3.0,
+                        "attack_ms": 28.0,
+                        "release_ms": 25.0
+                    }
+                }
+            ],
+            "content": "The plugin chain starts with a panner to place the sound slightly left, then an equalizer to cut low frequencies, slightly reduce mid-range, and boost high frequencies. A stereo widener increases the width, followed by subtle distortion for character, and a compressor to control dynamics with a medium ratio and fast attack/release."
+        }
+    ]
+}

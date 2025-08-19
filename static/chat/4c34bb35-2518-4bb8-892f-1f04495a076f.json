@@ -1,0 +1,69 @@
+{
+    "id": "4c34bb35-2518-4bb8-892f-1f04495a076f",
+    "filename": "AClassicEducation_NightOwl_RAW_04_01",
+    "instrument": "distorted electric guitar",
+    "genre": "Singer/Songwriter",
+    "fname": "AClassicEducation_NightOwl",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.45, 'feedback': 0.25, 'mix_ratio': 0.6}}, {'name': 'compressor', 'params': {'threshold_db': -25.0, 'ratio': 3.5, 'attack_ms': 255.0, 'release_ms': 600.0}}, {'name': 'limiter', 'params': {'threshold_db': -1.0, 'release_ms': 750.0}}, {'name': 'stereo_widener', 'params': {'width': 0.1}}, {'name': 'panner', 'params': {'pan': -0.2}}, {'name': 'gain', 'params': {'gain_db': 8.0}}, {'name': 'distortion', 'params': {'drive_db': 2.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Singer/Songwriter track with distorted electric guitar. Can you help me find the mixing style and the parameters of the effects used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The effect chain for the Singer/Songwriter track with distorted electric guitar is: Distortion, Gain, Panner, Stereo Widener, Compressor, Delay, and Limiter. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For Distortion, set a subtle drive to add grit. Apply Gain to increase the signal level. Use Panning to place the guitar in the stereo field. Apply a mild Stereo Widener to enhance the stereo image slightly. Set the Compressor with a moderate threshold and ratio to control dynamics. Use Delay with a medium time and low feedback for ambient depth. Finally, apply a Limiter to ensure the output does not exceed a safe level.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.45,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.6
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -25.0,
+                        "ratio": 3.5,
+                        "attack_ms": 255.0,
+                        "release_ms": 600.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -1.0,
+                        "release_ms": 750.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.1
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.2
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 8.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 2.0
+                    }
+                }
+            ],
+            "content": "The mixing style of the reference audio is designed for a clean and slightly gritty tone suitable for a Singer/Songwriter track with distorted electric guitar. The effect chain includes: 1) Distortion to add subtle grit (2 dB drive), 2) Gain to boost the signal by 8 dB, 3) Panning to position the sound slightly to the left, 4) Stereo widening to add mild spatial depth, 5) Compression to control dynamics with a moderate ratio, 6) Delay for time-based depth (0.45s delay, 25% feedback, 60% mix), and 7) Limiting to prevent clipping at -1 dB threshold."
+        }
+    ]
+}

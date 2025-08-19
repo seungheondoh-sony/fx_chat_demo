@@ -1,0 +1,27 @@
+{
+    "id": "bcc96e5d-bb66-48e7-ba14-db02a1eaa606",
+    "filename": "Auctioneer_OurFutureFaces_RAW_07_02",
+    "instrument": "vibraphone",
+    "genre": "Singer/Songwriter",
+    "fname": "Auctioneer_OurFutureFaces",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 0.1}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Singer/Songwriter track with vibraphone sounds. I want to understand the mixing style used in the reference and get the audio effect parameters. Can you help me with this?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The typical order for a Singer/Songwriter track with vibraphone would be: gain, equalizer, compressor, distortion, reverb, delay, stereo_widener, limiter. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Gain is used to set the initial level, equalizer for tonal shaping, compressor to control dynamics, distortion for subtle saturation, reverb for space and depth, delay for echo effects, stereo_widener to enhance stereo field, and limiter to prevent clipping.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.1
+                    }
+                }
+            ],
+            "content": "The vibraphone in Singer/Songwriter tracks is often mixed with a stereo widener to create a spacious and ambient feel. A stereo widener with a width of 0.1 can subtly enhance the stereo image, making the sound feel more open without causing phase issues. This is typically applied after EQ and compression in the effect chain."
+        }
+    ]
+}

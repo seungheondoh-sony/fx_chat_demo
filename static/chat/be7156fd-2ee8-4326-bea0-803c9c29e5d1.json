@@ -1,0 +1,41 @@
+{
+    "id": "be7156fd-2ee8-4326-bea0-803c9c29e5d1",
+    "filename": "Lushlife_ToynbeeSuite_RAW_26_01",
+    "instrument": "male rapper",
+    "genre": "Rap",
+    "fname": "Lushlife_ToynbeeSuite",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': 12.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.6, 'feedback': 0.01, 'mix_ratio': 0.8}}, {'name': 'stereo_widener', 'params': {'width': 0.3}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Rap male rapper and I want to know the mixing style used. Can you provide the audio effect parameters used in the mix?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The effects used in the previous example are Gain, Delay, and Stereo Widener, indicating that volume adjustment is first, followed by time-based effects, and finally spatial manipulation. Step 2. Create an FX parameter prediction plan. For Gain, increase the vocal level without overloading. For Delay, use a short to medium time with low feedback for subtle depth, and a high mix ratio to retain clarity. For Stereo Widener, apply a moderate width to enhance spatial presence without making the vocal sound too wide.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 12.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.6,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.8
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.3
+                    }
+                }
+            ],
+            "content": "The mixing style applies a moderate gain boost of 12 dB to increase the vocal level. A short delay with a 0.6-second time and subtle feedback (1%) is used to add depth, blended at 80% mix ratio. Finally, a stereo widener with a width of 0.3 enhances the vocal's spatial presence without overwidening."
+        }
+    ]
+}

@@ -1,0 +1,63 @@
+{
+    "id": "58a77ff1-f95c-4c1c-8f3e-cef3f183573c",
+    "filename": "Creepoid_OldTree_RAW_10_03",
+    "instrument": "shaker",
+    "genre": "Rock",
+    "fname": "Creepoid_OldTree",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': -4.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 4.0, 'low_cutoff_freq': 100.0, 'low_q_factor': 2.5, 'mid_gain_db': 5.0, 'mid_cutoff_freq': 250.0, 'mid_q_factor': 3.0, 'high_gain_db': -3.0, 'high_cutoff_freq': 6000.0, 'high_q_factor': 2.5}}, {'name': 'reverb', 'params': {'room_size': 0.55, 'damping': 0.3, 'width': 0.5, 'mix_ratio': 0.4}}, {'name': 'stereo_widener', 'params': {'width': 1.3}}, {'name': 'limiter', 'params': {'threshold_db': -5.0, 'release_ms': 125.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock shaker sounds, and I want to understand the mixing style of the audio. Can you provide me with the audio effect parameters used in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The mixing chain begins with gain adjustment, followed by equalization, reverb, stereo widening, and ends with limiting. Do not specify exact values. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For the gain, aim for a moderate reduction to ensure a clean input level. The equalizer should enhance low frequencies for body, mid frequencies for presence, and reduce high frequencies to avoid harshness. Reverb should use a small to medium room size with light damping and a subtle wet mix. The stereo widener should apply a moderate width increase to enhance the stereo field. Finally, the limiter should set a ceiling to prevent clipping while allowing natural dynamics.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -4.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 4.0,
+                        "low_cutoff_freq": 100.0,
+                        "low_q_factor": 2.5,
+                        "mid_gain_db": 5.0,
+                        "mid_cutoff_freq": 250.0,
+                        "mid_q_factor": 3.0,
+                        "high_gain_db": -3.0,
+                        "high_cutoff_freq": 6000.0,
+                        "high_q_factor": 2.5
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.55,
+                        "damping": 0.3,
+                        "width": 0.5,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.3
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -5.0,
+                        "release_ms": 125.0
+                    }
+                }
+            ],
+            "content": "The mixing chain starts with a gain stage to adjust the input level. An equalizer boosts low frequencies for depth, mid frequencies for warmth, and cuts high frequencies for clarity. Reverb adds a subtle spatial effect with a small room size and low mix. A stereo widener increases the stereo image slightly. Finally, a limiter ensures the output stays within a safe dynamic range."
+        }
+    ]
+}

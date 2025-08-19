@@ -1,0 +1,62 @@
+{
+    "id": "ccc6bbb5-538f-4103-9860-4dbfae3ddec5",
+    "filename": "AlexanderRoss_VelvetCurtain_RAW_07_02",
+    "instrument": "trumpet",
+    "genre": "Singer/Songwriter",
+    "fname": "AlexanderRoss_VelvetCurtain",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -40.0, 'ratio': 3.5, 'attack_ms': 500.0, 'release_ms': 800.0}}, {'name': 'stereo_widener', 'params': {'width': 0.9}}, {'name': 'gain', 'params': {'gain_db': -14.0}}, {'name': 'distortion', 'params': {'drive_db': 12.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -20.0, 'low_cutoff_freq': 80.0, 'low_q_factor': 3.6, 'mid_gain_db': -12.0, 'mid_cutoff_freq': 5750.0, 'mid_q_factor': 5.6, 'high_gain_db': 12.0, 'high_cutoff_freq': 19000.0, 'high_q_factor': 3.6}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Singer/Songwriter track with trumpet sounds. Can you help me understand the mixing style and provide the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The provided tool-based conversation includes a compressor, stereo_widener, gain, distortion, and equalizer. The order in the chain is likely: compressor \u2192 stereo_widener \u2192 gain \u2192 distortion \u2192 equalizer. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The compressor should focus on controlling dynamics with a moderate threshold and ratio, longer attack and release times for natural sound. The stereo_widener should enhance spatiality without over-widening. The gain stage should balance levels. The distortion adds warmth with a moderate drive. The equalizer should shape the tone by reducing lows and mids and boosting highs for clarity.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -40.0,
+                        "ratio": 3.5,
+                        "attack_ms": 500.0,
+                        "release_ms": 800.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.9
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -14.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 12.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -20.0,
+                        "low_cutoff_freq": 80.0,
+                        "low_q_factor": 3.6,
+                        "mid_gain_db": -12.0,
+                        "mid_cutoff_freq": 5750.0,
+                        "mid_q_factor": 5.6,
+                        "high_gain_db": 12.0,
+                        "high_cutoff_freq": 19000.0,
+                        "high_q_factor": 3.6
+                    }
+                }
+            ],
+            "content": "The mixing style involves dynamic control, spatial enhancement, and tonal shaping. First, a compressor with a threshold of -40 dB and a ratio of 3.5 is used to tame peaks. Next, a stereo widener boosts the width to 0.9 for a wider soundstage. A gain stage reduces the overall level by -14 dB for balance. A distortion plugin with 12 dB drive adds warmth and character. Finally, an equalizer cuts low frequencies at 80 Hz (-20 dB), slightly reduces midrange at 5.75 kHz (-12 dB), and boosts high frequencies at 19 kHz (+12 dB) for clarity and air."
+        }
+    ]
+}

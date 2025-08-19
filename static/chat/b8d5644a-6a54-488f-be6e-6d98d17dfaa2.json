@@ -1,0 +1,48 @@
+{
+    "id": "b8d5644a-6a54-488f-be6e-6d98d17dfaa2",
+    "filename": "FruitCathedral_KeepMeRunnin_RAW_04_01",
+    "instrument": "vocalists",
+    "genre": "Singer/Songwriter",
+    "fname": "FruitCathedral_KeepMeRunnin",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': 1.0}}, {'name': 'stereo_widener', 'params': {'width': 1.3}}, {'name': 'delay', 'params': {'delay_seconds': 0.09, 'feedback': 0.01, 'mix_ratio': 0.4}}, {'name': 'limiter', 'params': {'threshold_db': -8.0, 'release_ms': 275.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Singer/Songwriter track. I want to know the mixing style and the audio effect parameters used in it. Can you help me figure out the parameters for a similar sound?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The existing chain includes gain, stereo_widener, delay, and limiter, suggesting a focus on volume balancing, spatial enhancement, depth, and dynamic control. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Gain should be used to subtly increase the signal level without overdriving. The stereo_widener should enhance the stereo image without causing phase issues. The delay should add a short, subtle echo with low feedback to maintain clarity. The limiter should manage peaks while preserving the natural dynamics of the vocal.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 1.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.3
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.09,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -8.0,
+                        "release_ms": 275.0
+                    }
+                }
+            ],
+            "content": "Here\u2019s a suggested chain for a Singer/Songwriter vocal mix: First, a small gain boost (+1 dB) to balance levels. Next, a stereo widener (1.3 width) to add space. A short delay (0.09s, 1% feedback, 40% mix) adds subtle depth. Finally, a limiter (-8 dB threshold, 275ms release) for dynamic control. This setup maintains clarity and warmth."
+        }
+    ]
+}

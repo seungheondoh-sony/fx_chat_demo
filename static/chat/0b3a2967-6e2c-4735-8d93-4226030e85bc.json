@@ -1,0 +1,84 @@
+{
+    "id": "0b3a2967-6e2c-4735-8d93-4226030e85bc",
+    "filename": "TablaBreakbeatScience_Scorpio_RAW_01_02",
+    "instrument": "drum machine",
+    "genre": "Electronic/Fusion",
+    "fname": "TablaBreakbeatScience_Scorpio",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': -4.0, 'low_cutoff_freq': 100.0, 'low_q_factor': 4.1, 'mid_gain_db': 6.0, 'mid_cutoff_freq': 5500.0, 'mid_q_factor': 4.6, 'high_gain_db': -2.0, 'high_cutoff_freq': 16000.0, 'high_q_factor': 0.6}}, {'name': 'gain', 'params': {'gain_db': 14.0}}, {'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.35, 'width': 0.3, 'mix_ratio': 0.4}}, {'name': 'compressor', 'params': {'threshold_db': -40.0, 'ratio': 1.0, 'attack_ms': 100.0, 'release_ms': 350.0}}, {'name': 'limiter', 'params': {'threshold_db': -6.0, 'release_ms': 500.0}}, {'name': 'stereo_widener', 'params': {'width': 0.9}}, {'name': 'panner', 'params': {'pan': -0.1}}, {'name': 'distortion', 'params': {'drive_db': 14.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Electronic/Fusion drum machine sounds. Can you tell me the mixing style and audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are: equalizer, gain, reverb, compressor, limiter, stereo_widener, panner, and distortion. Step 2. Create an FX parameter prediction plan. For the equalizer, focus on boosting mids for clarity and cutting lows/highs for balance. Use a moderate gain increase to raise the volume. Apply subtle reverb for spatial depth with a small room size and low mix. Set the compressor with a low threshold and 1:1 ratio for dynamic control. The limiter should be set to a safe output ceiling with a longer release. Widen the stereo field slightly without over-processing. Use a mild pan to position the sound in the mix. Finally, add distortion with moderate drive to enhance harmonic content without over-saturation.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -4.0,
+                        "low_cutoff_freq": 100.0,
+                        "low_q_factor": 4.1,
+                        "mid_gain_db": 6.0,
+                        "mid_cutoff_freq": 5500.0,
+                        "mid_q_factor": 4.6,
+                        "high_gain_db": -2.0,
+                        "high_cutoff_freq": 16000.0,
+                        "high_q_factor": 0.6
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 14.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.35,
+                        "width": 0.3,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -40.0,
+                        "ratio": 1.0,
+                        "attack_ms": 100.0,
+                        "release_ms": 350.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -6.0,
+                        "release_ms": 500.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.9
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.1
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 14.0
+                    }
+                }
+            ],
+            "content": "The mixing style uses a typical chain for Electronic/Fusion drum machine sounds. First, an equalizer boosts mids for clarity and cuts lows and highs for balance. Next, a gain stage increases overall volume. Reverb adds subtle spatial depth. A compressor ensures dynamic control, followed by a limiter for final level control. Stereo widening enhances the soundstage, a panner slightly shifts the position, and distortion adds harmonic richness."
+        }
+    ]
+}

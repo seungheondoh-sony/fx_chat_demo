@@ -1,0 +1,27 @@
+{
+    "id": "6915e81f-ec80-4d45-962b-c267d97dde11",
+    "filename": "AimeeNorwich_Flying_RAW_01_05",
+    "instrument": "toms",
+    "genre": "World/Folk",
+    "fname": "AimeeNorwich_Flying",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': -1.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with World/Folk toms sounds. Can you help me determine the mixing style and suggest audio effects and parameters similar to the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The typical chain for World/Folk toms would be: gain, equalizer, compressor, reverb. Step 2. Create an FX parameter prediction plan: increase low frequencies to enhance body using the EQ, apply light compression with a moderate threshold and ratio to control dynamics, and add subtle reverb with a small room size and low damping to add space without overwhelming the toms.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -1.0
+                    }
+                }
+            ],
+            "content": "For World/Folk toms, a typical mixing style includes light compression, subtle EQ, and a touch of reverb. The gain is adjusted slightly downward to prevent clipping. The order is usually: gain, EQ to enhance body and cut harshness, compressor for dynamic control, and reverb for depth. Start with -1 dB gain reduction, as shown in the tool."
+        }
+    ]
+}

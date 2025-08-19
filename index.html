@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FX Chat Demo</title>
+    <style>
+      :root { color-scheme: light dark; }
+      body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; margin: 0; padding: 24px; line-height: 1.4; }
+      header { margin-bottom: 16px; }
+      h1 { font-size: 20px; margin: 0 0 8px; }
+      #status { margin: 8px 0 16px; color: #888; }
+      .app { display: grid; grid-template-columns: 300px 1fr; gap: 16px; align-items: start; }
+      @media (max-width: 860px) { .app { grid-template-columns: 1fr; } }
+
+      .sidebar { border: 1px solid #4443; border-radius: 10px; padding: 8px; max-height: calc(100vh - 200px); overflow: auto; background: #fff; color: #000; }
+      @media (prefers-color-scheme: dark) { .sidebar { background: #111; color: #eee; border-color: #fff2; } }
+      .thread { display: block; width: 100%; text-align: left; border: 1px solid transparent; background: transparent; color: inherit; padding: 10px; border-radius: 8px; cursor: pointer; }
+      .thread:hover { background: #00000010; }
+      .thread.active { background: #00000014; border-color: #00000022; }
+      .title { font-weight: 600; margin-bottom: 4px; }
+      .meta { font-size: 12px; color: #666; }
+
+      .chat { border: 1px solid #4443; border-radius: 10px; padding: 12px; background: #fff; color: #000; min-height: 360px; display: flex; flex-direction: column; gap: 10px; }
+      @media (prefers-color-scheme: dark) { .chat { background: #111; color: #eee; border-color: #fff2; } }
+      .chat-header { border-bottom: 1px dashed #6666; padding-bottom: 8px; margin-bottom: 8px; }
+      .chat-header .title { margin: 0; }
+      .message { display: grid; }
+      .bubble { max-width: 80%; padding: 10px 12px; border-radius: 14px; background: #00000010; }
+      .message.user { justify-content: end; }
+      .message.user .bubble { background: #3b82f6; color: #fff; border-bottom-right-radius: 4px; }
+      .message.assistant { justify-content: start; }
+      .message.assistant .bubble { background: #00000012; border-bottom-left-radius: 4px; }
+      .role { font-size: 11px; opacity: 0.7; margin-bottom: 4px; text-transform: uppercase; }
+      .text { white-space: pre-wrap; margin-top: 4px; }
+      .audios { display: grid; gap: 8px; margin: 8px 0; }
+      audio { width: 100%; }
+      .badge { display: inline-block; font-size: 11px; padding: 2px 6px; border-radius: 999px; background: #00000014; margin-right: 6px; }
+      .uploader { margin-top: 8px; }
+      .hidden { display: none; }
+      footer { margin-top: 24px; font-size: 12px; color: #777; }
+      .error { color: #c33; }
+      .controls { display: flex; gap: 8px; align-items: center; margin-bottom: 12px; }
+      input[type="search"] { flex: 1; padding: 8px 10px; border-radius: 8px; border: 1px solid #8884; background: transparent; color: inherit; }
+      .small { font-size: 12px; opacity: 0.8; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>FX Chat Demo</h1>
+      <div id="status" class="small">Loading…</div>
+      <div class="controls">
+        <input id="search" type="search" placeholder="Filter by id, instrument, genre, or fname" />
+        <span id="count" class="small"></span>
+      </div>
+    </header>
+    <main>
+      <div id="app" class="app">
+        <aside id="list" class="sidebar"></aside>
+        <section id="chat" class="chat"></section>
+      </div>
+    </main>
+    <footer>
+      Data from <code>static/chat</code>, audio in <code>static/dry</code> and <code>static/wet</code>.
+    </footer>
+
+    <script>
+      const manifestUrl = 'static/index.json';
+      const chatBase = 'static/chat/';
+      const dryBase = 'static/dry/';
+      const wetBase = 'static/wet/';
+
+      const byId = (id) => document.getElementById(id);
+      const statusEl = byId('status');
+      const listEl = byId('list');
+      const chatEl = byId('chat');
+      const searchEl = byId('search');
+      const countEl = byId('count');
+
+      let allItems = [];
+      let filteredItems = [];
+      let selectedId = null;
+      const uploadedWetById = new Map();
+
+      async function fetchJson(url) {
+        const response = await fetch(url);
+        if (!response.ok) throw new Error(`Failed to fetch ${url}: ${response.status}`);
+        return response.json();
+      }
+
+      function escapeHtml(value) {
+        return String(value)
+          .replaceAll('&', '&amp;')
+          .replaceAll('<', '&lt;')
+          .replaceAll('>', '&gt;')
+          .replaceAll('"', '&quot;')
+          .replaceAll("'", '&#39;');
+      }
+
+      function renderList(items) {
+        listEl.innerHTML = items.map(({ data }) => {
+          const instrument = data.instrument ?? 'Unknown';
+          const genre = data.genre ?? 'Unknown';
+          const id = data.id ?? '';
+          const fname = data.fname ?? '';
+          const isActive = id === selectedId;
+          return `
+            <button class="thread ${isActive ? 'active' : ''}" data-id="${escapeHtml(id)}">
+              <div class="title">${escapeHtml(instrument)} • ${escapeHtml(genre)}</div>
+              <div class="meta">id: ${escapeHtml(id)} | ${escapeHtml(fname)}</div>
+            </button>
+          `;
+        }).join('');
+        countEl.textContent = `${items.length} shown`;
+      }
+
+      function renderChat(item) {
+        if (!item) { chatEl.innerHTML = '<div class="small">No conversation selected.</div>'; return; }
+        const { data, meta } = item;
+        const instrument = data.instrument ?? 'Unknown';
+        const genre = data.genre ?? 'Unknown';
+        const id = data.id ?? '';
+        const fname = data.fname ?? '';
+        const conv = Array.isArray(data.conversation) ? data.conversation : [];
+        const baseName = (meta.fileName || '').replace(/\.json$/i, '') || (id || '');
+        const uploadedWet = uploadedWetById.get(id);
+
+        const header = `
+          <div class="chat-header">
+            <div class="title">${escapeHtml(instrument)} • ${escapeHtml(genre)}</div>
+            <div class="meta">id: ${escapeHtml(id)} | fname: ${escapeHtml(fname)}</div>
+            <div class="audios">
+              <div><span class="badge">Reference Audio</span></div>
+              <audio id="wet-audio" controls preload="none" ${uploadedWet ? '' : `src="${wetBase}${encodeURIComponent(baseName)}.flac"`}></audio>
+            </div>
+            <div class="audios">
+              <details>
+                <summary><span class="badge">Dry Audio</span></summary>
+                <audio controls preload="none" src="${dryBase}${encodeURIComponent(baseName)}.flac"></audio>
+              </details>
+            </div>
+          </div>
+        `;
+
+        const convHtml = conv.map(turn => {
+          const role = (turn.role || '').toLowerCase() === 'user' ? 'user' : 'assistant';
+          const roleLabel = role === 'user' ? 'User' : 'Assistant';
+          const content = escapeHtml(turn.content || '');
+          let inner = `<div class="text">${content}</div>`;
+          if (role === 'assistant') {
+            const reasonBlock = turn.reasoning ? `<div class="text"><strong>Reasoning:</strong><br/> For create audio effects, ${escapeHtml(turn.reasoning)}</div>` : '';
+            let toolsBlock = '';
+            if (turn.tools) {
+              const toolLines = Array.isArray(turn.tools)
+                ? turn.tools.map(t => {
+                    const name = (t && (t.fx_name || t.name)) ? String(t.fx_name || t.name) : 'tool';
+                    const params = t && (t.fx_params || t.params) ? (t.fx_params || t.params) : {};
+                    return `${name} ${JSON.stringify(params)}`;
+                  })
+                : [typeof turn.tools === 'string' ? turn.tools : JSON.stringify(turn.tools)];
+              toolsBlock = `<div class=\"text\"><strong>Tools:</strong><br/>${toolLines.map(line => escapeHtml(line)).join('<br/>')}</div>`;
+            }
+            const answerBlock = `<div class="text"><strong>Answer:</strong><br/>${content}</div>`;
+            inner = `${reasonBlock}${toolsBlock}${answerBlock}`;
+          }
+          return `
+            <div class="message ${role}">
+              <div class="bubble">
+                <div class="role">${roleLabel}</div>
+                ${inner}
+              </div>
+            </div>
+          `;
+        }).join('');
+
+        chatEl.innerHTML = header + convHtml;
+        // If there is an uploaded wet audio for this id, attach it to the audio element
+        if (uploadedWet) {
+          const wetEl = document.getElementById('wet-audio');
+          if (wetEl) {
+            wetEl.src = uploadedWet;
+          }
+        }
+      }
+
+      function filterList(query) {
+        if (!query) return allItems;
+        const q = query.toLowerCase();
+        return allItems.filter(({ data }) => {
+          const hay = [data.id, data.instrument, data.genre, data.fname].filter(Boolean).join(' ').toLowerCase();
+          return hay.includes(q);
+        });
+      }
+
+      async function init() {
+        try {
+          statusEl.textContent = 'Loading manifest…';
+          const list = await fetchJson(manifestUrl);
+          statusEl.textContent = 'Loading chats…';
+          const items = await Promise.all(list.map(async (fileName) => {
+            const data = await fetchJson(`${chatBase}${fileName}`);
+            return { meta: { fileName }, data };
+          }));
+          allItems = items;
+          filteredItems = items;
+          selectedId = items[0]?.data?.id ?? null;
+          statusEl.textContent = '';
+          renderList(filteredItems);
+          renderChat(items.find(({ data }) => data.id === selectedId));
+        } catch (err) {
+          console.error(err);
+          statusEl.textContent = String(err);
+          statusEl.classList.add('error');
+        }
+      }
+
+      searchEl.addEventListener('input', () => {
+        filteredItems = filterList(searchEl.value);
+        if (!filteredItems.find(({ data }) => data.id === selectedId)) {
+          selectedId = filteredItems[0]?.data?.id ?? null;
+        }
+        renderList(filteredItems);
+        renderChat(allItems.find(({ data }) => data.id === selectedId));
+      });
+
+      listEl.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-id]');
+        if (!btn) return;
+        const id = btn.getAttribute('data-id');
+        if (!id) return;
+        selectedId = id;
+        renderList(filteredItems);
+        renderChat(allItems.find(({ data }) => data.id === selectedId));
+      });
+
+      chatEl.addEventListener('change', async (e) => {
+        const input = e.target;
+        if (!(input instanceof HTMLInputElement)) return;
+        if (input.id !== 'wet-upload' || !input.files || !input.files[0]) return;
+        const file = input.files[0];
+        const objectUrl = URL.createObjectURL(file);
+        uploadedWetById.set(selectedId, objectUrl);
+        renderChat(allItems.find(({ data }) => data.id === selectedId));
+      });
+
+      window.addEventListener('DOMContentLoaded', init);
+    </script>
+  </body>
+  </html>

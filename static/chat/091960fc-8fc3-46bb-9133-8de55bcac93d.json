@@ -1,0 +1,44 @@
+{
+    "id": "091960fc-8fc3-46bb-9133-8de55bcac93d",
+    "filename": "CatMartino_IPromise_RAW_10_04",
+    "instrument": "electronic organ",
+    "genre": "Electronic/Fusion",
+    "fname": "CatMartino_IPromise",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 1.2}}, {'name': 'compressor', 'params': {'threshold_db': -20.0, 'ratio': 6.0, 'attack_ms': 165.0, 'release_ms': 850.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.2, 'feedback': 0.01, 'mix_ratio': 0.5}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track that uses Electronic/Fusion electronic organ sounds. Can you help me understand the mixing style and suggest audio effect parameters that might be used in the reference track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The typical chain for Electronic/Fusion electronic organ sounds would start with a gain stage for level adjustment, followed by an equalizer to shape the tonal balance, a compressor to manage dynamic range, a distortion unit for harmonic character, a reverb for spatial depth, a delay for time-based effects, a stereo widener for spatial enhancement, and a limiter for final level control. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Gain should be set to balance the input level, the equalizer will emphasize or cut frequencies in the lows, mids, and highs to achieve clarity, the compressor will use a moderate threshold and ratio with fast attack and slow release for smooth dynamics, the distortion will add a subtle drive, the reverb will provide a sense of space with a small room size and moderate mix, the delay will introduce a short time with minimal feedback and a balanced mix, the stereo widener will enhance the stereo image slightly, and the limiter will prevent clipping with a ceiling just above the desired output level.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "ratio": 6.0,
+                        "attack_ms": 165.0,
+                        "release_ms": 850.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.2,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.5
+                    }
+                }
+            ],
+            "content": "The suggested plugin chain includes a stereo widener to enhance the spatial width, a compressor to control dynamics, and a subtle delay for depth. The stereo widener increases the width by 20%, the compressor uses a moderate ratio to smooth the signal, and the delay adds a small time-based effect without overpowering the mix."
+        }
+    ]
+}

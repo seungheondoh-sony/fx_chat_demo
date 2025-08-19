@@ -1,0 +1,77 @@
+{
+    "id": "295f4bd7-be12-4080-96c9-030849a0c058",
+    "filename": "BigTroubles_Phantom_RAW_06_01",
+    "instrument": "male singer",
+    "genre": "Rock",
+    "fname": "BigTroubles_Phantom",
+    "fx_chain": "[{'name': 'limiter', 'params': {'threshold_db': -16.0, 'release_ms': 750.0}}, {'name': 'compressor', 'params': {'threshold_db': -10.0, 'ratio': 4.0, 'attack_ms': 260.0, 'release_ms': 700.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.35, 'feedback': 0.01, 'mix_ratio': 0.6}}, {'name': 'distortion', 'params': {'drive_db': 20.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -18.0, 'low_cutoff_freq': 60.0, 'low_q_factor': 0.6, 'mid_gain_db': -16.0, 'mid_cutoff_freq': 1250.0, 'mid_q_factor': 3.6, 'high_gain_db': 20.0, 'high_cutoff_freq': 9000.0, 'high_q_factor': 2.1}}, {'name': 'panner', 'params': {'pan': -0.8}}, {'name': 'stereo_widener', 'params': {'width': 1.2}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Rock male singer and I want to know the mixing style. Can you help me identify the audio effect parameters used in the track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are: equalizer, compressor, distortion, delay, panner, stereo_widener, and limiter. Step 2. The FX parameter prediction plan is as follows: the equalizer should generally cut low frequencies to reduce rumble, reduce mid frequencies to avoid muddiness, and boost high frequencies for clarity. The compressor should have a moderate threshold and ratio to control dynamics, with a slightly slower attack and longer release to maintain natural vocal transients. The distortion should be applied subtly for warmth. The delay should have a short time and low feedback to add depth without overwhelming the vocal. The panner should place the vocal slightly to one side for stereo balance. The stereo widener should enhance the width without causing phase issues. Finally, the limiter should set a ceiling to prevent clipping while preserving loudness.",
+            "tools": [
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -16.0,
+                        "release_ms": 750.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "ratio": 4.0,
+                        "attack_ms": 260.0,
+                        "release_ms": 700.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.35,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.6
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 20.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -18.0,
+                        "low_cutoff_freq": 60.0,
+                        "low_q_factor": 0.6,
+                        "mid_gain_db": -16.0,
+                        "mid_cutoff_freq": 1250.0,
+                        "mid_q_factor": 3.6,
+                        "high_gain_db": 20.0,
+                        "high_cutoff_freq": 9000.0,
+                        "high_q_factor": 2.1
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.8
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                }
+            ],
+            "content": "The mixing style for the Rock male singer uses a signal chain starting with an equalizer to cut low frequencies below 60Hz, reduce mids around 1250Hz, and boost highs above 9000Hz for clarity. A compressor controls dynamics with a 4:1 ratio, followed by a subtle distortion for warmth. A short delay with low feedback adds depth, and a panner slightly shifts the vocal to the left. Finally, a limiter prevents clipping, and a stereo widener enhances the vocal's spatial width."
+        }
+    ]
+}

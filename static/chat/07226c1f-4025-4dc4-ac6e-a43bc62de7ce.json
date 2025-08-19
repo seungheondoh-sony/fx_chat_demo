@@ -1,0 +1,57 @@
+{
+    "id": "07226c1f-4025-4dc4-ac6e-a43bc62de7ce",
+    "filename": "HeladoNegro_MitadDelMundo_RAW_10_03",
+    "instrument": "tack piano",
+    "genre": "Pop",
+    "fname": "HeladoNegro_MitadDelMundo",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -15.0, 'ratio': 2.5, 'attack_ms': 15.0, 'release_ms': 275.0}}, {'name': 'limiter', 'params': {'threshold_db': -2.0, 'release_ms': 150.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 1.0, 'low_cutoff_freq': 70.0, 'low_q_factor': 0.5, 'mid_gain_db': 1.0, 'mid_cutoff_freq': 500.0, 'mid_q_factor': 0.5, 'high_gain_db': 4.0, 'high_cutoff_freq': 6000.0, 'high_q_factor': 0.5}}, {'name': 'gain', 'params': {'gain_db': -2.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Pop tack piano sounds, and I would like to know the mixing style used for it. Can you provide the audio effect parameters that might be used in the reference audio?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. Based on the reference audio for Pop tack piano, the likely effect chain is: gain, equalizer, compressor, reverb, delay, limiter. Step 2. The parameter prediction plan involves using gain to set the input level, equalizer to shape the tone by boosting lows and highs, compressor to tame dynamics, reverb to add space, delay for subtle echo, and limiter to ensure the output doesn't clip.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -15.0,
+                        "ratio": 2.5,
+                        "attack_ms": 15.0,
+                        "release_ms": 275.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -2.0,
+                        "release_ms": 150.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 1.0,
+                        "low_cutoff_freq": 70.0,
+                        "low_q_factor": 0.5,
+                        "mid_gain_db": 1.0,
+                        "mid_cutoff_freq": 500.0,
+                        "mid_q_factor": 0.5,
+                        "high_gain_db": 4.0,
+                        "high_cutoff_freq": 6000.0,
+                        "high_q_factor": 0.5
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -2.0
+                    }
+                }
+            ],
+            "content": "A typical mixing chain for a Pop tack piano might include the following: a compressor with a threshold of -15 dB and a ratio of 2.5 to control dynamics, an equalizer to boost low frequencies at 70 Hz by 1 dB, mid frequencies at 500 Hz by 1 dB, and high frequencies at 6 kHz by 4 dB, followed by a limiter at -2 dB to prevent clipping, and a final gain adjustment of -2 dB for volume balance."
+        }
+    ]
+}

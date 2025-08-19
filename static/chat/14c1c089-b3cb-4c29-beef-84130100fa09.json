@@ -1,0 +1,92 @@
+{
+    "id": "14c1c089-b3cb-4c29-beef-84130100fa09",
+    "filename": "TheKitchenettes_Alive_RAW_04_01",
+    "instrument": "violin",
+    "genre": "Pop",
+    "fname": "TheKitchenettes_Alive",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': 1.0}}, {'name': 'reverb', 'params': {'room_size': 0.55, 'damping': 0.45, 'width': 0.35, 'mix_ratio': 0.5}}, {'name': 'panner', 'params': {'pan': -0.6}}, {'name': 'equalizer', 'params': {'low_gain_db': 5.0, 'low_cutoff_freq': 70.0, 'low_q_factor': 2.5, 'mid_gain_db': -6.0, 'mid_cutoff_freq': 500.0, 'mid_q_factor': 2.5, 'high_gain_db': -5.0, 'high_cutoff_freq': 6500.0, 'high_q_factor': 1.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.14, 'feedback': 0.25, 'mix_ratio': 0.8}}, {'name': 'compressor', 'params': {'threshold_db': -12.0, 'ratio': 3.0, 'attack_ms': 2.0, 'release_ms': 300.0}}, {'name': 'distortion', 'params': {'drive_db': 1.0}}, {'name': 'limiter', 'params': {'threshold_db': -9.0, 'release_ms': 75.0}}, {'name': 'stereo_widener', 'params': {'width': 1.1}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track with Pop violin sounds, and I want to know the mixing style of the reference audio. Can you provide the audio effect parameters used to achieve that style?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. Based on the reference audio, the plugin chain used for Pop violin mixing includes: gain, reverb, panner, equalizer, delay, compressor, distortion, limiter, and stereo_widener, in that order. Step 2. For the FX parameter prediction plan: start with gain to set the input level, then apply reverb with a medium room size and mix ratio for depth. Use the panner to place the violin in the stereo field. The equalizer should enhance low frequencies, cut mids for clarity, and slightly reduce highs. Apply delay with short time and low feedback for subtle rhythmic depth. Use a compressor with a medium threshold and ratio to tame dynamics. Add light distortion for warmth, apply a limiter to control output, and widen the stereo image with stereo_widener.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 1.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.55,
+                        "damping": 0.45,
+                        "width": 0.35,
+                        "mix_ratio": 0.5
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.6
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 5.0,
+                        "low_cutoff_freq": 70.0,
+                        "low_q_factor": 2.5,
+                        "mid_gain_db": -6.0,
+                        "mid_cutoff_freq": 500.0,
+                        "mid_q_factor": 2.5,
+                        "high_gain_db": -5.0,
+                        "high_cutoff_freq": 6500.0,
+                        "high_q_factor": 1.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.14,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.8
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -12.0,
+                        "ratio": 3.0,
+                        "attack_ms": 2.0,
+                        "release_ms": 300.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 1.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -9.0,
+                        "release_ms": 75.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                }
+            ],
+            "content": "The plugin chain follows a typical mixing order for Pop violin. The signal is first adjusted with a gain stage to set the input level. A reverb adds space and depth, followed by a panner to place the violin in the stereo field. An equalizer boosts low frequencies for warmth, cuts mid-range for clarity, and slightly reduces high frequencies to avoid harshness. A delay adds rhythmic depth, while a compressor controls dynamics. Light distortion is applied for subtle saturation. The signal is then limited for final loudness and widened for a broader stereo image."
+        }
+    ]
+}

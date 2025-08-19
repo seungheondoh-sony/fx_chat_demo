@@ -1,0 +1,41 @@
+{
+    "id": "d2089710-5bbb-4fb1-a447-00826bae9556",
+    "filename": "Meaxic_YouListen_RAW_07_02",
+    "instrument": "kick drum",
+    "genre": "Rock",
+    "fname": "Meaxic_YouListen",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 3.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.07, 'feedback': 0.25, 'mix_ratio': 0.3}}, {'name': 'panner', 'params': {'pan': -0.4}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock kick drum sounds. Can you tell me the mixing style and the audio effect parameters used in the reference audio?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the effects are likely ordered as distortion -> delay -> panner, indicating a style focused on adding warmth, depth, and spatial placement for the kick drum. Step 2. For the distortion, increase drive slightly for more saturation without overloading. For the delay, adjust delay time to complement the tempo, moderate feedback for controlled echoes, and adjust mix ratio to blend naturally. For the panner, fine-tune the pan position to sit well in the stereo field without clashing with other elements.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 3.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.07,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.4
+                    }
+                }
+            ],
+            "content": "The mixing style uses a distortion effect to add subtle warmth, followed by a short delay to create space, and a panner to position the kick slightly to the left. The distortion has a drive of 3.0 dB, the delay is set to 0.07 seconds with 25% feedback and 30% mix, and the panner is set to -0.4 for the pan position."
+        }
+    ]
+}

@@ -1,0 +1,92 @@
+{
+    "id": "7c57e7e4-81f8-4dfe-bca7-47bc1a4dd8d0",
+    "filename": "AimeeNorwich_Flying_RAW_01_05",
+    "instrument": "toms",
+    "genre": "World/Folk",
+    "fname": "AimeeNorwich_Flying",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 1.1}}, {'name': 'gain', 'params': {'gain_db': 5.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 2.0, 'low_cutoff_freq': 60.0, 'low_q_factor': 2.5, 'mid_gain_db': 2.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 2.0, 'high_gain_db': -4.0, 'high_cutoff_freq': 5000.0, 'high_q_factor': 1.5}}, {'name': 'panner', 'params': {'pan': -0.2}}, {'name': 'delay', 'params': {'delay_seconds': 0.13, 'feedback': 0.01, 'mix_ratio': 0.7}}, {'name': 'compressor', 'params': {'threshold_db': -11.0, 'ratio': 1.5, 'attack_ms': 2.0, 'release_ms': 200.0}}, {'name': 'distortion', 'params': {'drive_db': 8.0}}, {'name': 'limiter', 'params': {'threshold_db': -8.0, 'release_ms': 50.0}}, {'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.3, 'width': 0.3, 'mix_ratio': 1.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with World/Folk toms sounds. Can you tell me the mixing style and the audio effect parameters used in the track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The chain begins with stereo_widener to enhance spatiality, followed by gain for level adjustment. Next, an equalizer is used to shape the frequency content, then panning to position the toms in the stereo field. A subtle delay is added for depth, followed by a compressor to control dynamics. Distortion is used to add warmth, a limiter to prevent clipping, and a reverb for a sense of space. Step 2. Create an FX parameter prediction plan. For the stereo_widener, increase width slightly to enhance the stereo field. Apply a moderate gain boost to bring the toms to the desired level. The equalizer should emphasize the low and mid frequencies to enhance body and presence, while reducing harsh high frequencies. Panning should be set to the left to create a stereo image. The delay should use a short delay time and low feedback to add subtle depth. The compressor should have a low ratio and moderate threshold to gently control dynamics. Distortion should add a moderate amount of warmth. The limiter should set a ceiling to ensure the track is within a safe level. Finally, the reverb should use a small room size and low mix ratio to add a subtle sense of space.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 5.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 2.0,
+                        "low_cutoff_freq": 60.0,
+                        "low_q_factor": 2.5,
+                        "mid_gain_db": 2.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 2.0,
+                        "high_gain_db": -4.0,
+                        "high_cutoff_freq": 5000.0,
+                        "high_q_factor": 1.5
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.2
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.13,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.7
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -11.0,
+                        "ratio": 1.5,
+                        "attack_ms": 2.0,
+                        "release_ms": 200.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 8.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -8.0,
+                        "release_ms": 50.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.3,
+                        "width": 0.3,
+                        "mix_ratio": 1.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the World/Folk toms uses a chain starting with a stereo widener to enhance spatiality, followed by a gain boost for level. An equalizer then boosts low and mid frequencies while taming harsh highs. The toms are panned slightly left, and a subtle delay adds depth. A compressor gently controls dynamics, while a distortion plugin adds warmth. Finally, a limiter ensures the track remains within a safe level, and a small reverb tail gives a sense of space without overwhelming the sound."
+        }
+    ]
+}

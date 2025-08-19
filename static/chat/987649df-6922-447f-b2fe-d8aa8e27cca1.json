@@ -1,0 +1,48 @@
+{
+    "id": "987649df-6922-447f-b2fe-d8aa8e27cca1",
+    "filename": "AimeeNorwich_Flying_RAW_01_05",
+    "instrument": "toms",
+    "genre": "World/Folk",
+    "fname": "AimeeNorwich_Flying",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 3.0}}, {'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.5, 'width': 0.45, 'mix_ratio': 0.8}}, {'name': 'stereo_widener', 'params': {'width': 1.1}}, {'name': 'panner', 'params': {'pan': 0.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with World/Folk toms, and I want to know the mixing style and audio effect parameters used in it."
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain: distortion, reverb, stereo_widener, and panner. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values: Use a low to moderate drive on the distortion for warmth, a small to medium room size with moderate damping on the reverb for a natural decay, a slight stereo widening to enhance the image, and a centered panning to maintain balance in the mix.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 3.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.5,
+                        "width": 0.45,
+                        "mix_ratio": 0.8
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.0
+                    }
+                }
+            ],
+            "content": "The mixing chain for the World/Folk toms includes a subtle distortion to add warmth, followed by a small room reverb for depth and decay, a stereo widener to enhance the spatial image, and a center-panned placement. This setup preserves the natural character of the toms while enhancing their presence."
+        }
+    ]
+}

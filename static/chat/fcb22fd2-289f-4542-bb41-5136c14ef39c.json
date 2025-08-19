@@ -1,0 +1,57 @@
+{
+    "id": "fcb22fd2-289f-4542-bb41-5136c14ef39c",
+    "filename": "Meaxic_TakeAStep_RAW_05_06",
+    "instrument": "cymbal",
+    "genre": "Rock",
+    "fname": "Meaxic_TakeAStep",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -17.0, 'ratio': 3.0, 'attack_ms': 19.0, 'release_ms': 100.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -4.0, 'low_cutoff_freq': 70.0, 'low_q_factor': 0.5, 'mid_gain_db': 6.0, 'mid_cutoff_freq': 500.0, 'mid_q_factor': 1.0, 'high_gain_db': -6.0, 'high_cutoff_freq': 5500.0, 'high_q_factor': 3.0}}, {'name': 'gain', 'params': {'gain_db': 5.0}}, {'name': 'limiter', 'params': {'threshold_db': -6.0, 'release_ms': 225.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a rock cymbal sound. Can you tell me the mixing style and the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The standard mixing chain for the rock cymbal includes compressor, equalizer, gain, and limiter. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For the compressor, set a moderate threshold to reduce dynamic range and use a medium attack and release time for natural response. For the equalizer, cut low frequencies to remove muddiness, boost mid frequencies to enhance presence, and cut high frequencies to reduce harshness. Use the gain to increase the overall level, and the limiter to ensure the signal does not exceed a safe output level.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -17.0,
+                        "ratio": 3.0,
+                        "attack_ms": 19.0,
+                        "release_ms": 100.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -4.0,
+                        "low_cutoff_freq": 70.0,
+                        "low_q_factor": 0.5,
+                        "mid_gain_db": 6.0,
+                        "mid_cutoff_freq": 500.0,
+                        "mid_q_factor": 1.0,
+                        "high_gain_db": -6.0,
+                        "high_cutoff_freq": 5500.0,
+                        "high_q_factor": 3.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 5.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -6.0,
+                        "release_ms": 225.0
+                    }
+                }
+            ],
+            "content": "The reference rock cymbal mix uses a standard chain: compressor, equalizer, gain, and limiter. The compressor reduces dynamic range with a threshold of -17 dB and a ratio of 3:1. The equalizer cuts low frequencies at 70 Hz, boosts mids at 500 Hz, and reduces highs at 5500 Hz. A 5 dB gain increases overall level, and a limiter at -6 dB threshold ensures no clipping."
+        }
+    ]
+}

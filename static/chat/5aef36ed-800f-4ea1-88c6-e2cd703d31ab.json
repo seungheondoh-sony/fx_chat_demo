@@ -1,0 +1,92 @@
+{
+    "id": "5aef36ed-800f-4ea1-88c6-e2cd703d31ab",
+    "filename": "DreamersOfTheGhetto_HeavyLove_RAW_04_02",
+    "instrument": "tambourine",
+    "genre": "Pop",
+    "fname": "DreamersOfTheGhetto_HeavyLove",
+    "fx_chain": "[{'name': 'panner', 'params': {'pan': -0.1}}, {'name': 'delay', 'params': {'delay_seconds': 0.35, 'feedback': 0.01, 'mix_ratio': 0.7}}, {'name': 'equalizer', 'params': {'low_gain_db': 20.0, 'low_cutoff_freq': 400.0, 'low_q_factor': 4.1, 'mid_gain_db': 14.0, 'mid_cutoff_freq': 4500.0, 'mid_q_factor': 1.1, 'high_gain_db': 12.0, 'high_cutoff_freq': 18000.0, 'high_q_factor': 4.1}}, {'name': 'limiter', 'params': {'threshold_db': -17.0, 'release_ms': 500.0}}, {'name': 'reverb', 'params': {'room_size': 0.6, 'damping': 0.1, 'width': 0.45, 'mix_ratio': 0.2}}, {'name': 'gain', 'params': {'gain_db': 6.0}}, {'name': 'compressor', 'params': {'threshold_db': -30.0, 'ratio': 2.5, 'attack_ms': 105.0, 'release_ms': 500.0}}, {'name': 'distortion', 'params': {'drive_db': 12.0}}, {'name': 'stereo_widener', 'params': {'width': 0.4}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference Pop track that features a tambourine. Can you tell me the mixing style and the audio effect parameters used in the reference audio?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the identified audio effect chain for the Pop tambourine includes: gain, distortion, compressor, equalizer, panner, delay, stereo_widener, reverb, and limiter. Step 2. For the FX parameter prediction plan, the general approach is to first set a moderate gain to bring the tambourine to an appropriate level, apply light distortion to add warmth, use gentle compression to control dynamics, boost low, mid, and high frequencies with EQ for clarity, pan slightly to the left for stereo positioning, apply a subtle delay for depth, widen the stereo image, add a touch of reverb for space, and use a limiter to ensure the signal stays below 0 dB.",
+            "tools": [
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.1
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.35,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.7
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 20.0,
+                        "low_cutoff_freq": 400.0,
+                        "low_q_factor": 4.1,
+                        "mid_gain_db": 14.0,
+                        "mid_cutoff_freq": 4500.0,
+                        "mid_q_factor": 1.1,
+                        "high_gain_db": 12.0,
+                        "high_cutoff_freq": 18000.0,
+                        "high_q_factor": 4.1
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -17.0,
+                        "release_ms": 500.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.6,
+                        "damping": 0.1,
+                        "width": 0.45,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 6.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -30.0,
+                        "ratio": 2.5,
+                        "attack_ms": 105.0,
+                        "release_ms": 500.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 12.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.4
+                    }
+                }
+            ],
+            "content": "The mixing style for the Pop tambourine includes a slight left pan, subtle delay with minimal feedback, EQ boosts in low, mid, and high frequencies to enhance clarity and presence, gentle compression for dynamic control, light distortion for texture, reverb for space, stereo widening for width, and a limiter to prevent clipping. The gain is adjusted to sit well in the mix."
+        }
+    ]
+}

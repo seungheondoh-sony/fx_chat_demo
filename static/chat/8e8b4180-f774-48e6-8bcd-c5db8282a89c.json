@@ -1,0 +1,85 @@
+{
+    "id": "8e8b4180-f774-48e6-8bcd-c5db8282a89c",
+    "filename": "PatternIsMovement_SaveMe_RAW_08_02",
+    "instrument": "electronic organ",
+    "genre": "Electronic/Fusion",
+    "fname": "PatternIsMovement_SaveMe",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 6.0}}, {'name': 'gain', 'params': {'gain_db': 5.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 4.0, 'low_cutoff_freq': 70.0, 'low_q_factor': 2.5, 'mid_gain_db': 1.0, 'mid_cutoff_freq': 1000.0, 'mid_q_factor': 0.5, 'high_gain_db': 3.0, 'high_cutoff_freq': 5500.0, 'high_q_factor': 1.5}}, {'name': 'stereo_widener', 'params': {'width': 1.2}}, {'name': 'compressor', 'params': {'threshold_db': -17.0, 'ratio': 1.0, 'attack_ms': 22.0, 'release_ms': 100.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.07, 'feedback': 0.25, 'mix_ratio': 0.4}}, {'name': 'panner', 'params': {'pan': -0.2}}, {'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.5, 'width': 0.45, 'mix_ratio': 0.4}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track with electronic/fusion electronic organ sounds and I would like to know the mixing style and the audio effect parameters used in the track."
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The reference track uses the following effect chain: Distortion, Gain, Equalizer, Stereo Widener, Compressor, Delay, Panner, Reverb. Do not specify exact values. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Distortion: Use a moderate drive to add subtle harmonic content and warmth to the organ. Gain: Apply a slight volume boost to sit the organ at the desired level in the mix. Equalizer: Boost low frequencies for body, apply a gentle mid-range enhancement for clarity, and a high-frequency boost to add air and presence. Stereo Widener: Slightly widen the stereo image to create a more immersive and spacious sound. Compressor: Use a gentle compression with a low ratio to control dynamics and smooth out the organ's level. Delay: Set a short delay time with low feedback and a balanced mix to add subtle rhythmic interest. Panner: Slightly pan the organ to the left for stereo placement and to avoid center-mix clutter. Reverb: Apply a small room reverb with moderate width and mix to add depth and a sense of space without overwhelming the track.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 6.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 5.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 4.0,
+                        "low_cutoff_freq": 70.0,
+                        "low_q_factor": 2.5,
+                        "mid_gain_db": 1.0,
+                        "mid_cutoff_freq": 1000.0,
+                        "mid_q_factor": 0.5,
+                        "high_gain_db": 3.0,
+                        "high_cutoff_freq": 5500.0,
+                        "high_q_factor": 1.5
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -17.0,
+                        "ratio": 1.0,
+                        "attack_ms": 22.0,
+                        "release_ms": 100.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.07,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.2
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.5,
+                        "width": 0.45,
+                        "mix_ratio": 0.4
+                    }
+                }
+            ],
+            "content": "The mixing chain for the reference electronic organ track includes the following effects in order: Distortion (6.0 dB drive) to add subtle grit, Gain (5.0 dB boost) for volume, Equalizer to enhance low (70 Hz, +4 dB), mid (1 kHz, +1 dB), and high (5.5 kHz, +3 dB) frequencies. A Stereo Widener (1.2 width) increases spatiality, followed by a Compressor (-17 dB threshold, 1:1 ratio) for dynamic control. A Delay (0.07 seconds, 25% feedback, 40% mix) adds subtle timing depth, Panner (-0.2 pan) for placement, and Reverb (0.3 room size, 45% width, 40% mix) for a small room ambience."
+        }
+    ]
+}

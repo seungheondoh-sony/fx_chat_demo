@@ -1,0 +1,92 @@
+{
+    "id": "eab71eb9-dfa6-453b-9517-ed4010729f8c",
+    "filename": "Meaxic_YouListen_RAW_07_02",
+    "instrument": "kick drum",
+    "genre": "Rock",
+    "fname": "Meaxic_YouListen",
+    "fx_chain": "[{'name': 'limiter', 'params': {'threshold_db': -7.0, 'release_ms': 300.0}}, {'name': 'panner', 'params': {'pan': 0.4}}, {'name': 'stereo_widener', 'params': {'width': 1.3}}, {'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.5, 'width': 0.55, 'mix_ratio': 0.5}}, {'name': 'delay', 'params': {'delay_seconds': 0.12, 'feedback': 0.01, 'mix_ratio': 0.6}}, {'name': 'compressor', 'params': {'threshold_db': -19.0, 'ratio': 1.0, 'attack_ms': 11.0, 'release_ms': 25.0}}, {'name': 'gain', 'params': {'gain_db': -4.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -1.0, 'low_cutoff_freq': 110.0, 'low_q_factor': 1.0, 'mid_gain_db': -6.0, 'mid_cutoff_freq': 1000.0, 'mid_q_factor': 3.0, 'high_gain_db': 1.0, 'high_cutoff_freq': 7000.0, 'high_q_factor': 3.0}}, {'name': 'distortion', 'params': {'drive_db': 4.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Rock kick drum and I want to know the mixing style of the audio. Can you tell me the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1: From the reference audio, identify the category and order of audio effects in the chain. The order of the effects in the chain is: gain, compressor, equalizer, distortion, delay, reverb, stereo_widener, panner, and limiter. Step 2: Create an FX parameter prediction plan. Start with a gain adjustment to set the input level. Use a compressor to control dynamics by setting a threshold and ratio. Shape the tone with an equalizer by adjusting low, mid, and high bands. Apply distortion for harmonic content. Add delay for echo effects. Use reverb to add space and depth. Widen the stereo field with stereo widening. Adjust panning for stereo placement. Finally, use a limiter to prevent clipping and ensure consistent output levels.",
+            "tools": [
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -7.0,
+                        "release_ms": 300.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.4
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.3
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.5,
+                        "width": 0.55,
+                        "mix_ratio": 0.5
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.12,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.6
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -19.0,
+                        "ratio": 1.0,
+                        "attack_ms": 11.0,
+                        "release_ms": 25.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -4.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -1.0,
+                        "low_cutoff_freq": 110.0,
+                        "low_q_factor": 1.0,
+                        "mid_gain_db": -6.0,
+                        "mid_cutoff_freq": 1000.0,
+                        "mid_q_factor": 3.0,
+                        "high_gain_db": 1.0,
+                        "high_cutoff_freq": 7000.0,
+                        "high_q_factor": 3.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 4.0
+                    }
+                }
+            ],
+            "content": "The mixing chain starts with a gain adjustment to set the input level. Next, a compressor is used to control dynamics. An equalizer shapes the tone by reducing low and mid frequencies and boosting high frequencies. A distortion plugin adds subtle saturation. Reverb and delay are applied for spatial effects, followed by stereo widening and panning. Finally, a limiter ensures the output stays within a safe level."
+        }
+    ]
+}

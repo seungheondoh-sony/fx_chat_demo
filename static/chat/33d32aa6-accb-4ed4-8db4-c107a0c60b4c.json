@@ -1,0 +1,86 @@
+{
+    "id": "33d32aa6-accb-4ed4-8db4-c107a0c60b4c",
+    "filename": "MusicDelta_Vivaldi_RAW_03_01",
+    "instrument": "cello",
+    "genre": "Classical",
+    "fname": "MusicDelta_Vivaldi",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': -2.0}}, {'name': 'stereo_widener', 'params': {'width': 1.0}}, {'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.7, 'width': 0.05, 'mix_ratio': 0.5}}, {'name': 'equalizer', 'params': {'low_gain_db': -18.0, 'low_cutoff_freq': 180.0, 'low_q_factor': 2.1, 'mid_gain_db': 14.0, 'mid_cutoff_freq': 3250.0, 'mid_q_factor': 4.6, 'high_gain_db': 12.0, 'high_cutoff_freq': 18000.0, 'high_q_factor': 5.1}}, {'name': 'delay', 'params': {'delay_seconds': 0.25, 'feedback': 0.25, 'mix_ratio': 0.5}}, {'name': 'compressor', 'params': {'threshold_db': -5.0, 'ratio': 6.0, 'attack_ms': 460.0, 'release_ms': 950.0}}, {'name': 'limiter', 'params': {'threshold_db': -11.0, 'release_ms': 750.0}}, {'name': 'distortion', 'params': {'drive_db': 12.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track that features a classical cello. I want to know the mixing style and the audio effect parameters used to achieve its sound. Can you provide a plugin chain with detailed settings?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The classical cello track likely follows a common mixing order: gain for level, EQ for tonal shaping, compression for dynamic control, reverb for ambience, delay for depth, stereo widener for spatiality, distortion for warmth, and limiter for final peak management. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Gain should balance input levels, EQ boosts or cuts frequencies to shape the cello's timbre, compression tames dynamics with moderate ratio and attack/release settings, reverb adds subtle ambience with low mix, delay introduces rhythmic echoes, stereo widener enhances the stereo field, distortion adds warmth with low drive, and limiter ensures output stays within safe limits.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -2.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.7,
+                        "width": 0.05,
+                        "mix_ratio": 0.5
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -18.0,
+                        "low_cutoff_freq": 180.0,
+                        "low_q_factor": 2.1,
+                        "mid_gain_db": 14.0,
+                        "mid_cutoff_freq": 3250.0,
+                        "mid_q_factor": 4.6,
+                        "high_gain_db": 12.0,
+                        "high_cutoff_freq": 18000.0,
+                        "high_q_factor": 5.1
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.25,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.5
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -5.0,
+                        "ratio": 6.0,
+                        "attack_ms": 460.0,
+                        "release_ms": 950.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -11.0,
+                        "release_ms": 750.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 12.0
+                    }
+                }
+            ],
+            "content": "The plugin chain includes a gain stage for level adjustment, a stereo widener for spatial enhancement, a reverb for subtle ambience, an equalizer for tonal shaping, a delay for rhythmic depth, a compressor for dynamic control, a limiter for peak management, and a distortion for harmonic richness. The settings are tailored to enhance the natural warmth and clarity of classical cello sounds."
+        }
+    ]
+}

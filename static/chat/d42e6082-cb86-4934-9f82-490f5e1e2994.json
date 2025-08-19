@@ -1,0 +1,86 @@
+{
+    "id": "d42e6082-cb86-4934-9f82-490f5e1e2994",
+    "filename": "StrandOfOaks_Spacestation_RAW_03_04",
+    "instrument": "kick drum",
+    "genre": "Pop",
+    "fname": "StrandOfOaks_Spacestation",
+    "fx_chain": "[{'name': 'reverb', 'params': {'room_size': 0.45, 'damping': 0.5, 'width': 0.3, 'mix_ratio': 0.1}}, {'name': 'delay', 'params': {'delay_seconds': 0.05, 'feedback': 0.25, 'mix_ratio': 0.3}}, {'name': 'panner', 'params': {'pan': 0.0}}, {'name': 'distortion', 'params': {'drive_db': 4.0}}, {'name': 'compressor', 'params': {'threshold_db': -12.0, 'ratio': 3.0, 'attack_ms': 10.0, 'release_ms': 125.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -6.0, 'low_cutoff_freq': 80.0, 'low_q_factor': 1.5, 'mid_gain_db': -5.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 2.0, 'high_gain_db': 6.0, 'high_cutoff_freq': 3500.0, 'high_q_factor': 2.0}}, {'name': 'limiter', 'params': {'threshold_db': -3.0, 'release_ms': 25.0}}, {'name': 'stereo_widener', 'params': {'width': 1.4}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file of a Pop kick drum. Can you help me identify the mixing style and audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The order of the audio effects used in the Pop kick drum mixing is: equalizer, compressor, distortion, panner, stereo widener, reverb, delay, and limiter. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The plan is as follows: The equalizer should be used to cut low frequencies for clarity and boost high frequencies for presence. The compressor should reduce dynamic range with moderate threshold and ratio, fast attack, and medium release. Distortion should add subtle warmth with low drive. Panner should center the kick in the stereo field. Stereo widener should slightly enhance the stereo image. Reverb should add a small amount of space with a short room size and low mix. Delay should create subtle echoes with short delay time and moderate feedback. Limiter should control the output level with a threshold just below 0 dB and a medium release.",
+            "tools": [
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.45,
+                        "damping": 0.5,
+                        "width": 0.3,
+                        "mix_ratio": 0.1
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.05,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 4.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -12.0,
+                        "ratio": 3.0,
+                        "attack_ms": 10.0,
+                        "release_ms": 125.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -6.0,
+                        "low_cutoff_freq": 80.0,
+                        "low_q_factor": 1.5,
+                        "mid_gain_db": -5.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 2.0,
+                        "high_gain_db": 6.0,
+                        "high_cutoff_freq": 3500.0,
+                        "high_q_factor": 2.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -3.0,
+                        "release_ms": 25.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                }
+            ],
+            "content": "The mixing style for the Pop kick drum uses a chain starting with an equalizer to shape the tone by cutting lows and mids and boosting highs. A compressor controls dynamics, followed by a subtle distortion for warmth. A panner keeps it centered, and a stereo widener adds width. Reverb and delay are added for depth, with a limiter to ensure loudness."
+        }
+    ]
+}

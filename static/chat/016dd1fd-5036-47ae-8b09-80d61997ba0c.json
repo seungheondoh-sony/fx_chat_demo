@@ -1,0 +1,52 @@
+{
+    "id": "016dd1fd-5036-47ae-8b09-80d61997ba0c",
+    "filename": "DeadMilkmen_PrisonersCinema_RAW_05_01",
+    "instrument": "shaker",
+    "genre": "Rock",
+    "fname": "DeadMilkmen_PrisonersCinema",
+    "fx_chain": "[{'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.3, 'width': 0.3, 'mix_ratio': 0.8}}, {'name': 'equalizer', 'params': {'low_gain_db': 5.0, 'low_cutoff_freq': 70.0, 'low_q_factor': 1.5, 'mid_gain_db': -6.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 2.5, 'high_gain_db': 4.0, 'high_cutoff_freq': 4500.0, 'high_q_factor': 2.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.06, 'feedback': 0.01, 'mix_ratio': 1.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file that includes Rock shaker sounds. Can you help me identify the mixing style and suggest the audio effect parameters used in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The effects used are equalizer, reverb, and delay, in that order. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For the equalizer, the low and high frequencies are likely boosted, while the mid frequencies are reduced to carve space. The reverb is likely set to a small room size with low damping and a moderate mix to add subtle depth. The delay is likely short with minimal feedback and a high mix to emphasize rhythmic repetition.",
+            "tools": [
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.3,
+                        "width": 0.3,
+                        "mix_ratio": 0.8
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 5.0,
+                        "low_cutoff_freq": 70.0,
+                        "low_q_factor": 1.5,
+                        "mid_gain_db": -6.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 2.5,
+                        "high_gain_db": 4.0,
+                        "high_cutoff_freq": 4500.0,
+                        "high_q_factor": 2.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.06,
+                        "feedback": 0.01,
+                        "mix_ratio": 1.0
+                    }
+                }
+            ],
+            "content": "Based on the Rock shaker sound in the reference, the plugin chain includes an equalizer to boost low and high frequencies while cutting mids, a reverb to add subtle space, and a short delay for rhythmic depth. The effects are applied in the order: Equalizer \u2192 Reverb \u2192 Delay."
+        }
+    ]
+}

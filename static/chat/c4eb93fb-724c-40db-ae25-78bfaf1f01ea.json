@@ -1,0 +1,92 @@
+{
+    "id": "c4eb93fb-724c-40db-ae25-78bfaf1f01ea",
+    "filename": "MatthewEntwistle_DontYouEver_RAW_07_01",
+    "instrument": "male singer",
+    "genre": "Jazz",
+    "fname": "MatthewEntwistle_DontYouEver",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': 6.0}}, {'name': 'distortion', 'params': {'drive_db': 8.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 14.0, 'low_cutoff_freq': 40.0, 'low_q_factor': 2.6, 'mid_gain_db': -8.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 4.1, 'high_gain_db': 2.0, 'high_cutoff_freq': 9000.0, 'high_q_factor': 1.6}}, {'name': 'compressor', 'params': {'threshold_db': -25.0, 'ratio': 4.0, 'attack_ms': 255.0, 'release_ms': 500.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.65, 'feedback': 0.25, 'mix_ratio': 0.3}}, {'name': 'limiter', 'params': {'threshold_db': -17.0, 'release_ms': 350.0}}, {'name': 'reverb', 'params': {'room_size': 0.15, 'damping': 0.1, 'width': 0.55, 'mix_ratio': 0.2}}, {'name': 'panner', 'params': {'pan': -0.4}}, {'name': 'stereo_widener', 'params': {'width': 0.4}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Jazz male singer, and I want to know the mixing style of the reference. Can you provide the audio effect parameters used for such a mix?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The typical order for a Jazz male singer mix would be: gain to adjust input level, distortion for warmth, equalizer to shape tone, compressor for dynamic control, delay for depth, reverb for space, limiter to prevent clipping, panner for stereo placement, and stereo widener for spatial enhancement. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Gain should be set to a moderate boost, distortion should add subtle saturation, equalizer should enhance low frequencies and reduce mids while slightly boosting highs, compressor should have a medium threshold and ratio for smooth dynamics, delay should have a short time with low feedback for natural depth, reverb should be subtle with small room size and low mix, limiter should prevent clipping with a medium release, panner should shift the signal slightly to the left, and stereo widener should add a small amount of width.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 6.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 8.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 14.0,
+                        "low_cutoff_freq": 40.0,
+                        "low_q_factor": 2.6,
+                        "mid_gain_db": -8.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 4.1,
+                        "high_gain_db": 2.0,
+                        "high_cutoff_freq": 9000.0,
+                        "high_q_factor": 1.6
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -25.0,
+                        "ratio": 4.0,
+                        "attack_ms": 255.0,
+                        "release_ms": 500.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.65,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -17.0,
+                        "release_ms": 350.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.15,
+                        "damping": 0.1,
+                        "width": 0.55,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.4
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.4
+                    }
+                }
+            ],
+            "content": "The mixing style for the Jazz male singer audio includes a gain boost of 6 dB, light distortion with 8 dB drive, and EQ adjustments to enhance low frequencies (14 dB at 40 Hz), reduce mids (-8 dB at 750 Hz), and slightly boost highs (2 dB at 9 kHz). A compressor with a threshold of -25 dB and 4:1 ratio controls dynamics. A short delay (0.65 seconds) with 25% feedback and 30% mix adds depth. A limiter at -17 dB threshold prevents clipping, while a subtle reverb (15% room size) and stereo widening (40% width) add spatiality. The panner shifts the sound slightly to the left (-0.4 pan)."
+        }
+    ]
+}

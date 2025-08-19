@@ -1,0 +1,77 @@
+{
+    "id": "d7022b00-64f5-4665-8d05-d52a35bf79ce",
+    "filename": "SweetLights_YouLetMeDown_RAW_06_14",
+    "instrument": "snare drum",
+    "genre": "Pop",
+    "fname": "SweetLights_YouLetMeDown",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': -4.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.05, 'feedback': 0.25, 'mix_ratio': 0.6}}, {'name': 'compressor', 'params': {'threshold_db': -40.0, 'ratio': 2.5, 'attack_ms': 420.0, 'release_ms': 600.0}}, {'name': 'limiter', 'params': {'threshold_db': -13.0, 'release_ms': 150.0}}, {'name': 'stereo_widener', 'params': {'width': 1.2}}, {'name': 'equalizer', 'params': {'low_gain_db': -20.0, 'low_cutoff_freq': 360.0, 'low_q_factor': 3.1, 'mid_gain_db': -2.0, 'mid_cutoff_freq': 500.0, 'mid_q_factor': 0.6, 'high_gain_db': 16.0, 'high_cutoff_freq': 11000.0, 'high_q_factor': 5.1}}, {'name': 'distortion', 'params': {'drive_db': 16.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference Pop snare drum audio, and I want to understand its mixing style. Can you provide the audio effect parameters used in this kind of audio? I'm a beginner in audio production."
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference Pop snare drum audio, the identified audio effects in the chain are: gain, delay, compressor, limiter, stereo widener, equalizer, and distortion. Step 2. The FX parameter prediction plan is as follows: start with gain to set a proper input level, use delay to add subtle depth with minimal feedback, apply compression to tame dynamics with a medium ratio and slow attack/release, use a limiter to control the final output level, widen the stereo image with a moderate stereo widener, shape the tone with an equalizer (cut low frequencies, slightly cut mids, and boost highs), and add subtle distortion to enhance harmonic content and presence.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -4.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.05,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.6
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -40.0,
+                        "ratio": 2.5,
+                        "attack_ms": 420.0,
+                        "release_ms": 600.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -13.0,
+                        "release_ms": 150.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -20.0,
+                        "low_cutoff_freq": 360.0,
+                        "low_q_factor": 3.1,
+                        "mid_gain_db": -2.0,
+                        "mid_cutoff_freq": 500.0,
+                        "mid_q_factor": 0.6,
+                        "high_gain_db": 16.0,
+                        "high_cutoff_freq": 11000.0,
+                        "high_q_factor": 5.1
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 16.0
+                    }
+                }
+            ],
+            "content": "For a Pop snare drum, the effect chain includes: a gain adjustment for level control, a subtle delay for depth, a compressor to even out dynamics, a limiter for final level control, a stereo widener to enhance width, an equalizer to shape the tone (cutting lows and boosting highs), and a light distortion for character."
+        }
+    ]
+}

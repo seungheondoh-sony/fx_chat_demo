@@ -1,0 +1,53 @@
+{
+    "id": "7a57eb66-56cf-43ae-8714-44b700a7d8ab",
+    "filename": "FilthyBird_IdLikeToKnow_RAW_07_01",
+    "instrument": "distorted electric guitar",
+    "genre": "Rock",
+    "fname": "FilthyBird_IdLikeToKnow",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 2.0}}, {'name': 'gain', 'params': {'gain_db': -12.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -6.0, 'low_cutoff_freq': 60.0, 'low_q_factor': 1.1, 'mid_gain_db': -10.0, 'mid_cutoff_freq': 2750.0, 'mid_q_factor': 3.1, 'high_gain_db': 2.0, 'high_cutoff_freq': 5000.0, 'high_q_factor': 4.6}}, {'name': 'panner', 'params': {'pan': 0.2}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Rock distorted electric guitar, and I want to know the mixing style and effect parameters used in the track. Can you help me with this?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the effects chain likely includes distortion to add grit, gain to control the input level, equalizer to shape the tone, and panner to position the guitar in the stereo field. Step 2. For the distortion, increase the drive to add harmonic content. Use gain to prevent overloading the signal. On the equalizer, cut low frequencies to reduce muddiness, reduce mid frequencies to avoid harshness, and boost high frequencies to enhance clarity. Set the panner to place the guitar slightly to the right for stereo balance.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 2.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -12.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -6.0,
+                        "low_cutoff_freq": 60.0,
+                        "low_q_factor": 1.1,
+                        "mid_gain_db": -10.0,
+                        "mid_cutoff_freq": 2750.0,
+                        "mid_q_factor": 3.1,
+                        "high_gain_db": 2.0,
+                        "high_cutoff_freq": 5000.0,
+                        "high_q_factor": 4.6
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.2
+                    }
+                }
+            ],
+            "content": "The mixing style for this Rock distorted electric guitar includes a distortion effect with 2 dB of drive to add grit, a gain reduction of 12 dB to balance the level, an equalizer that cuts low frequencies below 60 Hz, reduces mids around 2.75 kHz, and boosts highs at 5 kHz for clarity, and a panner setting the signal slightly to the right (0.2 pan)."
+        }
+    ]
+}

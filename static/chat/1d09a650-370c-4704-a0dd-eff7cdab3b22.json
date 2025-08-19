@@ -1,0 +1,73 @@
+{
+    "id": "1d09a650-370c-4704-a0dd-eff7cdab3b22",
+    "filename": "SweetLights_YouLetMeDown_RAW_06_14",
+    "instrument": "snare drum",
+    "genre": "Pop",
+    "fname": "SweetLights_YouLetMeDown",
+    "fx_chain": "[{'name': 'panner', 'params': {'pan': -0.4}}, {'name': 'reverb', 'params': {'room_size': 0.65, 'damping': 0.9, 'width': 0.3, 'mix_ratio': 0.9}}, {'name': 'compressor', 'params': {'threshold_db': -25.0, 'ratio': 1.5, 'attack_ms': 440.0, 'release_ms': 650.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.5, 'feedback': 0.25, 'mix_ratio': 0.4}}, {'name': 'distortion', 'params': {'drive_db': 14.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -20.0, 'low_cutoff_freq': 380.0, 'low_q_factor': 0.1, 'mid_gain_db': -8.0, 'mid_cutoff_freq': 5750.0, 'mid_q_factor': 0.6, 'high_gain_db': 14.0, 'high_cutoff_freq': 14000.0, 'high_q_factor': 2.6}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Pop snare drum and I want to know the mixing style used. Can you provide the audio effect parameters and processing order used in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The order of the effects in the chain is: panner, reverb, compressor, delay, distortion, and equalizer.\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For the panner, a leftward pan position is expected. The reverb is expected to have a medium room size, high damping, moderate stereo width, and a high dry/wet mix for spatial depth. The compressor should have a low threshold for significant compression, a moderate ratio for gentle control, and slow attack/release times to maintain natural dynamics. The delay should use a moderate time for rhythmic echo, low feedback to avoid excessive repeats, and a balanced mix ratio. The distortion should apply a moderate drive for subtle harmonic enhancement. The equalizer is expected to cut low frequencies to reduce muddiness, slightly attenuate mid frequencies for clarity, and boost high frequencies to add brightness and presence.",
+            "tools": [
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.4
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.65,
+                        "damping": 0.9,
+                        "width": 0.3,
+                        "mix_ratio": 0.9
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -25.0,
+                        "ratio": 1.5,
+                        "attack_ms": 440.0,
+                        "release_ms": 650.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.5,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 14.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -20.0,
+                        "low_cutoff_freq": 380.0,
+                        "low_q_factor": 0.1,
+                        "mid_gain_db": -8.0,
+                        "mid_cutoff_freq": 5750.0,
+                        "mid_q_factor": 0.6,
+                        "high_gain_db": 14.0,
+                        "high_cutoff_freq": 14000.0,
+                        "high_q_factor": 2.6
+                    }
+                }
+            ],
+            "content": "The processing chain for the Pop snare drum includes: panning left (-0.4), reverb with a medium room size and high damping, compression with a soft threshold and slow attack/release, a subtle delay with low feedback, light distortion for character, and an EQ with low-cut, mid-attenuation, and high-shelving. This setup adds depth and presence while preserving clarity."
+        }
+    ]
+}

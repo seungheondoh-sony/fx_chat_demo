@@ -1,0 +1,50 @@
+{
+    "id": "6e83351f-f7ac-4103-b9aa-c432352cb92a",
+    "filename": "SlowGhost_FirstSnow_RAW_03_01",
+    "instrument": "electric piano",
+    "genre": "Jazz",
+    "fname": "SlowGhost_FirstSnow",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': -8.0, 'low_cutoff_freq': 180.0, 'low_q_factor': 2.6, 'mid_gain_db': 2.0, 'mid_cutoff_freq': 4750.0, 'mid_q_factor': 2.6, 'high_gain_db': -2.0, 'high_cutoff_freq': 18000.0, 'high_q_factor': 0.1}}, {'name': 'reverb', 'params': {'room_size': 0.5, 'damping': 0.55, 'width': 0.7, 'mix_ratio': 0.8}}, {'name': 'gain', 'params': {'gain_db': 8.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with a Jazz electric piano. Can you tell me what audio effect parameters were used to achieve the sound?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain: Equalizer -> Reverb -> Gain. Step 2. Create an FX parameter prediction plan: The equalizer should cut low frequencies to reduce muddiness, boost mid frequencies for a clear and present sound, and slightly attenuate harsh high frequencies. Reverb should be set to a moderate room size for a natural sense of space, with damping to control the decay of high frequencies, and a balanced dry/wet mix. The gain should be used to adjust the final output level to match the desired loudness.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -8.0,
+                        "low_cutoff_freq": 180.0,
+                        "low_q_factor": 2.6,
+                        "mid_gain_db": 2.0,
+                        "mid_cutoff_freq": 4750.0,
+                        "mid_q_factor": 2.6,
+                        "high_gain_db": -2.0,
+                        "high_cutoff_freq": 18000.0,
+                        "high_q_factor": 0.1
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.5,
+                        "damping": 0.55,
+                        "width": 0.7,
+                        "mix_ratio": 0.8
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 8.0
+                    }
+                }
+            ],
+            "content": "The effect chain includes an equalizer to cut low-end rumble, boost mid frequencies for clarity, and slightly reduce high-end harshness. Reverb with moderate room size and damping adds a sense of space, and a gain stage brings the overall level up to match the reference."
+        }
+    ]
+}

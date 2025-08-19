@@ -1,0 +1,55 @@
+{
+    "id": "6bcb5af8-8960-4913-b8e5-bc645bd2bc0b",
+    "filename": "FilthyBird_IdLikeToKnow_RAW_07_01",
+    "instrument": "distorted electric guitar",
+    "genre": "Rock",
+    "fname": "FilthyBird_IdLikeToKnow",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 9.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.08, 'feedback': 0.25, 'mix_ratio': 1.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -1.0, 'low_cutoff_freq': 90.0, 'low_q_factor': 1.0, 'mid_gain_db': 4.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 2.0, 'high_gain_db': -3.0, 'high_cutoff_freq': 3000.0, 'high_q_factor': 1.5}}, {'name': 'gain', 'params': {'gain_db': -6.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock distorted electric guitar sounds. Can you tell me the mixing style and the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the identified effect chain includes distortion, delay, equalizer, and gain. The distortion is first to add harmonic content, followed by delay for spatial depth, equalizer for tonal shaping, and gain for final level adjustment. Step 2. For the distortion, the drive should be moderate to achieve a gritty rock tone without over-saturation. The delay should use a short time with low feedback to add subtle depth without muddying the mix. The equalizer should emphasize mid-range frequencies while slightly attenuating low and high frequencies to carve a clear place in the mix. The gain stage should reduce the overall level to match the rest of the mix and prevent clipping.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 9.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.08,
+                        "feedback": 0.25,
+                        "mix_ratio": 1.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -1.0,
+                        "low_cutoff_freq": 90.0,
+                        "low_q_factor": 1.0,
+                        "mid_gain_db": 4.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 2.0,
+                        "high_gain_db": -3.0,
+                        "high_cutoff_freq": 3000.0,
+                        "high_q_factor": 1.5
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -6.0
+                    }
+                }
+            ],
+            "content": "The reference audio uses a typical Rock mixing style for distorted electric guitars. The signal starts with a distortion effect to add grit, followed by a short delay for depth. An equalizer then shapes the tone by boosting mid-range frequencies and slightly cutting lows and highs. Finally, a gain stage reduces the overall level to balance the mix."
+        }
+    ]
+}

@@ -1,0 +1,58 @@
+{
+    "id": "75f51306-31f8-4b76-a2e3-9e5cdf72f481",
+    "filename": "TrevorAndTheSoundwaves_AloneAndSad_RAW_03_04",
+    "instrument": "clean electric guitar",
+    "genre": "Rock",
+    "fname": "TrevorAndTheSoundwaves_AloneAndSad",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 1.4}}, {'name': 'delay', 'params': {'delay_seconds': 0.01, 'feedback': 0.01, 'mix_ratio': 0.7}}, {'name': 'compressor', 'params': {'threshold_db': -16.0, 'ratio': 2.0, 'attack_ms': 1.0, 'release_ms': 125.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 5.0, 'low_cutoff_freq': 60.0, 'low_q_factor': 2.0, 'mid_gain_db': 4.0, 'mid_cutoff_freq': 1000.0, 'mid_q_factor': 1.5, 'high_gain_db': 3.0, 'high_cutoff_freq': 3500.0, 'high_q_factor': 1.5}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock clean electric guitar sounds. Can you tell me the mixing style and the audio effect parameters used in this audio?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. Based on the reference audio for Rock clean electric guitar, the typical audio effect chain includes an equalizer for tonal shaping, a compressor for dynamic control, a delay for subtle spatial depth, and a stereo widener to enhance the stereo image. Step 2. The FX parameter prediction plan will involve boosting low and mid frequencies for warmth and body, using a moderate compression threshold and ratio with fast attack and medium release to maintain dynamics, setting a short delay time with low feedback for subtle echoes, and increasing the stereo width to create a more immersive sound.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.01,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.7
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -16.0,
+                        "ratio": 2.0,
+                        "attack_ms": 1.0,
+                        "release_ms": 125.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 5.0,
+                        "low_cutoff_freq": 60.0,
+                        "low_q_factor": 2.0,
+                        "mid_gain_db": 4.0,
+                        "mid_cutoff_freq": 1000.0,
+                        "mid_q_factor": 1.5,
+                        "high_gain_db": 3.0,
+                        "high_cutoff_freq": 3500.0,
+                        "high_q_factor": 1.5
+                    }
+                }
+            ],
+            "content": "The mixing style for the Rock clean electric guitar is designed to enhance clarity and presence. A stereo widener increases the width for a fuller sound. A short delay with low feedback adds subtle spatial depth. A compressor ensures consistent dynamics with a fast attack and medium release. The equalizer boosts low frequencies for warmth, mid-range for body, and high frequencies for brightness."
+        }
+    ]
+}

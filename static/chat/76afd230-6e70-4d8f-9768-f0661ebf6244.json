@@ -1,0 +1,49 @@
+{
+    "id": "76afd230-6e70-4d8f-9768-f0661ebf6244",
+    "filename": "InvisibleFamiliars_DisturbingWildlife_RAW_03_03",
+    "instrument": "trumpet",
+    "genre": "Singer/Songwriter",
+    "fname": "InvisibleFamiliars_DisturbingWildlife",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': -16.0, 'low_cutoff_freq': 240.0, 'low_q_factor': 4.6, 'mid_gain_db': -6.0, 'mid_cutoff_freq': 6000.0, 'mid_q_factor': 0.6, 'high_gain_db': -4.0, 'high_cutoff_freq': 18000.0, 'high_q_factor': 1.6}}, {'name': 'distortion', 'params': {'drive_db': 16.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.15, 'feedback': 0.01, 'mix_ratio': 0.6}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track of a Singer/Songwriter piece with trumpet sounds. Can you help me understand the mixing style used and provide the audio effect parameters used in the track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The effects used in the chain are: equalizer, distortion, and delay. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For the equalizer, reduce low frequencies for clarity, slightly cut the midrange for a smoother tone, and gently reduce high frequencies for balance. For the distortion, apply moderate drive to add warmth and character. For the delay, use a short delay time with a subtle mix to add depth and space.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -16.0,
+                        "low_cutoff_freq": 240.0,
+                        "low_q_factor": 4.6,
+                        "mid_gain_db": -6.0,
+                        "mid_cutoff_freq": 6000.0,
+                        "mid_q_factor": 0.6,
+                        "high_gain_db": -4.0,
+                        "high_cutoff_freq": 18000.0,
+                        "high_q_factor": 1.6
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 16.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.15,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.6
+                    }
+                }
+            ],
+            "content": "The mixing style for the trumpet in the reference audio uses an equalizer to reduce low frequencies below 240Hz for clarity, slightly cuts midrange around 6kHz for a smoother tone, and gently tames high frequencies above 18kHz. A distortion plugin adds 16dB of drive for warmth and character. Finally, a short delay with 0.15 seconds and a subtle mix ratio of 60% adds depth and space to the trumpet sound."
+        }
+    ]
+}

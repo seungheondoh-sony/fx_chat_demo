@@ -1,0 +1,63 @@
+{
+    "id": "c8f733a6-828f-41a3-ba1d-12a1c8e5afbe",
+    "filename": "TablaBreakbeatScience_Vger_RAW_09_02",
+    "instrument": "tabla",
+    "genre": "Electronic/Fusion",
+    "fname": "TablaBreakbeatScience_Vger",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 1.2}}, {'name': 'limiter', 'params': {'threshold_db': -7.0, 'release_ms': 75.0}}, {'name': 'panner', 'params': {'pan': 0.5}}, {'name': 'distortion', 'params': {'drive_db': 1.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.09, 'feedback': 0.25, 'mix_ratio': 0.1}}, {'name': 'compressor', 'params': {'threshold_db': -19.0, 'ratio': 1.0, 'attack_ms': 8.0, 'release_ms': 275.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track with Electronic/Fusion tabla sounds. Can you tell me the mixing style and suggest the audio effect parameters that might be used to achieve a similar sound?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the identified effect chain order is: compressor, distortion, panner, delay, stereo_widener, limiter. This sequence ensures dynamic control first, followed by harmonic shaping, spatial placement, depth, stereo enhancement, and final peak control. Step 2. For the FX parameter prediction plan, the compressor should start with a low threshold to catch dynamics and a fast attack to tame transients. The distortion will add subtle warmth with a low drive setting. The panner will be set to a moderate pan position for stereo interest. The delay will use a short time for rhythmic echoes with low feedback and mix. The stereo_widener will enhance the stereo image slightly beyond natural width. Finally, the limiter will set a ceiling to prevent clipping while allowing some headroom.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -7.0,
+                        "release_ms": 75.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.5
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 1.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.09,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.1
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -19.0,
+                        "ratio": 1.0,
+                        "attack_ms": 8.0,
+                        "release_ms": 275.0
+                    }
+                }
+            ],
+            "content": "To achieve a similar Electronic/Fusion tabla sound, start with a compressor to even out dynamics, add subtle distortion for warmth, use a panner for stereo placement, apply a delay for depth, widen the stereo image, and finish with a limiter to control peaks. The suggested parameters are based on typical mixing practices for such a timbre."
+        }
+    ]
+}

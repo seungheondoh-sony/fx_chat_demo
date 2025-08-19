@@ -1,0 +1,77 @@
+{
+    "id": "857c1146-f90f-4b09-b307-c2d388f52ce8",
+    "filename": "SecretMountains_HighHorse_RAW_07_04",
+    "instrument": "piano",
+    "genre": "Pop",
+    "fname": "SecretMountains_HighHorse",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 20.0}}, {'name': 'reverb', 'params': {'room_size': 0.9, 'damping': 0.85, 'width': 0.6, 'mix_ratio': 0.3}}, {'name': 'stereo_widener', 'params': {'width': 0.2}}, {'name': 'delay', 'params': {'delay_seconds': 0.25, 'feedback': 0.25, 'mix_ratio': 0.5}}, {'name': 'equalizer', 'params': {'low_gain_db': -10.0, 'low_cutoff_freq': 120.0, 'low_q_factor': 2.6, 'mid_gain_db': -20.0, 'mid_cutoff_freq': 3000.0, 'mid_q_factor': 0.6, 'high_gain_db': 16.0, 'high_cutoff_freq': 18000.0, 'high_q_factor': 0.6}}, {'name': 'limiter', 'params': {'threshold_db': -2.0, 'release_ms': 750.0}}, {'name': 'gain', 'params': {'gain_db': 8.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a pop piano track and want to understand the mixing style used. Can you tell me the audio effect parameters that might have been used in the track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the effect chain appears to follow a typical mixing order: gain for initial level adjustment, distortion for harmonic saturation, equalizer for tonal shaping, stereo_widener for spatial imaging, reverb and delay for depth and ambience, and limiter for final loudness control. Step 2. For parameter prediction: Start with a moderate gain to set the input level, apply a light distortion drive to add warmth, use the equalizer to cut low-end rumble and enhance high frequencies, widen the stereo field slightly, apply reverb with a large room size and moderate mix, add a subtle delay with short feedback, and finish with a limiter to control peaks and maintain loudness.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 20.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.9,
+                        "damping": 0.85,
+                        "width": 0.6,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.2
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.25,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.5
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -10.0,
+                        "low_cutoff_freq": 120.0,
+                        "low_q_factor": 2.6,
+                        "mid_gain_db": -20.0,
+                        "mid_cutoff_freq": 3000.0,
+                        "mid_q_factor": 0.6,
+                        "high_gain_db": 16.0,
+                        "high_cutoff_freq": 18000.0,
+                        "high_q_factor": 0.6
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -2.0,
+                        "release_ms": 750.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 8.0
+                    }
+                }
+            ],
+            "content": "The plugin chain includes a distortion for warmth, reverb for space, stereo widener for imaging, delay for depth, equalizer for tonal shaping, limiter for final control, and a gain stage for level adjustment. The settings are optimized for a clean, bright, and spacious pop piano sound."
+        }
+    ]
+}

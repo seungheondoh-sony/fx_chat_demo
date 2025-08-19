@@ -1,0 +1,77 @@
+{
+    "id": "aa3b45f2-0c47-4ced-9015-f910557767cc",
+    "filename": "Torres_NewSkin_RAW_01_02",
+    "instrument": "distorted electric guitar",
+    "genre": "Rock",
+    "fname": "Torres_NewSkin",
+    "fx_chain": "[{'name': 'reverb', 'params': {'room_size': 0.65, 'damping': 0.85, 'width': 0.1, 'mix_ratio': 0.9}}, {'name': 'equalizer', 'params': {'low_gain_db': -2.0, 'low_cutoff_freq': 220.0, 'low_q_factor': 2.1, 'mid_gain_db': -12.0, 'mid_cutoff_freq': 3250.0, 'mid_q_factor': 1.6, 'high_gain_db': -10.0, 'high_cutoff_freq': 6000.0, 'high_q_factor': 3.6}}, {'name': 'gain', 'params': {'gain_db': 8.0}}, {'name': 'stereo_widener', 'params': {'width': 1.4}}, {'name': 'limiter', 'params': {'threshold_db': -7.0, 'release_ms': 350.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.6, 'feedback': 0.25, 'mix_ratio': 0.5}}, {'name': 'panner', 'params': {'pan': 1.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track of a Rock distorted electric guitar. Can you tell me what audio effects and parameters were likely used in the mix of this track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1: From the reference audio, identify the category and order of audio effects in the chain. The typical post-production chain for a rock distorted electric guitar would likely follow this order: gain, distortion, equalizer, delay, reverb, stereo widener, panner, and limiter. Step 2: Create an FX parameter prediction plan. Start with a gain stage to set the overall level. Apply a distortion to add harmonics and saturation. Use an equalizer to carve out the desired frequency response. Introduce a delay to add depth and space. Add reverb to enhance the sense of environment. Use a stereo widener to enhance spatial perception. Apply a panner to position the sound in the stereo field. Finally, use a limiter to control peaks and ensure loudness.",
+            "tools": [
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.65,
+                        "damping": 0.85,
+                        "width": 0.1,
+                        "mix_ratio": 0.9
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -2.0,
+                        "low_cutoff_freq": 220.0,
+                        "low_q_factor": 2.1,
+                        "mid_gain_db": -12.0,
+                        "mid_cutoff_freq": 3250.0,
+                        "mid_q_factor": 1.6,
+                        "high_gain_db": -10.0,
+                        "high_cutoff_freq": 6000.0,
+                        "high_q_factor": 3.6
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 8.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -7.0,
+                        "release_ms": 350.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.6,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.5
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 1.0
+                    }
+                }
+            ],
+            "content": "The plugin chain likely used for the Rock distorted electric guitar includes a reverb to add space, an equalizer to shape the tone, a gain booster for level, a stereo widener for width, a limiter for dynamic control, a delay for time-based effects, and a panner for placement. Parameters are set to enhance clarity and presence while maintaining a rock-style mix."
+        }
+    ]
+}

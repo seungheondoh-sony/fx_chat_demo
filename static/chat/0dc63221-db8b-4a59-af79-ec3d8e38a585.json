@@ -1,0 +1,62 @@
+{
+    "id": "0dc63221-db8b-4a59-af79-ec3d8e38a585",
+    "filename": "Torres_NewSkin_RAW_01_02",
+    "instrument": "distorted electric guitar",
+    "genre": "Rock",
+    "fname": "Torres_NewSkin",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': 14.0, 'low_cutoff_freq': 340.0, 'low_q_factor': 4.1, 'mid_gain_db': 4.0, 'mid_cutoff_freq': 3500.0, 'mid_q_factor': 3.1, 'high_gain_db': 14.0, 'high_cutoff_freq': 12000.0, 'high_q_factor': 2.6}}, {'name': 'panner', 'params': {'pan': 0.7}}, {'name': 'stereo_widener', 'params': {'width': 0.3}}, {'name': 'gain', 'params': {'gain_db': 14.0}}, {'name': 'compressor', 'params': {'threshold_db': -30.0, 'ratio': 1.0, 'attack_ms': 255.0, 'release_ms': 750.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock distorted electric guitar sounds. Can you tell me the mixing style and the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are: Equalizer, Panner, Stereo Widener, Gain, Compressor. Step 2. The FX parameter prediction plan involves boosting low and high frequencies for presence and body, applying a slight mid-range lift for clarity, panning to the right for stereo placement, increasing stereo width for spatial effect, adjusting gain for level, and applying light compression for dynamic control without over-squashing the signal.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 14.0,
+                        "low_cutoff_freq": 340.0,
+                        "low_q_factor": 4.1,
+                        "mid_gain_db": 4.0,
+                        "mid_cutoff_freq": 3500.0,
+                        "mid_q_factor": 3.1,
+                        "high_gain_db": 14.0,
+                        "high_cutoff_freq": 12000.0,
+                        "high_q_factor": 2.6
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.7
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.3
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 14.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -30.0,
+                        "ratio": 1.0,
+                        "attack_ms": 255.0,
+                        "release_ms": 750.0
+                    }
+                }
+            ],
+            "content": "The mixing style includes boosting low and high frequencies for presence and body, a slight mid-range lift for clarity, stereo widening, panning to the right, and light compression for dynamic control. The plugin chain is: Equalizer, Panner, Stereo Widener, Gain, Compressor."
+        }
+    ]
+}

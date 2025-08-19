@@ -1,0 +1,71 @@
+{
+    "id": "bc1f55dc-947f-4bcb-9c6a-19a62592f7c4",
+    "filename": "HezekiahJones_BorrowedHeart_RAW_07_01",
+    "instrument": "cymbal",
+    "genre": "Singer/Songwriter",
+    "fname": "HezekiahJones_BorrowedHeart",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': -20.0}}, {'name': 'limiter', 'params': {'threshold_db': -8.0, 'release_ms': 350.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.55, 'feedback': 0.25, 'mix_ratio': 0.6}}, {'name': 'compressor', 'params': {'threshold_db': -10.0, 'ratio': 5.0, 'attack_ms': 265.0, 'release_ms': 450.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -8.0, 'low_cutoff_freq': 300.0, 'low_q_factor': 1.1, 'mid_gain_db': -4.0, 'mid_cutoff_freq': 1000.0, 'mid_q_factor': 4.1, 'high_gain_db': -8.0, 'high_cutoff_freq': 6000.0, 'high_q_factor': 5.1}}, {'name': 'distortion', 'params': {'drive_db': 4.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Singer/Songwriter track with cymbal sounds. Can you tell me the mixing style of the reference audio and provide the audio effect parameters used?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. The reference audio effect chain is categorized in the order: gain, equalizer, compressor, distortion, delay, limiter. This sequence prioritizes level adjustment, tonal shaping, dynamic control, harmonic addition, spatial depth, and final output limiting. Step 2. The FX parameter prediction plan begins with a gain adjustment to set a proper input level. Next, the equalizer should target the problematic frequency ranges for surgical cuts. The compressor should focus on taming the dynamic range with moderate threshold and ratio settings, while attack and release times should match the track's rhythm. The distortion will add a subtle harmonic layer, so the drive should remain low. The delay will emphasize spatial depth with a medium delay time and feedback, and a limiter will ensure the output remains consistent without clipping.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -20.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -8.0,
+                        "release_ms": 350.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.55,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.6
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "ratio": 5.0,
+                        "attack_ms": 265.0,
+                        "release_ms": 450.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -8.0,
+                        "low_cutoff_freq": 300.0,
+                        "low_q_factor": 1.1,
+                        "mid_gain_db": -4.0,
+                        "mid_cutoff_freq": 1000.0,
+                        "mid_q_factor": 4.1,
+                        "high_gain_db": -8.0,
+                        "high_cutoff_freq": 6000.0,
+                        "high_q_factor": 5.1
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 4.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the reference audio includes a clean, balanced approach with subtle dynamics and spatial effects. The chain starts with a gain reduction to lower the input level, followed by an equalizer to shape the cymbal tone by cutting low, mid, and high frequencies. A compressor adds control over the dynamics, followed by a mild distortion for subtle warmth. A delay adds depth and space, and a limiter ensures the final output remains within a safe dynamic range. This setup maintains clarity and naturalness in the cymbal sound."
+        }
+    ]
+}

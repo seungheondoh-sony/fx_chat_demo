@@ -1,0 +1,85 @@
+{
+    "id": "8aafda0f-9181-4736-a949-c152f35cc94c",
+    "filename": "AlexanderRoss_VelvetCurtain_RAW_07_02",
+    "instrument": "trumpet",
+    "genre": "Singer/Songwriter",
+    "fname": "AlexanderRoss_VelvetCurtain",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 16.0}}, {'name': 'panner', 'params': {'pan': -0.3}}, {'name': 'compressor', 'params': {'threshold_db': -10.0, 'ratio': 3.5, 'attack_ms': 260.0, 'release_ms': 50.0}}, {'name': 'gain', 'params': {'gain_db': 6.0}}, {'name': 'stereo_widener', 'params': {'width': 0.8}}, {'name': 'delay', 'params': {'delay_seconds': 0.05, 'feedback': 0.25, 'mix_ratio': 0.9}}, {'name': 'equalizer', 'params': {'low_gain_db': -6.0, 'low_cutoff_freq': 340.0, 'low_q_factor': 5.6, 'mid_gain_db': 20.0, 'mid_cutoff_freq': 6000.0, 'mid_q_factor': 0.1, 'high_gain_db': 20.0, 'high_cutoff_freq': 17000.0, 'high_q_factor': 5.6}}, {'name': 'reverb', 'params': {'room_size': 0.7, 'damping': 0.25, 'width': 0.85, 'mix_ratio': 0.9}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with trumpet sounds from a Singer/Songwriter track. Can you help me identify the audio effects used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The typical order for a trumpet in a Singer/Songwriter track might be: gain to set the input level, distortion for added character, equalizer for tonal shaping, compressor to manage dynamics, panner for stereo positioning, stereo widener to enhance the stereo image, reverb for space, and delay for depth. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Gain should be set to ensure a clean signal without clipping; distortion should be light to add warmth; equalizer should boost mids and highs for presence while cutting lows for clarity; compressor should have a moderate threshold and ratio to tame dynamics; panner should slightly shift the trumpet left for stereo placement; stereo widener should add a subtle width; reverb should use a medium room size and mix ratio to create space; delay should have a short delay time and low feedback for depth without overwhelming the mix.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 16.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.3
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "ratio": 3.5,
+                        "attack_ms": 260.0,
+                        "release_ms": 50.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 6.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.8
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.05,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.9
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -6.0,
+                        "low_cutoff_freq": 340.0,
+                        "low_q_factor": 5.6,
+                        "mid_gain_db": 20.0,
+                        "mid_cutoff_freq": 6000.0,
+                        "mid_q_factor": 0.1,
+                        "high_gain_db": 20.0,
+                        "high_cutoff_freq": 17000.0,
+                        "high_q_factor": 5.6
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.7,
+                        "damping": 0.25,
+                        "width": 0.85,
+                        "mix_ratio": 0.9
+                    }
+                }
+            ],
+            "content": "The mixing chain includes a distortion for warmth, a panner to shift the trumpet left, a compressor for dynamic control, a gain boost, a stereo widener for spatiality, a short delay for depth, an equalizer to boost mid and high frequencies while cutting lows, and a reverb for a natural room feel. This setup enhances clarity and presence in a Singer/Songwriter context."
+        }
+    ]
+}

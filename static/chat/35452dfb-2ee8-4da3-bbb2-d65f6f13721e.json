@@ -1,0 +1,27 @@
+{
+    "id": "35452dfb-2ee8-4da3-bbb2-d65f6f13721e",
+    "filename": "MusicDelta_FunkJazz_RAW_03_01",
+    "instrument": "electric piano",
+    "genre": "Jazz",
+    "fname": "MusicDelta_FunkJazz",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': 5.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Jazz electric piano sounds and I want to know the mixing style of the reference audio. Can you help me identify the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The typical chain for a Jazz electric piano would be: gain, equalizer, compressor, reverb, and stereo widener. These effects are commonly used in this order to shape the tone and spatial characteristics. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The gain stage should be used to set the signal level to an optimal range. The equalizer can be used to enhance the low-mid warmth and high-frequency clarity. The compressor should be set to gently control dynamics, with a medium attack and slow release. The reverb should add a natural sense of space with a medium room size and moderate mix. Finally, the stereo widener can be used to enhance the stereo image without over-widening the signal.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 5.0
+                    }
+                }
+            ],
+            "content": "To match the Jazz electric piano mixing style, a typical plugin chain includes a gain stage for level adjustment, followed by EQ to enhance warmth and clarity, and light compression to maintain dynamic control. Reverb and subtle chorus are often added at the end to create space and depth. In this case, a gain of 5 dB can be used to bring the signal to an optimal level before further processing."
+        }
+    ]
+}

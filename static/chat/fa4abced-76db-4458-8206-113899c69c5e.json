@@ -1,0 +1,77 @@
+{
+    "id": "fa4abced-76db-4458-8206-113899c69c5e",
+    "filename": "TablaBreakbeatScience_MiloVsMongo_RAW_09_02",
+    "instrument": "tabla",
+    "genre": "Electronic/Fusion",
+    "fname": "TablaBreakbeatScience_MiloVsMongo",
+    "fx_chain": "[{'name': 'limiter', 'params': {'threshold_db': -8.0, 'release_ms': 250.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -4.0, 'low_cutoff_freq': 80.0, 'low_q_factor': 1.0, 'mid_gain_db': -1.0, 'mid_cutoff_freq': 250.0, 'mid_q_factor': 1.0, 'high_gain_db': -6.0, 'high_cutoff_freq': 7500.0, 'high_q_factor': 2.0}}, {'name': 'gain', 'params': {'gain_db': -4.0}}, {'name': 'reverb', 'params': {'room_size': 0.4, 'damping': 0.45, 'width': 0.35, 'mix_ratio': 0.6}}, {'name': 'distortion', 'params': {'drive_db': 1.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.13, 'feedback': 0.01, 'mix_ratio': 0.8}}, {'name': 'stereo_widener', 'params': {'width': 1.2}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file that features Electronic/Fusion tabla sounds. Can you help me understand the mixing style by providing the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the audio effects are ordered as gain, equalizer, distortion, reverb, delay, stereo widener, and limiter. Step 2. The parameter prediction plan involves starting with a slight gain reduction to control the input level, followed by EQ adjustments to carve out space in the frequency spectrum. Distortion is used sparingly for harmonic richness. Reverb and delay are applied with subtle settings to add depth without muddying the sound. The stereo widener enhances the spatial image, and the limiter is used to prevent clipping and maintain consistent output.",
+            "tools": [
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -8.0,
+                        "release_ms": 250.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -4.0,
+                        "low_cutoff_freq": 80.0,
+                        "low_q_factor": 1.0,
+                        "mid_gain_db": -1.0,
+                        "mid_cutoff_freq": 250.0,
+                        "mid_q_factor": 1.0,
+                        "high_gain_db": -6.0,
+                        "high_cutoff_freq": 7500.0,
+                        "high_q_factor": 2.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -4.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.4,
+                        "damping": 0.45,
+                        "width": 0.35,
+                        "mix_ratio": 0.6
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 1.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.13,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.8
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                }
+            ],
+            "content": "The mixing style for the Electronic/Fusion tabla reference audio uses a plugin chain in this order: gain, equalizer, distortion, reverb, delay, stereo widener, and limiter. The gain is reduced slightly to prepare for further processing. The equalizer cuts low, mid, and high frequencies for clarity. Light distortion adds texture. Reverb and delay add depth and subtle spatial effects. The stereo widener increases width, and the limiter ensures a consistent output level."
+        }
+    ]
+}

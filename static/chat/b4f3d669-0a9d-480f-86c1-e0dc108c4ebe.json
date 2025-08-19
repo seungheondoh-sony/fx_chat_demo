@@ -1,0 +1,60 @@
+{
+    "id": "b4f3d669-0a9d-480f-86c1-e0dc108c4ebe",
+    "filename": "SlowGhost_FirstSnow_RAW_03_01",
+    "instrument": "electric piano",
+    "genre": "Jazz",
+    "fname": "SlowGhost_FirstSnow",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 7.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 3.0, 'low_cutoff_freq': 120.0, 'low_q_factor': 1.5, 'mid_gain_db': -4.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 1.5, 'high_gain_db': -2.0, 'high_cutoff_freq': 7000.0, 'high_q_factor': 0.5}}, {'name': 'panner', 'params': {'pan': -0.2}}, {'name': 'stereo_widener', 'params': {'width': 1.2}}, {'name': 'limiter', 'params': {'threshold_db': -8.0, 'release_ms': 175.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file of a Jazz electric piano. I want to know the mixing style and the audio effect parameters used in the reference audio. Can you help me understand what kind of processing is typically used for this kind of sound?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The effects used are distortion, equalizer, panner, stereo_widener, and limiter. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For distortion, apply a moderate drive to add warmth without over-saturation. For equalizer, focus on enhancing the low-end for fullness, reducing mids for clarity, and taming highs for a natural decay. The panner should position the piano slightly to one side for spatial balance. The stereo_widener should add a subtle widening to create a more immersive stereo image. The limiter should manage the output level to prevent clipping while preserving dynamic integrity.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 7.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 3.0,
+                        "low_cutoff_freq": 120.0,
+                        "low_q_factor": 1.5,
+                        "mid_gain_db": -4.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 1.5,
+                        "high_gain_db": -2.0,
+                        "high_cutoff_freq": 7000.0,
+                        "high_q_factor": 0.5
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.2
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -8.0,
+                        "release_ms": 175.0
+                    }
+                }
+            ],
+            "content": "The plugin chain starts with a distortion effect to add subtle warmth and character with a drive of 7 dB. An equalizer follows to boost low frequencies at 120 Hz for body, cut mid frequencies at 750 Hz for clarity, and slightly reduce high frequencies at 7 kHz for a smoother top end. A panner is used to position the sound slightly to the left, while a stereo widener increases the width for a more spacious feel. Finally, a limiter ensures the output remains clean and consistent, set with a threshold of -8 dB and a release time of 175 ms."
+        }
+    ]
+}

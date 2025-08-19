@@ -1,0 +1,80 @@
+{
+    "id": "05461576-5b18-49eb-a912-df7d59a279e2",
+    "filename": "Meaxic_YouListen_RAW_07_02",
+    "instrument": "kick drum",
+    "genre": "Rock",
+    "fname": "Meaxic_YouListen",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': 12.0, 'low_cutoff_freq': 20.0, 'low_q_factor': 1.1, 'mid_gain_db': -20.0, 'mid_cutoff_freq': 1250.0, 'mid_q_factor': 2.1, 'high_gain_db': 16.0, 'high_cutoff_freq': 15000.0, 'high_q_factor': 4.1}}, {'name': 'panner', 'params': {'pan': 0.6}}, {'name': 'delay', 'params': {'delay_seconds': 0.05, 'feedback': 0.25, 'mix_ratio': 1.0}}, {'name': 'compressor', 'params': {'threshold_db': -30.0, 'ratio': 6.0, 'attack_ms': 470.0, 'release_ms': 950.0}}, {'name': 'limiter', 'params': {'threshold_db': -18.0, 'release_ms': 850.0}}, {'name': 'gain', 'params': {'gain_db': -6.0}}, {'name': 'reverb', 'params': {'room_size': 0.05, 'damping': 0.55, 'width': 0.8, 'mix_ratio': 0.1}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock kick drum sounds. Can you help me understand the mixing style and provide the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The effect chain includes gain, distortion, compressor, equalizer, delay, reverb, panner, and limiter. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For gain, increase volume to match desired loudness. Distortion can add harmonic content for warmth or aggression. Compressor should reduce dynamic range with a threshold set to catch louder peaks and a ratio to control the amount of compression. Equalizer should boost lows for punch, cut mids for clarity, and enhance highs for presence. Delay adds spatial depth with a short time and moderate feedback. Reverb creates a sense of space with a small room size and subtle mix. Panner positions the kick in the stereo field. Limiter ensures the signal does not exceed a safe level with a ceiling and appropriate release time.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 12.0,
+                        "low_cutoff_freq": 20.0,
+                        "low_q_factor": 1.1,
+                        "mid_gain_db": -20.0,
+                        "mid_cutoff_freq": 1250.0,
+                        "mid_q_factor": 2.1,
+                        "high_gain_db": 16.0,
+                        "high_cutoff_freq": 15000.0,
+                        "high_q_factor": 4.1
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.6
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.05,
+                        "feedback": 0.25,
+                        "mix_ratio": 1.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -30.0,
+                        "ratio": 6.0,
+                        "attack_ms": 470.0,
+                        "release_ms": 950.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -18.0,
+                        "release_ms": 850.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -6.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.05,
+                        "damping": 0.55,
+                        "width": 0.8,
+                        "mix_ratio": 0.1
+                    }
+                }
+            ],
+            "content": "The mixing style for the Rock kick drum includes boosting low frequencies for punch, cutting mid-range to avoid muddiness, and enhancing high frequencies for clarity. The signal is panned slightly left, followed by a short delay for space. A compressor adds dynamic control, a limiter prevents clipping, and a subtle reverb adds depth. Gain is adjusted for balance."
+        }
+    ]
+}

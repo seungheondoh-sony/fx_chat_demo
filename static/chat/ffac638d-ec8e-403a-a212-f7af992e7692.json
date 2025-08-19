@@ -1,0 +1,62 @@
+{
+    "id": "ffac638d-ec8e-403a-a212-f7af992e7692",
+    "filename": "PatternIsMovement_SaveMe_RAW_08_02",
+    "instrument": "electronic organ",
+    "genre": "Electronic/Fusion",
+    "fname": "PatternIsMovement_SaveMe",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': 6.0, 'low_cutoff_freq': 120.0, 'low_q_factor': 1.5, 'mid_gain_db': -3.0, 'mid_cutoff_freq': 250.0, 'mid_q_factor': 1.5, 'high_gain_db': -6.0, 'high_cutoff_freq': 8000.0, 'high_q_factor': 0.5}}, {'name': 'stereo_widener', 'params': {'width': 1.4}}, {'name': 'delay', 'params': {'delay_seconds': 0.17, 'feedback': 0.25, 'mix_ratio': 0.2}}, {'name': 'limiter', 'params': {'threshold_db': -7.0, 'release_ms': 100.0}}, {'name': 'gain', 'params': {'gain_db': -4.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with electronic/fusion electronic organ sounds. I want to understand the mixing style of this track and get the audio effect parameters used. Can you help me?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. The reference audio uses the following effect chain: equalizer, stereo_widener, delay, limiter, gain. Step 2. The FX parameter prediction plan begins with the equalizer boosting low frequencies and gently reducing mid and high frequencies to emphasize warmth and clarity. The stereo widener enhances the stereo field for a wider spatial presence. The delay introduces subtle echoes with short timing and low feedback to add depth without overwhelming the mix. The limiter ensures consistent output level by setting a ceiling and fast release. Finally, the gain stage adjusts the overall level to match the desired loudness.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 6.0,
+                        "low_cutoff_freq": 120.0,
+                        "low_q_factor": 1.5,
+                        "mid_gain_db": -3.0,
+                        "mid_cutoff_freq": 250.0,
+                        "mid_q_factor": 1.5,
+                        "high_gain_db": -6.0,
+                        "high_cutoff_freq": 8000.0,
+                        "high_q_factor": 0.5
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.17,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -7.0,
+                        "release_ms": 100.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -4.0
+                    }
+                }
+            ],
+            "content": "The mixing style uses a 5-step plugin chain: an equalizer boosts low frequencies and gently cuts mid and high frequencies, a stereo widener increases spatial depth, a short delay adds subtle depth, a limiter controls peaks, and a gain stage balances the output. The settings aim to enhance clarity, space, and dynamics for electronic organ sounds."
+        }
+    ]
+}

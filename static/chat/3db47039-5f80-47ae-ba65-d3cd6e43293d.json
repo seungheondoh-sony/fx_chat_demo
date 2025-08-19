@@ -1,0 +1,86 @@
+{
+    "id": "3db47039-5f80-47ae-ba65-d3cd6e43293d",
+    "filename": "MusicDelta_Vivaldi_RAW_03_01",
+    "instrument": "cello",
+    "genre": "Classical",
+    "fname": "MusicDelta_Vivaldi",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 1.2}}, {'name': 'reverb', 'params': {'room_size': 0.45, 'damping': 0.45, 'width': 0.4, 'mix_ratio': 0.7}}, {'name': 'panner', 'params': {'pan': -0.4}}, {'name': 'equalizer', 'params': {'low_gain_db': -5.0, 'low_cutoff_freq': 110.0, 'low_q_factor': 2.0, 'mid_gain_db': 3.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 2.0, 'high_gain_db': 6.0, 'high_cutoff_freq': 7000.0, 'high_q_factor': 2.5}}, {'name': 'gain', 'params': {'gain_db': -4.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.18, 'feedback': 0.01, 'mix_ratio': 0.4}}, {'name': 'compressor', 'params': {'threshold_db': -11.0, 'ratio': 1.0, 'attack_ms': 23.0, 'release_ms': 125.0}}, {'name': 'limiter', 'params': {'threshold_db': -7.0, 'release_ms': 175.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a classical cello and I would like to know the mixing style used. Could you provide the audio effect parameters that might be used in the mix?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. Based on the reference audio, the typical effect chain for a classical cello mix would likely be: gain, equalizer, panner, stereo_widener, compressor, delay, reverb, and limiter. Step 2. For parameter prediction, start with a gain reduction to set a proper volume level. Use the EQ to cut low muddiness and enhance highs for clarity. Apply panning to place the cello in the stereo field. Increase stereo width slightly for a natural sound. Use light compression with a slow attack and release to maintain dynamics. Add subtle delay and reverb for depth and ambience. Finally, apply a limiter to ensure the signal stays below 0 dB.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.45,
+                        "damping": 0.45,
+                        "width": 0.4,
+                        "mix_ratio": 0.7
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.4
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -5.0,
+                        "low_cutoff_freq": 110.0,
+                        "low_q_factor": 2.0,
+                        "mid_gain_db": 3.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 2.0,
+                        "high_gain_db": 6.0,
+                        "high_cutoff_freq": 7000.0,
+                        "high_q_factor": 2.5
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -4.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.18,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -11.0,
+                        "ratio": 1.0,
+                        "attack_ms": 23.0,
+                        "release_ms": 125.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -7.0,
+                        "release_ms": 175.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the classical cello includes stereo widening to add space, reverb for natural room ambience, panning to position the cello in the stereo field, EQ to enhance low and high frequencies while cutting muddiness, gain adjustment for volume balance, subtle delay for depth, light compression to control dynamics, and a limiter to prevent clipping. The parameters are set to preserve the natural timbre while enhancing clarity and spatial presence."
+        }
+    ]
+}

@@ -1,0 +1,35 @@
+{
+    "id": "7ab71caf-6529-4b2c-a4d6-32eb4d584be6",
+    "filename": "HezekiahJones_BorrowedHeart_RAW_07_01",
+    "instrument": "cymbal",
+    "genre": "Singer/Songwriter",
+    "fname": "HezekiahJones_BorrowedHeart",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': 3.0, 'low_cutoff_freq': 110.0, 'low_q_factor': 2.5, 'mid_gain_db': -2.0, 'mid_cutoff_freq': 250.0, 'mid_q_factor': 3.0, 'high_gain_db': 6.0, 'high_cutoff_freq': 5500.0, 'high_q_factor': 1.5}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Singer/Songwriter cymbal sounds, and I want to understand the mixing style used. Can you tell me the audio effect parameters that might have been used in the mix?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The cymbal processing likely starts with an equalizer to shape the frequency response, followed by a compressor to manage dynamics, then a reverb to add space and depth. A limiter might be used at the end to ensure the signal stays within a desired level.\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The equalizer should boost low frequencies slightly for warmth, cut mid frequencies to reduce muddiness, and boost high frequencies for clarity. The compressor should have a moderate threshold and ratio to control dynamics, with a fast attack and a medium release. The reverb should use a medium room size and damping to create a natural sense of space, with a balanced dry/wet mix and stereo width. The limiter should have a threshold just below 0 dBFS to prevent clipping, with a medium release time for smooth limiting.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 3.0,
+                        "low_cutoff_freq": 110.0,
+                        "low_q_factor": 2.5,
+                        "mid_gain_db": -2.0,
+                        "mid_cutoff_freq": 250.0,
+                        "mid_q_factor": 3.0,
+                        "high_gain_db": 6.0,
+                        "high_cutoff_freq": 5500.0,
+                        "high_q_factor": 1.5
+                    }
+                }
+            ],
+            "content": "The mixing style uses an equalizer to enhance cymbal clarity. Low frequencies are boosted at 110 Hz for warmth, mid frequencies are cut at 250 Hz to reduce muddiness, and high frequencies are boosted at 5500 Hz to add brightness and air."
+        }
+    ]
+}

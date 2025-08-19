@@ -1,0 +1,86 @@
+{
+    "id": "5e132713-d16e-4454-9c85-e8c9399026eb",
+    "filename": "TheSoSoGlos_Emergency_RAW_02_01",
+    "instrument": "vocalists",
+    "genre": "Rock",
+    "fname": "TheSoSoGlos_Emergency",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': 2.0, 'low_cutoff_freq': 70.0, 'low_q_factor': 0.5, 'mid_gain_db': -2.0, 'mid_cutoff_freq': 1000.0, 'mid_q_factor': 2.0, 'high_gain_db': -6.0, 'high_cutoff_freq': 7000.0, 'high_q_factor': 1.5}}, {'name': 'compressor', 'params': {'threshold_db': -10.0, 'ratio': 2.0, 'attack_ms': 11.0, 'release_ms': 300.0}}, {'name': 'panner', 'params': {'pan': -0.6}}, {'name': 'limiter', 'params': {'threshold_db': -6.0, 'release_ms': 75.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.07, 'feedback': 0.01, 'mix_ratio': 0.9}}, {'name': 'reverb', 'params': {'room_size': 0.35, 'damping': 0.55, 'width': 0.35, 'mix_ratio': 1.0}}, {'name': 'gain', 'params': {'gain_db': -2.0}}, {'name': 'distortion', 'params': {'drive_db': 10.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a rock vocalist and want to understand the mixing style used. Can you provide the audio effect parameters used in the mix?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the identified audio effects in the chain are: gain, distortion, equalizer, compressor, panner, reverb, delay, and limiter. Step 2. The FX parameter prediction plan is as follows: Adjust gain to set the initial signal level, use distortion for subtle saturation, apply equalization to shape the frequency response, use compression for dynamic control, pan the signal to position in the stereo field, add reverb for spatial depth, apply delay for subtle echo, and use a limiter to control the final output level and prevent clipping.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 2.0,
+                        "low_cutoff_freq": 70.0,
+                        "low_q_factor": 0.5,
+                        "mid_gain_db": -2.0,
+                        "mid_cutoff_freq": 1000.0,
+                        "mid_q_factor": 2.0,
+                        "high_gain_db": -6.0,
+                        "high_cutoff_freq": 7000.0,
+                        "high_q_factor": 1.5
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "ratio": 2.0,
+                        "attack_ms": 11.0,
+                        "release_ms": 300.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.6
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -6.0,
+                        "release_ms": 75.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.07,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.9
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.35,
+                        "damping": 0.55,
+                        "width": 0.35,
+                        "mix_ratio": 1.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -2.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 10.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the rock vocalist includes the following effects in order: Equalizer (boosts low frequencies, cuts mid and high), Compressor (moderate dynamic control), Panner (slightly left-panned), Limiter (prevents clipping), Delay (short and subtle), Reverb (small room with full mix), Gain (final level adjustment), and Distortion (adds mild grit)."
+        }
+    ]
+}

@@ -1,0 +1,92 @@
+{
+    "id": "df569371-7f9b-4487-806c-2c730145006f",
+    "filename": "Meaxic_TakeAStep_RAW_05_06",
+    "instrument": "cymbal",
+    "genre": "Rock",
+    "fname": "Meaxic_TakeAStep",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 1.3}}, {'name': 'panner', 'params': {'pan': -0.6}}, {'name': 'delay', 'params': {'delay_seconds': 0.07, 'feedback': 0.25, 'mix_ratio': 0.6}}, {'name': 'distortion', 'params': {'drive_db': 9.0}}, {'name': 'gain', 'params': {'gain_db': 3.0}}, {'name': 'limiter', 'params': {'threshold_db': -2.0, 'release_ms': 250.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -6.0, 'low_cutoff_freq': 120.0, 'low_q_factor': 1.0, 'mid_gain_db': -4.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 0.5, 'high_gain_db': -2.0, 'high_cutoff_freq': 7500.0, 'high_q_factor': 1.5}}, {'name': 'compressor', 'params': {'threshold_db': -18.0, 'ratio': 1.5, 'attack_ms': 7.0, 'release_ms': 50.0}}, {'name': 'reverb', 'params': {'room_size': 0.45, 'damping': 0.3, 'width': 0.4, 'mix_ratio': 0.1}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with Rock cymbal sounds and I want to know the mixing style used in it. Can you help me find the audio effect parameters that match it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The typical chain for a Rock cymbal mix starts with gain to set the input level, followed by equalization to shape the tone, compression for dynamic control, distortion to add character, delay for rhythmic depth, reverb for spatiality, panning for stereo placement, stereo widening to enhance width, and a limiter to prevent clipping. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For the gain, increase the level to ensure a healthy input. The equalizer should cut low frequencies to reduce rumble, gently cut mids to avoid boxiness, and slightly reduce highs to prevent harshness. The compressor should use a low ratio with a fast attack and medium release to control transients and even out the dynamics. The distortion should apply a light amount to add subtle warmth without over-saturation. The delay should have a short time with low feedback for a tight echo. The reverb should be subtle with a small room size and low mix to add natural ambience. The panner should place the cymbals slightly left to avoid clashing with other elements. The stereo widener should enhance the width without making the sound too wide. Finally, the limiter should be set just below 0 dB to prevent clipping while allowing natural dynamics.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.3
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.6
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.07,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.6
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 9.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 3.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -2.0,
+                        "release_ms": 250.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -6.0,
+                        "low_cutoff_freq": 120.0,
+                        "low_q_factor": 1.0,
+                        "mid_gain_db": -4.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 0.5,
+                        "high_gain_db": -2.0,
+                        "high_cutoff_freq": 7500.0,
+                        "high_q_factor": 1.5
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -18.0,
+                        "ratio": 1.5,
+                        "attack_ms": 7.0,
+                        "release_ms": 50.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.45,
+                        "damping": 0.3,
+                        "width": 0.4,
+                        "mix_ratio": 0.1
+                    }
+                }
+            ],
+            "content": "The mixing style for the Rock cymbal sounds includes a stereo widener to enhance spatial width, a panner to place the cymbals to the left, a short delay with light feedback for depth, a subtle distortion for warmth, a gain boost for level, a limiter to control peaks, an equalizer to cut low and mid frequencies while slightly reducing highs, a compressor for dynamic control, and a small reverb to add room ambience."
+        }
+    ]
+}

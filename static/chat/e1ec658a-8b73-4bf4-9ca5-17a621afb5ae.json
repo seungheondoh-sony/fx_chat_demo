@@ -1,0 +1,35 @@
+{
+    "id": "e1ec658a-8b73-4bf4-9ca5-17a621afb5ae",
+    "filename": "BigTroubles_Phantom_RAW_06_01",
+    "instrument": "male singer",
+    "genre": "Rock",
+    "fname": "BigTroubles_Phantom",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': -6.0, 'low_cutoff_freq': 110.0, 'low_q_factor': 2.0, 'mid_gain_db': -3.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 1.5, 'high_gain_db': -6.0, 'high_cutoff_freq': 6500.0, 'high_q_factor': 1.5}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference Rock male singer audio. Can you help me understand the mixing style and provide the audio effect parameters used?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1: Based on the reference Rock male singer audio, the typical effect chain includes Gain, Distortion, Equalizer, Compressor, Reverb, Delay, and Limiter. Step 2: Start by adjusting Gain to set a proper input level, then add subtle Distortion for warmth. Use the Equalizer to shape the tone, followed by a Compressor to control dynamics. Apply Reverb for space and Delay for depth, and finally use a Limiter to ensure the output does not clip.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -6.0,
+                        "low_cutoff_freq": 110.0,
+                        "low_q_factor": 2.0,
+                        "mid_gain_db": -3.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 1.5,
+                        "high_gain_db": -6.0,
+                        "high_cutoff_freq": 6500.0,
+                        "high_q_factor": 1.5
+                    }
+                }
+            ],
+            "content": "This is a typical EQ setup for a Rock male vocal mix. The low frequencies are rolled off below 110Hz at -6dB with a Q factor of 2.0 to reduce rumble. A gentle cut at 750Hz (-3dB, Q=1.5) helps reduce muddiness. Highs are rolled off above 6500Hz at -6dB with a Q factor of 1.5 to tame harshness. This creates a clear and balanced vocal presence."
+        }
+    ]
+}

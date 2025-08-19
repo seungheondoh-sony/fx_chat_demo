@@ -1,0 +1,92 @@
+{
+    "id": "9e6b0678-1601-40d6-935a-fb2991a899c2",
+    "filename": "FilthyBird_IdLikeToKnow_RAW_07_01",
+    "instrument": "distorted electric guitar",
+    "genre": "Rock",
+    "fname": "FilthyBird_IdLikeToKnow",
+    "fx_chain": "[{'name': 'limiter', 'params': {'threshold_db': -15.0, 'release_ms': 900.0}}, {'name': 'panner', 'params': {'pan': 0.8}}, {'name': 'equalizer', 'params': {'low_gain_db': 8.0, 'low_cutoff_freq': 120.0, 'low_q_factor': 0.6, 'mid_gain_db': -20.0, 'mid_cutoff_freq': 5500.0, 'mid_q_factor': 3.6, 'high_gain_db': -20.0, 'high_cutoff_freq': 17000.0, 'high_q_factor': 4.6}}, {'name': 'reverb', 'params': {'room_size': 0.25, 'damping': 0.2, 'width': 0.05, 'mix_ratio': 1.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.2, 'feedback': 0.01, 'mix_ratio': 0.4}}, {'name': 'compressor', 'params': {'threshold_db': -30.0, 'ratio': 3.0, 'attack_ms': 460.0, 'release_ms': 400.0}}, {'name': 'stereo_widener', 'params': {'width': 1.0}}, {'name': 'gain', 'params': {'gain_db': 6.0}}, {'name': 'distortion', 'params': {'drive_db': 10.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file of a Rock track with distorted electric guitar sounds, and I want to understand the mixing style and effects used. Can you provide the audio effect parameters that might be used in the reference track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the effects are likely ordered as gain, distortion, equalizer, compressor, panner, stereo widener, reverb, delay, and limiter. This sequence is typical for mixing distorted electric guitars, starting with signal boosting and shaping, followed by dynamic control, spatial placement, and final limiting. Step 2. For the parameter prediction plan: gain increases input level, distortion adds saturation with moderate drive, equalizer boosts lows and cuts mids/highs for clarity, compressor tames dynamics with a medium ratio and attack/release, panner places the signal in the stereo field, stereo widener slightly enhances width, reverb adds subtle depth, delay adds a short echo with low feedback, and limiter ensures the output doesn't clip.",
+            "tools": [
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -15.0,
+                        "release_ms": 900.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.8
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 8.0,
+                        "low_cutoff_freq": 120.0,
+                        "low_q_factor": 0.6,
+                        "mid_gain_db": -20.0,
+                        "mid_cutoff_freq": 5500.0,
+                        "mid_q_factor": 3.6,
+                        "high_gain_db": -20.0,
+                        "high_cutoff_freq": 17000.0,
+                        "high_q_factor": 4.6
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.25,
+                        "damping": 0.2,
+                        "width": 0.05,
+                        "mix_ratio": 1.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.2,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -30.0,
+                        "ratio": 3.0,
+                        "attack_ms": 460.0,
+                        "release_ms": 400.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 6.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 10.0
+                    }
+                }
+            ],
+            "content": "The plugin chain likely follows this order: gain, distortion, equalizer, compressor, panner, stereo widener, reverb, delay, and limiter. The gain boosts the signal, distortion adds grit, equalizer shapes the tone by boosting lows and cutting mids/highs, compressor smooths dynamics, panner spreads the sound, stereo widener enhances spatiality, reverb adds depth, delay introduces time-based effects, and limiter controls the final output level."
+        }
+    ]
+}

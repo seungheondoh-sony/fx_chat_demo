@@ -1,0 +1,72 @@
+{
+    "id": "ee8d3bf1-464c-4fbf-a40c-72db9b79f8e7",
+    "filename": "MusicDelta_FunkJazz_RAW_03_01",
+    "instrument": "electric piano",
+    "genre": "Jazz",
+    "fname": "MusicDelta_FunkJazz",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 1.3}}, {'name': 'gain', 'params': {'gain_db': 6.0}}, {'name': 'panner', 'params': {'pan': -0.5}}, {'name': 'delay', 'params': {'delay_seconds': 0.06, 'feedback': 0.01, 'mix_ratio': 0.4}}, {'name': 'limiter', 'params': {'threshold_db': -10.0, 'release_ms': 300.0}}, {'name': 'compressor', 'params': {'threshold_db': -11.0, 'ratio': 1.0, 'attack_ms': 1.0, 'release_ms': 175.0}}, {'name': 'reverb', 'params': {'room_size': 0.55, 'damping': 0.3, 'width': 0.35, 'mix_ratio': 0.8}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track with a Jazz electric piano. I want to know the mixing style and the audio effect parameters used in it. I am a beginner in audio production, so I need a simple explanation of the effects and their order."
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The effects are ordered as Gain, Panner, Stereo Widener, Compressor, Delay, Reverb, and Limiter. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Start with Gain to set an optimal input level, then use Panner for stereo placement. Apply Stereo Widener to enhance the stereo image. Use a Compressor to control dynamics with a gentle ratio. Add subtle Delay for depth, followed by Reverb for space and ambience. Finally, apply a Limiter to ensure the track doesn't exceed the desired output level.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.3
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 6.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.5
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.06,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "release_ms": 300.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -11.0,
+                        "ratio": 1.0,
+                        "attack_ms": 1.0,
+                        "release_ms": 175.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.55,
+                        "damping": 0.3,
+                        "width": 0.35,
+                        "mix_ratio": 0.8
+                    }
+                }
+            ],
+            "content": "The effects are applied in this order: 1. Gain boosts the volume by 6 dB. 2. Panner shifts the sound slightly to the left. 3. Stereo widener increases the stereo image to 1.3x. 4. Compressor gently controls dynamics with a 1:1 ratio. 5. Delay adds a subtle 60 ms tail with 1% feedback and 40% mix. 6. Reverb adds a small room-like space with 80% mix. 7. Limiter prevents clipping at -10 dB with a 300 ms release."
+        }
+    ]
+}

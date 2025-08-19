@@ -1,0 +1,78 @@
+{
+    "id": "a17e036c-e1fa-44fc-a1d2-7c96dc899826",
+    "filename": "Creepoid_OldTree_RAW_10_03",
+    "instrument": "shaker",
+    "genre": "Rock",
+    "fname": "Creepoid_OldTree",
+    "fx_chain": "[{'name': 'reverb', 'params': {'room_size': 0.4, 'damping': 0.5, 'width': 0.35, 'mix_ratio': 0.1}}, {'name': 'distortion', 'params': {'drive_db': 10.0}}, {'name': 'compressor', 'params': {'threshold_db': -12.0, 'ratio': 2.5, 'attack_ms': 19.0, 'release_ms': 175.0}}, {'name': 'gain', 'params': {'gain_db': -6.0}}, {'name': 'limiter', 'params': {'threshold_db': -2.0, 'release_ms': 250.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.08, 'feedback': 0.01, 'mix_ratio': 0.1}}, {'name': 'stereo_widener', 'params': {'width': 1.3}}, {'name': 'panner', 'params': {'pan': 0.5}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock shaker sounds, and I want to know the mixing style and the audio effect parameters used in it. Can you help me understand the processing chain?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the effects are ordered as Gain, Compressor, Distortion, Delay, Reverb, Stereo Widener, Panner, and Limiter. This sequence ensures the signal is properly leveled, dynamics are controlled, warmth is added, spatial effects are layered, and the final mix is clean and stereo-enhanced. Step 2. The FX parameter prediction plan involves adjusting the gain to set the input level, using the compressor to tame peaks with moderate threshold and ratio settings, applying distortion for harmonic richness, using a short delay for subtle depth, adding reverb with low mix for ambient texture, widening the stereo field moderately, panning for spatial placement, and finally limiting to ensure the output does not clip.",
+            "tools": [
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.4,
+                        "damping": 0.5,
+                        "width": 0.35,
+                        "mix_ratio": 0.1
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 10.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -12.0,
+                        "ratio": 2.5,
+                        "attack_ms": 19.0,
+                        "release_ms": 175.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -6.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -2.0,
+                        "release_ms": 250.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.08,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.1
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.3
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.5
+                    }
+                }
+            ],
+            "content": "The mixing chain starts with a gain reduction of 6 dB to bring the track to a balanced level. Then a compressor is used with a threshold of -12 dB and a ratio of 2.5 to control dynamics. A distortion plugin adds subtle drive of 10 dB for warmth. The reverb is applied with a small room size and low mix to add depth without overwhelming the sound. A short delay of 0.08 seconds and a feedback of 0.01 is used to add subtle spatiality. The stereo widener increases the width by 30% to enhance the stereo image. The sound is panned to the right by 50% for placement in the mix. Finally, a limiter with a threshold of -2 dB prevents clipping."
+        }
+    ]
+}

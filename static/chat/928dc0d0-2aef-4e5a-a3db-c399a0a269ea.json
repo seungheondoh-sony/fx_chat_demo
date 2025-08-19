@@ -1,0 +1,73 @@
+{
+    "id": "928dc0d0-2aef-4e5a-a3db-c399a0a269ea",
+    "filename": "Creepoid_OldTree_RAW_10_03",
+    "instrument": "shaker",
+    "genre": "Rock",
+    "fname": "Creepoid_OldTree",
+    "fx_chain": "[{'name': 'panner', 'params': {'pan': 0.1}}, {'name': 'reverb', 'params': {'room_size': 0.1, 'damping': 0.35, 'width': 0.85, 'mix_ratio': 0.8}}, {'name': 'delay', 'params': {'delay_seconds': 0.2, 'feedback': 0.25, 'mix_ratio': 0.3}}, {'name': 'compressor', 'params': {'threshold_db': -10.0, 'ratio': 5.5, 'attack_ms': 55.0, 'release_ms': 1000.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -16.0, 'low_cutoff_freq': 80.0, 'low_q_factor': 1.6, 'mid_gain_db': 4.0, 'mid_cutoff_freq': 4750.0, 'mid_q_factor': 1.1, 'high_gain_db': -16.0, 'high_cutoff_freq': 18000.0, 'high_q_factor': 3.6}}, {'name': 'distortion', 'params': {'drive_db': 6.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with Rock shaker sounds and I want to understand the mixing style used. Can you provide me with the audio effect parameters that are likely used in this track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the likely effect chain is: panner, reverb, delay, compressor, equalizer, and distortion. These effects are ordered to first position the sound in the stereo field, add space, create rhythmic depth, control dynamics, shape the frequency content, and add harmonic character. Step 2. For the FX parameter prediction plan: The panner should slightly shift the sound to the right for stereo positioning. Reverb should use a small room size with moderate damping, wide stereo width, and a balanced dry/wet mix to add subtle space. The delay should use a short delay time with low feedback and a moderate mix ratio to add subtle rhythmic depth. The compressor should have a moderate threshold, high ratio, fast attack, and long release to control dynamics effectively. The equalizer should cut low frequencies to reduce rumble, boost mid frequencies for clarity, and cut high frequencies to reduce harshness. Finally, the distortion should apply a moderate drive to add subtle harmonic content and warmth.",
+            "tools": [
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.1
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.1,
+                        "damping": 0.35,
+                        "width": 0.85,
+                        "mix_ratio": 0.8
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.2,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "ratio": 5.5,
+                        "attack_ms": 55.0,
+                        "release_ms": 1000.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -16.0,
+                        "low_cutoff_freq": 80.0,
+                        "low_q_factor": 1.6,
+                        "mid_gain_db": 4.0,
+                        "mid_cutoff_freq": 4750.0,
+                        "mid_q_factor": 1.1,
+                        "high_gain_db": -16.0,
+                        "high_cutoff_freq": 18000.0,
+                        "high_q_factor": 3.6
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 6.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the Rock shaker sounds involves a panner for slight stereo placement, a reverb with a small room size for subtle space, a short delay for rhythmic depth, a compressor to control dynamics, an equalizer to shape the frequency balance, and a distortion unit to add character. The effect order is panner \u2192 reverb \u2192 delay \u2192 compressor \u2192 equalizer \u2192 distortion."
+        }
+    ]
+}

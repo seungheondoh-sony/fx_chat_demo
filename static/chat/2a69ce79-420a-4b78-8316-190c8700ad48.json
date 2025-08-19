@@ -1,0 +1,77 @@
+{
+    "id": "2a69ce79-420a-4b78-8316-190c8700ad48",
+    "filename": "DreamersOfTheGhetto_HeavyLove_RAW_04_02",
+    "instrument": "tambourine",
+    "genre": "Pop",
+    "fname": "DreamersOfTheGhetto_HeavyLove",
+    "fx_chain": "[{'name': 'panner', 'params': {'pan': 0.4}}, {'name': 'stereo_widener', 'params': {'width': 1.3}}, {'name': 'limiter', 'params': {'threshold_db': -5.0, 'release_ms': 250.0}}, {'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.55, 'width': 0.45, 'mix_ratio': 0.8}}, {'name': 'delay', 'params': {'delay_seconds': 0.2, 'feedback': 0.01, 'mix_ratio': 0.5}}, {'name': 'gain', 'params': {'gain_db': 6.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 1.0, 'low_cutoff_freq': 110.0, 'low_q_factor': 1.5, 'mid_gain_db': 6.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 2.0, 'high_gain_db': -2.0, 'high_cutoff_freq': 3500.0, 'high_q_factor': 3.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Pop-style tambourine sounds and I want to know the mixing style used. Can you provide the audio effect parameters for this reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The effects used in the Pop-style tambourine mix are ordered as follows: gain, equalizer, panner, stereo_widener, delay, reverb, limiter. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The gain should be used to increase the overall level of the tambourine. The equalizer should boost the low and mid frequencies to enhance the body and presence of the tambourine, while slightly cutting the high frequencies to reduce harshness. The panner should be set to a moderate position to place the tambourine in the stereo field. The stereo_widener should be used to enhance the stereo width without overwidening. The delay should have a short delay time with minimal feedback for subtle echoes. The reverb should add a sense of space with a small room size and moderate mix ratio. Finally, the limiter should be used to prevent clipping and control the output level.",
+            "tools": [
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.4
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.3
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -5.0,
+                        "release_ms": 250.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.55,
+                        "width": 0.45,
+                        "mix_ratio": 0.8
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.2,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.5
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 6.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 1.0,
+                        "low_cutoff_freq": 110.0,
+                        "low_q_factor": 1.5,
+                        "mid_gain_db": 6.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 2.0,
+                        "high_gain_db": -2.0,
+                        "high_cutoff_freq": 3500.0,
+                        "high_q_factor": 3.0
+                    }
+                }
+            ],
+            "content": "The plugin chain for the Pop tambourine mix includes a panner (pan = 0.4), stereo widener (width = 1.3), limiter (threshold = -5 dB, release = 250 ms), reverb (room size = 0.3, mix ratio = 0.8), delay (0.2 seconds, mix ratio = 0.5), gain (6 dB), and an equalizer with boosted lows (110 Hz, 1.5 Q, +1 dB), enhanced mids (750 Hz, 2 Q, +6 dB), and slightly cut highs (3500 Hz, 3 Q, -2 dB)."
+        }
+    ]
+}

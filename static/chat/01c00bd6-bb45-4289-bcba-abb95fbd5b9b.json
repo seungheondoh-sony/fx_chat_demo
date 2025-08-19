@@ -1,0 +1,62 @@
+{
+    "id": "01c00bd6-bb45-4289-bcba-abb95fbd5b9b",
+    "filename": "AimeeNorwich_Flying_RAW_01_05",
+    "instrument": "toms",
+    "genre": "World/Folk",
+    "fname": "AimeeNorwich_Flying",
+    "fx_chain": "[{'name': 'reverb', 'params': {'room_size': 0.8, 'damping': 0.4, 'width': 0.85, 'mix_ratio': 0.5}}, {'name': 'stereo_widener', 'params': {'width': 1.3}}, {'name': 'equalizer', 'params': {'low_gain_db': 14.0, 'low_cutoff_freq': 140.0, 'low_q_factor': 2.6, 'mid_gain_db': 20.0, 'mid_cutoff_freq': 4750.0, 'mid_q_factor': 3.1, 'high_gain_db': 2.0, 'high_cutoff_freq': 14000.0, 'high_q_factor': 2.6}}, {'name': 'panner', 'params': {'pan': 0.3}}, {'name': 'gain', 'params': {'gain_db': -12.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with World/Folk toms and want to know the mixing style used. Can you provide the audio effect parameters used in this kind of mix?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The chain includes gain, distortion, compressor, delay, limiter, panner, stereo_widener, equalizer, and reverb. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Start with gain to set the input level, use distortion for subtle saturation if needed, apply compression to control dynamics, add delay for depth, use a limiter to prevent clipping, pan for stereo placement, widen the stereo field, use EQ to shape the frequency response, and add reverb for spatial character.",
+            "tools": [
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.8,
+                        "damping": 0.4,
+                        "width": 0.85,
+                        "mix_ratio": 0.5
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.3
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 14.0,
+                        "low_cutoff_freq": 140.0,
+                        "low_q_factor": 2.6,
+                        "mid_gain_db": 20.0,
+                        "mid_cutoff_freq": 4750.0,
+                        "mid_q_factor": 3.1,
+                        "high_gain_db": 2.0,
+                        "high_cutoff_freq": 14000.0,
+                        "high_q_factor": 2.6
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.3
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -12.0
+                    }
+                }
+            ],
+            "content": "The mixing style for World/Folk toms includes reverb with a medium room size, stereo widening for spatial depth, EQ to enhance low and mid frequencies, panning for placement, and a gain adjustment for volume balance."
+        }
+    ]
+}

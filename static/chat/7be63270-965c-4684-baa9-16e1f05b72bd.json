@@ -1,0 +1,61 @@
+{
+    "id": "7be63270-965c-4684-baa9-16e1f05b72bd",
+    "filename": "Meaxic_TakeAStep_RAW_05_06",
+    "instrument": "cymbal",
+    "genre": "Rock",
+    "fname": "Meaxic_TakeAStep",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.05, 'feedback': 0.25, 'mix_ratio': 0.3}}, {'name': 'distortion', 'params': {'drive_db': 1.0}}, {'name': 'stereo_widener', 'params': {'width': 1.4}}, {'name': 'gain', 'params': {'gain_db': -5.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 1.0, 'low_cutoff_freq': 100.0, 'low_q_factor': 1.5, 'mid_gain_db': -2.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 1.5, 'high_gain_db': -3.0, 'high_cutoff_freq': 2500.0, 'high_q_factor': 1.5}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Rock cymbal sound, and I want to understand the mixing style used. Can you provide the audio effect parameters used in the mix?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The cymbal mix likely follows a standard processing chain: gain, distortion, equalizer, stereo widener, delay. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The gain stage should be used to bring the cymbal to an appropriate volume level. The distortion adds subtle saturation without overdriving the sound. The equalizer is used to boost low frequencies slightly, cut mids to reduce boxiness, and roll off harsh highs. The stereo widener is used to enhance the cymbal's stereo presence. Finally, a short delay is applied to add depth and spatial character.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.05,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 1.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -5.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 1.0,
+                        "low_cutoff_freq": 100.0,
+                        "low_q_factor": 1.5,
+                        "mid_gain_db": -2.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 1.5,
+                        "high_gain_db": -3.0,
+                        "high_cutoff_freq": 2500.0,
+                        "high_q_factor": 1.5
+                    }
+                }
+            ],
+            "content": "The mixing style for the Rock cymbal uses a plugin chain starting with a subtle distortion to add grit, followed by an equalizer to shape the frequency response with a low shelf boost, mid-frequency cut, and high-frequency cut. A stereo widener enhances the spatial width, a short delay adds depth, and a gain stage ensures proper volume. Parameters are set for a balanced, aggressive cymbal sound."
+        }
+    ]
+}

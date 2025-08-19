@@ -1,0 +1,78 @@
+{
+    "id": "4cc53646-4df9-4486-9a55-a3bc89e56b87",
+    "filename": "PortStWillow_StayEven_RAW_03_06",
+    "instrument": "kick drum",
+    "genre": "Singer/Songwriter",
+    "fname": "PortStWillow_StayEven",
+    "fx_chain": "[{'name': 'reverb', 'params': {'room_size': 0.5, 'damping': 0.8, 'width': 0.7, 'mix_ratio': 0.4}}, {'name': 'distortion', 'params': {'drive_db': 2.0}}, {'name': 'limiter', 'params': {'threshold_db': -1.0, 'release_ms': 650.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -20.0, 'low_cutoff_freq': 180.0, 'low_q_factor': 5.1, 'mid_gain_db': -20.0, 'mid_cutoff_freq': 1000.0, 'mid_q_factor': 5.1, 'high_gain_db': 16.0, 'high_cutoff_freq': 4000.0, 'high_q_factor': 4.1}}, {'name': 'stereo_widener', 'params': {'width': 0.7}}, {'name': 'panner', 'params': {'pan': 0.9}}, {'name': 'compressor', 'params': {'threshold_db': -20.0, 'ratio': 1.0, 'attack_ms': 410.0, 'release_ms': 450.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Singer/Songwriter kick drum sounds. Can you tell me what audio effect parameters were used in the mixing of this audio?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. Based on the reference audio and previous analysis, the mixing chain includes an equalizer, compressor, distortion, reverb, stereo widener, panner, and limiter in that order. Step 2. The parameter prediction plan involves using the equalizer to clean up low and mid frequencies and enhance high frequencies, the compressor to manage dynamic range with a gentle ratio, the distortion for subtle saturation, the reverb to add depth and space, the stereo widener to broaden the stereo image, the panner for stereo positioning, and the limiter to ensure the final output stays within a desired loudness range.",
+            "tools": [
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.5,
+                        "damping": 0.8,
+                        "width": 0.7,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 2.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -1.0,
+                        "release_ms": 650.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -20.0,
+                        "low_cutoff_freq": 180.0,
+                        "low_q_factor": 5.1,
+                        "mid_gain_db": -20.0,
+                        "mid_cutoff_freq": 1000.0,
+                        "mid_q_factor": 5.1,
+                        "high_gain_db": 16.0,
+                        "high_cutoff_freq": 4000.0,
+                        "high_q_factor": 4.1
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.7
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.9
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "ratio": 1.0,
+                        "attack_ms": 410.0,
+                        "release_ms": 450.0
+                    }
+                }
+            ],
+            "content": "The mixing chain includes an equalizer to cut low and mid frequencies while boosting high frequencies, followed by a compressor to control dynamics, a distortion unit for subtle drive, a reverb for depth, a stereo widener to enhance spatiality, a panner to shift the signal slightly left/right, and a limiter for final level control. The settings are tailored for a clean and open Singer/Songwriter kick drum sound."
+        }
+    ]
+}

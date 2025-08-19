@@ -1,0 +1,54 @@
+{
+    "id": "56ec12b7-5c24-41f0-b1f5-2fe3ecd9ff82",
+    "filename": "FruitCathedral_KeepMeRunnin_RAW_04_01",
+    "instrument": "vocalists",
+    "genre": "Singer/Songwriter",
+    "fname": "FruitCathedral_KeepMeRunnin",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -14.0, 'ratio': 2.5, 'attack_ms': 12.0, 'release_ms': 125.0}}, {'name': 'distortion', 'params': {'drive_db': 8.0}}, {'name': 'panner', 'params': {'pan': -0.5}}, {'name': 'stereo_widener', 'params': {'width': 1.3}}, {'name': 'gain', 'params': {'gain_db': -4.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I want to know the mixing style of my reference audio, which features a Singer/Songwriter vocalist. Can you tell me the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1: From the reference audio, the effect chain includes gain, distortion, compressor, panner, stereo_widener, and reverb. The effects are arranged in a typical mixing order to shape the vocal signal. Step 2: For the FX parameter prediction plan, start with gain to set a consistent input level. Apply a subtle distortion after gain to add warmth, then use a compressor to manage dynamics. Adjust panning for placement in the stereo field, apply stereo widening to enhance spatiality, and add reverb to create a sense of space.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -14.0,
+                        "ratio": 2.5,
+                        "attack_ms": 12.0,
+                        "release_ms": 125.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 8.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.5
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.3
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -4.0
+                    }
+                }
+            ],
+            "content": "The mixing style involves a compressor to control dynamic range with a threshold of -14 dB and a ratio of 2.5:1, followed by a subtle distortion for warmth at 8 dB drive. The sound is panned slightly left (-0.5), widened to 1.3 for a broader stereo image, and finally adjusted with a -4 dB gain to balance the level."
+        }
+    ]
+}

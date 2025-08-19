@@ -1,0 +1,36 @@
+{
+    "id": "088fb6c4-2aef-43d9-af00-9a6127c43d48",
+    "filename": "Creepoid_OldTree_RAW_10_03",
+    "instrument": "shaker",
+    "genre": "Rock",
+    "fname": "Creepoid_OldTree",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': -6.0}}, {'name': 'compressor', 'params': {'threshold_db': -20.0, 'ratio': 1.5, 'attack_ms': 28.0, 'release_ms': 50.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track with Rock shaker sounds, and I want to understand the mixing style used in it. Can you help me identify the audio effect parameters applied to it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Based on typical Rock shaker processing, the likely effect chain is: gain, distortion, compressor, delay, reverb, limiter. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For gain, slightly reduce the level to make room for other effects; for distortion, apply mild saturation to add body; for compressor, maintain dynamic control with a moderate ratio and fast attack; for delay, use short delay times with low feedback for rhythmic depth; for reverb, add subtle space with low mix ratio and small room size; for limiter, ensure the final output does not clip while preserving transients.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -6.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "ratio": 1.5,
+                        "attack_ms": 28.0,
+                        "release_ms": 50.0
+                    }
+                }
+            ],
+            "content": "The mixing style involves a gain reduction of -6 dB to lower the overall level slightly, followed by a gentle compressor with a threshold of -20 dB, a 1.5:1 ratio, 28 ms attack, and 50 ms release to control dynamics without over-processing. This setup helps maintain the natural punch and clarity of the Rock shaker."
+        }
+    ]
+}

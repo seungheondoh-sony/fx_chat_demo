@@ -1,0 +1,77 @@
+{
+    "id": "86f7b6b1-2978-450f-a8f9-66a8f4266b69",
+    "filename": "Grants_PunchDrunk_RAW_03_01",
+    "instrument": "male rapper",
+    "genre": "Rap",
+    "fname": "Grants_PunchDrunk",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -40.0, 'ratio': 2.5, 'attack_ms': 325.0, 'release_ms': 350.0}}, {'name': 'panner', 'params': {'pan': -0.8}}, {'name': 'equalizer', 'params': {'low_gain_db': -2.0, 'low_cutoff_freq': 80.0, 'low_q_factor': 2.6, 'mid_gain_db': -18.0, 'mid_cutoff_freq': 3250.0, 'mid_q_factor': 0.6, 'high_gain_db': -6.0, 'high_cutoff_freq': 17000.0, 'high_q_factor': 5.1}}, {'name': 'stereo_widener', 'params': {'width': 0.4}}, {'name': 'reverb', 'params': {'room_size': 0.85, 'damping': 0.05, 'width': 0.65, 'mix_ratio': 0.2}}, {'name': 'distortion', 'params': {'drive_db': 6.0}}, {'name': 'gain', 'params': {'gain_db': -18.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file of a male rapper and want to know the mixing style. Can you provide me with the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the identified audio effects in the chain are: compressor, panner, equalizer, stereo_widener, reverb, distortion, and gain. Step 2. The FX parameter prediction plan involves adjusting the compressor to control dynamics with a moderate threshold and ratio, using the panner to position the signal in the stereo field, applying the equalizer to shape the frequency response with cuts or boosts in the low, mid, and high bands, increasing the stereo width with the stereo_widener, adding a subtle sense of space with reverb, introducing harmonic content with distortion, and finally adjusting the overall volume with the gain.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -40.0,
+                        "ratio": 2.5,
+                        "attack_ms": 325.0,
+                        "release_ms": 350.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.8
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -2.0,
+                        "low_cutoff_freq": 80.0,
+                        "low_q_factor": 2.6,
+                        "mid_gain_db": -18.0,
+                        "mid_cutoff_freq": 3250.0,
+                        "mid_q_factor": 0.6,
+                        "high_gain_db": -6.0,
+                        "high_cutoff_freq": 17000.0,
+                        "high_q_factor": 5.1
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.4
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.85,
+                        "damping": 0.05,
+                        "width": 0.65,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 6.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -18.0
+                    }
+                }
+            ],
+            "content": "The reference audio uses a compressor to control dynamics with a threshold of -40 dB and a 2.5:1 ratio. The signal is panned left (-0.8). An equalizer cuts low (2 dB at 80 Hz), mid (18 dB at 3.25 kHz), and high frequencies (6 dB at 17 kHz). A stereo widener increases width slightly (0.4). Reverb adds a small room effect with 85% room size and 20% mix ratio. A light distortion adds warmth (6 dB drive), and a final gain reduces overall level by 18 dB."
+        }
+    ]
+}

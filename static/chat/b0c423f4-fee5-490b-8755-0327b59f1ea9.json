@@ -1,0 +1,33 @@
+{
+    "id": "b0c423f4-fee5-490b-8755-0327b59f1ea9",
+    "filename": "Snowmine_Curfews_RAW_08_01",
+    "instrument": "clean electric guitar",
+    "genre": "Pop",
+    "fname": "Snowmine_Curfews",
+    "fx_chain": "[{'name': 'panner', 'params': {'pan': 0.2}}, {'name': 'distortion', 'params': {'drive_db': 4.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Pop clean electric guitar sounds. Can you tell me the mixing style and the audio effect parameters used in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The typical chain for a Pop clean electric guitar includes: gain, equalizer, distortion, compressor, reverb, delay, stereo_widener, and limiter. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The gain will be set to a moderate level to ensure a clean signal. The equalizer will boost the highs slightly for brightness and cut the lows for clarity. The distortion will be subtle to add warmth. The compressor will be set with a medium threshold and ratio to control dynamics. The reverb will be light with a small room size for depth. The delay will have a short time and low feedback for a clean echo. The stereo_widener will be used to enhance the stereo field. The limiter will be set to prevent clipping while maintaining headroom.",
+            "tools": [
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.2
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 4.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the Pop clean electric guitar typically uses a subtle distortion and panning to create a bright and centered sound. A panner is used to slightly place the guitar in the stereo field (20% right), and a light distortion adds warmth without overdriving the signal (4 dB drive)."
+        }
+    ]
+}

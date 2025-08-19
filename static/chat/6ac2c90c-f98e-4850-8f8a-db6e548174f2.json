@@ -1,0 +1,92 @@
+{
+    "id": "6ac2c90c-f98e-4850-8f8a-db6e548174f2",
+    "filename": "FilthyBird_IdLikeToKnow_RAW_07_01",
+    "instrument": "distorted electric guitar",
+    "genre": "Rock",
+    "fname": "FilthyBird_IdLikeToKnow",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -20.0, 'ratio': 5.5, 'attack_ms': 440.0, 'release_ms': 950.0}}, {'name': 'reverb', 'params': {'room_size': 0.6, 'damping': 0.05, 'width': 0.15, 'mix_ratio': 0.8}}, {'name': 'panner', 'params': {'pan': -0.6}}, {'name': 'gain', 'params': {'gain_db': -10.0}}, {'name': 'limiter', 'params': {'threshold_db': -17.0, 'release_ms': 600.0}}, {'name': 'stereo_widener', 'params': {'width': 0.6}}, {'name': 'distortion', 'params': {'drive_db': 20.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.4, 'feedback': 0.01, 'mix_ratio': 0.4}}, {'name': 'equalizer', 'params': {'low_gain_db': -6.0, 'low_cutoff_freq': 280.0, 'low_q_factor': 1.1, 'mid_gain_db': -6.0, 'mid_cutoff_freq': 4000.0, 'mid_q_factor': 1.1, 'high_gain_db': -16.0, 'high_cutoff_freq': 19000.0, 'high_q_factor': 0.1}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of Rock distorted electric guitar sounds. Can you tell me the mixing style and the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are: gain, distortion, equalizer, delay, reverb, stereo widener, panner, compressor, limiter. Step 2. The FX parameter prediction plan involves increasing gain to set the signal level, applying distortion for harmonic content, using the equalizer to carve out space in the frequency spectrum, adding subtle delay for echo depth, incorporating reverb for spatial characteristics, widening the stereo image, panning to position the sound, compressing to control dynamics, and limiting to ensure the output remains within a safe range.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "ratio": 5.5,
+                        "attack_ms": 440.0,
+                        "release_ms": 950.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.6,
+                        "damping": 0.05,
+                        "width": 0.15,
+                        "mix_ratio": 0.8
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.6
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -10.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -17.0,
+                        "release_ms": 600.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.6
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 20.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.4,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -6.0,
+                        "low_cutoff_freq": 280.0,
+                        "low_q_factor": 1.1,
+                        "mid_gain_db": -6.0,
+                        "mid_cutoff_freq": 4000.0,
+                        "mid_q_factor": 1.1,
+                        "high_gain_db": -16.0,
+                        "high_cutoff_freq": 19000.0,
+                        "high_q_factor": 0.1
+                    }
+                }
+            ],
+            "content": "The mixing style involves compressing the signal to control dynamics, adding distortion for overdrive, equalizing to balance frequencies, adding a subtle delay and reverb for depth, widening the stereo image, adjusting the pan position, applying a limiter to prevent clipping, and adjusting the overall gain. The effect chain includes a compressor, distortion, equalizer, delay, reverb, stereo widener, panner, limiter, and gain."
+        }
+    ]
+}

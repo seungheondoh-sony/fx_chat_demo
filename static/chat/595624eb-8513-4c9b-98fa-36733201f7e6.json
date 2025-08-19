@@ -1,0 +1,67 @@
+{
+    "id": "595624eb-8513-4c9b-98fa-36733201f7e6",
+    "filename": "TablaBreakbeatScience_RockSteady_RAW_01_01",
+    "instrument": "drum machine",
+    "genre": "Electronic/Fusion",
+    "fname": "TablaBreakbeatScience_RockSteady",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': -2.0, 'low_cutoff_freq': 80.0, 'low_q_factor': 2.5, 'mid_gain_db': -5.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 3.0, 'high_gain_db': -6.0, 'high_cutoff_freq': 4000.0, 'high_q_factor': 3.0}}, {'name': 'gain', 'params': {'gain_db': -6.0}}, {'name': 'compressor', 'params': {'threshold_db': -16.0, 'ratio': 2.0, 'attack_ms': 15.0, 'release_ms': 100.0}}, {'name': 'reverb', 'params': {'room_size': 0.55, 'damping': 0.45, 'width': 0.3, 'mix_ratio': 0.7}}, {'name': 'delay', 'params': {'delay_seconds': 0.19, 'feedback': 0.25, 'mix_ratio': 0.1}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Electronic/Fusion drum machine sounds. Can you tell me the mixing style and the audio effect parameters used in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the audio effects are ordered as equalizer, gain, compressor, reverb, and delay in the chain. Step 2. The FX parameter prediction plan involves: (1) using the equalizer to carve out space by adjusting low, mid, and high bands, (2) applying gain for volume balancing, (3) using the compressor to tame dynamics with a threshold and ratio, (4) adding reverb to create a sense of space with room size and mix ratio, and (5) incorporating a short delay with low feedback and mix to add subtle rhythmic texture.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -2.0,
+                        "low_cutoff_freq": 80.0,
+                        "low_q_factor": 2.5,
+                        "mid_gain_db": -5.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 3.0,
+                        "high_gain_db": -6.0,
+                        "high_cutoff_freq": 4000.0,
+                        "high_q_factor": 3.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -6.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -16.0,
+                        "ratio": 2.0,
+                        "attack_ms": 15.0,
+                        "release_ms": 100.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.55,
+                        "damping": 0.45,
+                        "width": 0.3,
+                        "mix_ratio": 0.7
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.19,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.1
+                    }
+                }
+            ],
+            "content": "The mixing style uses a 5-band equalizer to reduce low, mid, and high frequencies for clarity, followed by a gain stage for level adjustment. A compressor with a moderate ratio is used for dynamic control. Reverb adds subtle spatial depth, and a short delay creates a slight echo effect for rhythmic texture."
+        }
+    ]
+}

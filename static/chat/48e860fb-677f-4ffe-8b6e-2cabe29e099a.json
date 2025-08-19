@@ -1,0 +1,58 @@
+{
+    "id": "48e860fb-677f-4ffe-8b6e-2cabe29e099a",
+    "filename": "MutualBenefit_NotForNothing_RAW_04_01",
+    "instrument": "acoustic guitar",
+    "genre": "Singer/Songwriter",
+    "fname": "MutualBenefit_NotForNothing",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 1.4}}, {'name': 'limiter', 'params': {'threshold_db': -7.0, 'release_ms': 250.0}}, {'name': 'gain', 'params': {'gain_db': -20.0}}, {'name': 'compressor', 'params': {'threshold_db': -30.0, 'ratio': 1.0, 'attack_ms': 5.0, 'release_ms': 600.0}}, {'name': 'reverb', 'params': {'room_size': 0.05, 'damping': 0.25, 'width': 0.8, 'mix_ratio': 0.7}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Singer/Songwriter acoustic guitar track. Can you help me identify the mixing style and the audio effects used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. The reference audio appears to be a clean, natural acoustic mix with subtle effects. The typical chain for such a mix usually starts with gain to set the input level, followed by a compressor for dynamic control, reverb to add space, stereo widener for spatial enhancement, and a limiter for final level control. Step 2. For gain, slightly reduce or boost to match the source level. The compressor should have a gentle ratio and threshold to preserve dynamics. Reverb should use a small room size with low damping for a natural feel. The stereo widener should subtly enhance the stereo image without overdoing it. The limiter should be set to prevent clipping while preserving headroom.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -7.0,
+                        "release_ms": 250.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -20.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -30.0,
+                        "ratio": 1.0,
+                        "attack_ms": 5.0,
+                        "release_ms": 600.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.05,
+                        "damping": 0.25,
+                        "width": 0.8,
+                        "mix_ratio": 0.7
+                    }
+                }
+            ],
+            "content": "The mixing style focuses on a clean, natural acoustic sound with subtle effects. The signal starts with a gain adjustment to set the level, followed by a light compressor to maintain dynamic control. A small room reverb adds depth, while a stereo widener enhances the spatial feel. A limiter ensures the track stays within a safe level range."
+        }
+    ]
+}

@@ -1,0 +1,92 @@
+{
+    "id": "faa2c9c6-5b1e-4a1d-8f4a-ef5992989321",
+    "filename": "TablaBreakbeatScience_Vger_RAW_09_02",
+    "instrument": "tabla",
+    "genre": "Electronic/Fusion",
+    "fname": "TablaBreakbeatScience_Vger",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.18, 'feedback': 0.01, 'mix_ratio': 0.2}}, {'name': 'distortion', 'params': {'drive_db': 5.0}}, {'name': 'compressor', 'params': {'threshold_db': -12.0, 'ratio': 2.0, 'attack_ms': 2.0, 'release_ms': 175.0}}, {'name': 'gain', 'params': {'gain_db': -2.0}}, {'name': 'panner', 'params': {'pan': -0.5}}, {'name': 'limiter', 'params': {'threshold_db': -5.0, 'release_ms': 75.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 4.0, 'low_cutoff_freq': 100.0, 'low_q_factor': 0.5, 'mid_gain_db': 6.0, 'mid_cutoff_freq': 500.0, 'mid_q_factor': 3.0, 'high_gain_db': -5.0, 'high_cutoff_freq': 3000.0, 'high_q_factor': 0.5}}, {'name': 'reverb', 'params': {'room_size': 0.45, 'damping': 0.3, 'width': 0.3, 'mix_ratio': 0.4}}, {'name': 'stereo_widener', 'params': {'width': 1.2}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with Electronic/Fusion tabla sounds. I want to know the mixing style and the audio effect parameters used in the track. Can you help me with that?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are: gain, distortion, equalizer, compressor, panner, delay, reverb, stereo_widener, limiter. Step 2. The FX parameter prediction plan starts with a slight gain adjustment to set the input level. Distortion is applied with a moderate drive to add warmth without over-saturation. The equalizer will boost low and mid frequencies while cutting high frequencies to shape the tabla's tone. The compressor will control dynamics with a moderate threshold and ratio, fast attack, and medium release. The panner will place the sound in the left stereo field. The delay will add subtle depth with a short time and low feedback. Reverb will create a small room ambiance with moderate mix and width. The stereo widener will enhance spatial width slightly. Finally, the limiter will ensure the output doesn't exceed safe levels with a fast release.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.18,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 5.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -12.0,
+                        "ratio": 2.0,
+                        "attack_ms": 2.0,
+                        "release_ms": 175.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -2.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.5
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -5.0,
+                        "release_ms": 75.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 4.0,
+                        "low_cutoff_freq": 100.0,
+                        "low_q_factor": 0.5,
+                        "mid_gain_db": 6.0,
+                        "mid_cutoff_freq": 500.0,
+                        "mid_q_factor": 3.0,
+                        "high_gain_db": -5.0,
+                        "high_cutoff_freq": 3000.0,
+                        "high_q_factor": 0.5
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.45,
+                        "damping": 0.3,
+                        "width": 0.3,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                }
+            ],
+            "content": "The mixing style for the Electronic/Fusion tabla sounds includes a structured plugin chain. The signal starts with a subtle gain reduction, followed by a distortion to add warmth. A high-pass and mid-range boost via an equalizer shape the tone, while a compressor controls dynamics. A panner places the sound in the left stereo field. A short delay adds depth, and reverb creates a small room ambiance. Finally, a limiter ensures the output stays within safe levels, and a stereo widener enhances the spatial width."
+        }
+    ]
+}

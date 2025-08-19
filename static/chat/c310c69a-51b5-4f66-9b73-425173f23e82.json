@@ -1,0 +1,92 @@
+{
+    "id": "c310c69a-51b5-4f66-9b73-425173f23e82",
+    "filename": "DreamersOfTheGhetto_HeavyLove_RAW_04_02",
+    "instrument": "tambourine",
+    "genre": "Pop",
+    "fname": "DreamersOfTheGhetto_HeavyLove",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.65, 'feedback': 0.01, 'mix_ratio': 0.2}}, {'name': 'gain', 'params': {'gain_db': -20.0}}, {'name': 'limiter', 'params': {'threshold_db': -4.0, 'release_ms': 550.0}}, {'name': 'panner', 'params': {'pan': -0.8}}, {'name': 'equalizer', 'params': {'low_gain_db': 4.0, 'low_cutoff_freq': 220.0, 'low_q_factor': 0.1, 'mid_gain_db': -18.0, 'mid_cutoff_freq': 5500.0, 'mid_q_factor': 5.6, 'high_gain_db': 2.0, 'high_cutoff_freq': 4000.0, 'high_q_factor': 2.6}}, {'name': 'compressor', 'params': {'threshold_db': -5.0, 'ratio': 4.0, 'attack_ms': 155.0, 'release_ms': 750.0}}, {'name': 'distortion', 'params': {'drive_db': 12.0}}, {'name': 'reverb', 'params': {'room_size': 0.7, 'damping': 0.4, 'width': 0.2, 'mix_ratio': 0.3}}, {'name': 'stereo_widener', 'params': {'width': 0.8}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Pop-style tambourine sounds. Can you help me understand the mixing style and the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The typical chain for a Pop tambourine includes panning, EQ, compression, gain, distortion, delay, reverb, stereo widening, and limiting. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Start with panning for stereo placement, use a low shelf to enhance body, a mid cut to reduce harshness, and a high shelf for brightness. Apply light compression to control dynamics, reduce gain for level matching, add mild distortion for character, use delay for rhythmic interest, reverb for space, stereo widening for width, and a limiter to ensure clean output.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.65,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -20.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -4.0,
+                        "release_ms": 550.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.8
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 4.0,
+                        "low_cutoff_freq": 220.0,
+                        "low_q_factor": 0.1,
+                        "mid_gain_db": -18.0,
+                        "mid_cutoff_freq": 5500.0,
+                        "mid_q_factor": 5.6,
+                        "high_gain_db": 2.0,
+                        "high_cutoff_freq": 4000.0,
+                        "high_q_factor": 2.6
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -5.0,
+                        "ratio": 4.0,
+                        "attack_ms": 155.0,
+                        "release_ms": 750.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 12.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.7,
+                        "damping": 0.4,
+                        "width": 0.2,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.8
+                    }
+                }
+            ],
+            "content": "The mixing style emphasizes clarity and spatial depth for a Pop tambourine. The signal is first panned hard left (-0.8) for placement. A low shelf EQ boosts 220 Hz by 4 dB to enhance body, while a mid cut at 5500 Hz (-18 dB) reduces harshness. High frequencies (4000 Hz) are slightly boosted for brightness. Light compression (-5 dB threshold, 4:1 ratio) controls dynamics. The gain is reduced by 20 dB for level matching. A subtle delay (0.65 seconds, 20% mix) adds rhythm, while reverb (room size 0.7, 30% mix) gives space. A limiter (-4 dB threshold) ensures clean output. A stereo widener increases width to 0.8. Distortion adds mild character."
+        }
+    ]
+}

@@ -1,0 +1,42 @@
+{
+    "id": "496a870c-29c5-4395-908e-26512b5efd28",
+    "filename": "AimeeNorwich_Child_RAW_01_07",
+    "instrument": "toms",
+    "genre": "Singer/Songwriter",
+    "fname": "AimeeNorwich_Child",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 6.0}}, {'name': 'panner', 'params': {'pan': -0.3}}, {'name': 'compressor', 'params': {'threshold_db': -5.0, 'ratio': 4.0, 'attack_ms': 80.0, 'release_ms': 550.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of Singer/Songwriter toms and want to know the mixing style and effect parameters used. Can you help me?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. Based on the reference audio of Singer/Songwriter toms, the typical effect order in the chain is likely to be: gain (for level adjustment), distortion (for warmth), equalizer (for tonal shaping), compressor (for dynamic control), delay (for spatial depth), reverb (for ambience), stereo widener (for spatial enhancement), panner (for stereo placement), and limiter (for final level control). Step 2. For the FX parameter prediction plan: Gain should be adjusted to bring the toms to an appropriate level without clipping. Distortion should be set to a low drive for subtle saturation. Equalizer can be used to boost low-mids for body and cut harsh frequencies in the mids. Compressor should be set with a moderate threshold and ratio for dynamic control while retaining punch. Delay should use short delay times with low feedback for a natural echo effect. Reverb should be subtle with a small room size and low mix to add depth without overwhelming the toms. Stereo widener should be used to widen the stereo image slightly. Panner should be used to place the toms in the stereo field. Limiter should be set with a threshold just below 0 dBFS to prevent clipping.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 6.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.3
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -5.0,
+                        "ratio": 4.0,
+                        "attack_ms": 80.0,
+                        "release_ms": 550.0
+                    }
+                }
+            ],
+            "content": "The suggested plugin chain starts with a distortion effect with 6 dB of drive to add subtle warmth. Next, a panner shifts the sound slightly to the left with a -0.3 pan position. Finally, a compressor with a threshold of -5 dB, 4:1 ratio, 80 ms attack, and 550 ms release tames the dynamics while preserving the natural feel of the toms."
+        }
+    ]
+}

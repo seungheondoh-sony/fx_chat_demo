@@ -1,0 +1,68 @@
+{
+    "id": "af72ac66-5eb4-412c-991e-8fede77da008",
+    "filename": "CatMartino_IPromise_RAW_10_04",
+    "instrument": "electronic organ",
+    "genre": "Electronic/Fusion",
+    "fname": "CatMartino_IPromise",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': -18.0, 'low_cutoff_freq': 240.0, 'low_q_factor': 0.1, 'mid_gain_db': 6.0, 'mid_cutoff_freq': 3250.0, 'mid_q_factor': 5.6, 'high_gain_db': 6.0, 'high_cutoff_freq': 8000.0, 'high_q_factor': 5.1}}, {'name': 'limiter', 'params': {'threshold_db': -10.0, 'release_ms': 500.0}}, {'name': 'compressor', 'params': {'threshold_db': -30.0, 'ratio': 3.5, 'attack_ms': 100.0, 'release_ms': 850.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.6, 'feedback': 0.01, 'mix_ratio': 0.9}}, {'name': 'reverb', 'params': {'room_size': 0.1, 'damping': 0.8, 'width': 0.3, 'mix_ratio': 0.4}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file that uses Electronic/Fusion electronic organ sounds. Can you tell me the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The chain is likely: equalizer -> compressor -> delay -> reverb -> limiter. This order is typical in post-production to shape the tone first, then manage dynamics, add spatial effects, and finally control output levels.\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The equalizer will likely cut low frequencies and boost mids and highs for clarity. The compressor will reduce dynamic range with a moderate threshold and ratio. The delay will have a long time with minimal feedback for subtle echoes. The reverb will use a small room size and low mix to add a tight sense of space. The limiter will be set to a moderate threshold with a fast release to control peaks without distortion.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -18.0,
+                        "low_cutoff_freq": 240.0,
+                        "low_q_factor": 0.1,
+                        "mid_gain_db": 6.0,
+                        "mid_cutoff_freq": 3250.0,
+                        "mid_q_factor": 5.6,
+                        "high_gain_db": 6.0,
+                        "high_cutoff_freq": 8000.0,
+                        "high_q_factor": 5.1
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "release_ms": 500.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -30.0,
+                        "ratio": 3.5,
+                        "attack_ms": 100.0,
+                        "release_ms": 850.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.6,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.9
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.1,
+                        "damping": 0.8,
+                        "width": 0.3,
+                        "mix_ratio": 0.4
+                    }
+                }
+            ],
+            "content": "The mixing style uses a 5-band equalizer to shape the organ tone, a compressor to control dynamics, a limiter to prevent clipping, and subtle delay and reverb for spatial depth. The equalizer cuts low frequencies below 240 Hz and boosts mid and high frequencies for clarity. The compressor gently tames peaks, while the limiter ensures a clean output. Delay adds a small echo, and reverb creates a tight, intimate space."
+        }
+    ]
+}

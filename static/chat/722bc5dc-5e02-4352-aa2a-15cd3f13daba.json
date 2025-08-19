@@ -1,0 +1,49 @@
+{
+    "id": "722bc5dc-5e02-4352-aa2a-15cd3f13daba",
+    "filename": "HezekiahJones_BorrowedHeart_RAW_07_01",
+    "instrument": "cymbal",
+    "genre": "Singer/Songwriter",
+    "fname": "HezekiahJones_BorrowedHeart",
+    "fx_chain": "[{'name': 'limiter', 'params': {'threshold_db': -14.0, 'release_ms': 800.0}}, {'name': 'gain', 'params': {'gain_db': 6.0}}, {'name': 'reverb', 'params': {'room_size': 0.25, 'damping': 0.1, 'width': 0.15, 'mix_ratio': 0.9}}, {'name': 'stereo_widener', 'params': {'width': 1.3}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Singer/Songwriter cymbal sounds. Can you tell me the mixing style and suggest the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The chain consists of gain, reverb, stereo_widener, and limiter. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The gain is used to increase the volume of the cymbal, reverb adds a small sense of space and depth, stereo_widener enhances the stereo field, and the limiter ensures the signal stays within a safe level without clipping.",
+            "tools": [
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -14.0,
+                        "release_ms": 800.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 6.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.25,
+                        "damping": 0.1,
+                        "width": 0.15,
+                        "mix_ratio": 0.9
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.3
+                    }
+                }
+            ],
+            "content": "The mixing style emphasizes a clean and open sound with subtle reverb and width. The plugin chain starts with a gain boost to bring up the cymbal level, followed by a small room reverb for depth and natural decay. A stereo widener enhances the spatial presence, and a limiter prevents clipping. This setup preserves the clarity of Singer/Songwriter cymbal tones."
+        }
+    ]
+}

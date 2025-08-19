@@ -1,0 +1,77 @@
+{
+    "id": "660b27da-dd48-4fe6-880a-1785e4ee1d9c",
+    "filename": "MusicDelta_Vivaldi_RAW_03_01",
+    "instrument": "cello",
+    "genre": "Classical",
+    "fname": "MusicDelta_Vivaldi",
+    "fx_chain": "[{'name': 'limiter', 'params': {'threshold_db': -6.0, 'release_ms': 100.0}}, {'name': 'distortion', 'params': {'drive_db': 6.0}}, {'name': 'stereo_widener', 'params': {'width': 1.3}}, {'name': 'panner', 'params': {'pan': 0.5}}, {'name': 'equalizer', 'params': {'low_gain_db': -2.0, 'low_cutoff_freq': 70.0, 'low_q_factor': 1.0, 'mid_gain_db': 6.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 2.0, 'high_gain_db': -4.0, 'high_cutoff_freq': 4500.0, 'high_q_factor': 0.5}}, {'name': 'delay', 'params': {'delay_seconds': 0.19, 'feedback': 0.01, 'mix_ratio': 0.9}}, {'name': 'reverb', 'params': {'room_size': 0.55, 'damping': 0.55, 'width': 0.35, 'mix_ratio': 0.1}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with classical cello sounds and I want to understand the mixing style used in it. Could you provide the audio effect parameters used in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are: equalizer, distortion, panner, stereo_widener, delay, reverb, limiter. Step 2. The FX parameter prediction plan involves using the equalizer to carve out the cello's frequency range, the distortion to add subtle warmth, the panner for stereo placement, the stereo_widener to enhance spatial width, the delay to add depth with minimal feedback, the reverb to simulate a natural acoustic environment, and the limiter to control dynamic peaks.",
+            "tools": [
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -6.0,
+                        "release_ms": 100.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 6.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.3
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.5
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -2.0,
+                        "low_cutoff_freq": 70.0,
+                        "low_q_factor": 1.0,
+                        "mid_gain_db": 6.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 2.0,
+                        "high_gain_db": -4.0,
+                        "high_cutoff_freq": 4500.0,
+                        "high_q_factor": 0.5
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.19,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.9
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.55,
+                        "damping": 0.55,
+                        "width": 0.35,
+                        "mix_ratio": 0.1
+                    }
+                }
+            ],
+            "content": "The plugin chain includes an equalizer to shape the cello's tone with subtle low and high cuts and a mid boost. A distortion plugin adds gentle drive, followed by stereo widening and panning for spatial placement. A short delay enhances depth, and a medium-sized reverb simulates a natural acoustic space. A limiter ensures consistent output levels."
+        }
+    ]
+}

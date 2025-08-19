@@ -1,0 +1,86 @@
+{
+    "id": "6f00960f-50fc-4cce-be2f-092cdb5e2f7c",
+    "filename": "PatternIsMovement_SaveMe_RAW_08_02",
+    "instrument": "electronic organ",
+    "genre": "Electronic/Fusion",
+    "fname": "PatternIsMovement_SaveMe",
+    "fx_chain": "[{'name': 'limiter', 'params': {'threshold_db': -4.0, 'release_ms': 150.0}}, {'name': 'gain', 'params': {'gain_db': 14.0}}, {'name': 'compressor', 'params': {'threshold_db': -10.0, 'ratio': 1.0, 'attack_ms': 280.0, 'release_ms': 950.0}}, {'name': 'stereo_widener', 'params': {'width': 0.5}}, {'name': 'delay', 'params': {'delay_seconds': 0.3, 'feedback': 0.01, 'mix_ratio': 0.6}}, {'name': 'equalizer', 'params': {'low_gain_db': 10.0, 'low_cutoff_freq': 400.0, 'low_q_factor': 3.6, 'mid_gain_db': 14.0, 'mid_cutoff_freq': 4500.0, 'mid_q_factor': 2.1, 'high_gain_db': 8.0, 'high_cutoff_freq': 18000.0, 'high_q_factor': 5.1}}, {'name': 'distortion', 'params': {'drive_db': 8.0}}, {'name': 'reverb', 'params': {'room_size': 0.85, 'damping': 0.35, 'width': 0.2, 'mix_ratio': 0.1}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Electronic/Fusion electronic organ sounds. Can you help me identify the mixing style and the audio effect parameters used in the reference audio?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The effects are in the order: gain, equalizer, distortion, compressor, stereo_widener, delay, reverb, limiter. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For gain, increase the level to set a solid foundation. For equalizer, boost lows for warmth, mids for presence, and highs for clarity. For distortion, apply a subtle drive to add harmonic richness. For compressor, use a moderate threshold and ratio with a slower attack and release to maintain dynamics. For stereo_widener, widen the stereo field slightly to enhance spatiality. For delay, set a short delay time with minimal feedback and a balanced mix. For reverb, use a medium room size with a low mix to add depth without overwhelming the sound. For limiter, set a ceiling just below 0 dB to ensure loudness without clipping.",
+            "tools": [
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -4.0,
+                        "release_ms": 150.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 14.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "ratio": 1.0,
+                        "attack_ms": 280.0,
+                        "release_ms": 950.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.5
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.3,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.6
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 10.0,
+                        "low_cutoff_freq": 400.0,
+                        "low_q_factor": 3.6,
+                        "mid_gain_db": 14.0,
+                        "mid_cutoff_freq": 4500.0,
+                        "mid_q_factor": 2.1,
+                        "high_gain_db": 8.0,
+                        "high_cutoff_freq": 18000.0,
+                        "high_q_factor": 5.1
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 8.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.85,
+                        "damping": 0.35,
+                        "width": 0.2,
+                        "mix_ratio": 0.1
+                    }
+                }
+            ],
+            "content": "The mixing style for the Electronic/Fusion electronic organ sounds typically involves enhancing clarity and spatial depth. The plugin chain includes: 1) Gain to boost the signal, 2) Equalizer to shape the low, mid, and high frequencies, 3) Distortion to add subtle grit, 4) Compressor for dynamic control, 5) Stereo Widener to enhance the stereo image, 6) Delay for time-based effects, 7) Reverb for spatial depth, and 8) Limiter for final loudness control."
+        }
+    ]
+}

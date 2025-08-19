@@ -1,0 +1,51 @@
+{
+    "id": "47e40a7f-7a45-4924-90f2-29dfdb5d079e",
+    "filename": "MatthewEntwistle_DontYouEver_RAW_07_01",
+    "instrument": "male singer",
+    "genre": "Jazz",
+    "fname": "MatthewEntwistle_DontYouEver",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -11.0, 'ratio': 2.0, 'attack_ms': 4.0, 'release_ms': 225.0}}, {'name': 'reverb', 'params': {'room_size': 0.55, 'damping': 0.3, 'width': 0.45, 'mix_ratio': 0.6}}, {'name': 'distortion', 'params': {'drive_db': 2.0}}, {'name': 'stereo_widener', 'params': {'width': 1.4}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Jazz male singer and I want to know the mixing style. Can you tell me the audio effect parameters used in the reference audio?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. Based on the reference audio and the previous tool usage, the typical effect chain for a Jazz male singer would be: gain for initial level setting, panner for stereo placement, equalizer for tonal shaping, compressor for dynamic control, distortion for warmth, reverb for depth, delay for echo, stereo_widener for spatial enhancement, and limiter for final level control. Step 2. For the FX parameter prediction plan, start with gain to match input levels, use panner to position the vocal in the mix, equalizer to carve out frequencies for clarity, compressor to tame dynamics with a medium threshold and ratio, apply subtle distortion for harmonic richness, reverb with moderate room size and damping for a natural space, delay with short time and feedback for depth, stereo_widener to widen the stereo image, and limiter to ensure the output does not clip.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -11.0,
+                        "ratio": 2.0,
+                        "attack_ms": 4.0,
+                        "release_ms": 225.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.55,
+                        "damping": 0.3,
+                        "width": 0.45,
+                        "mix_ratio": 0.6
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 2.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                }
+            ],
+            "content": "The mixing style includes a compressor to control dynamic range, followed by a reverb to add space, subtle distortion for warmth, and a stereo widener to enhance the soundstage. The parameters are set to provide a balanced and smooth Jazz vocal mix."
+        }
+    ]
+}

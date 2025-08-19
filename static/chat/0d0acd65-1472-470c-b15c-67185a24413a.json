@@ -1,0 +1,92 @@
+{
+    "id": "0d0acd65-1472-470c-b15c-67185a24413a",
+    "filename": "Snowmine_Curfews_RAW_08_01",
+    "instrument": "clean electric guitar",
+    "genre": "Pop",
+    "fname": "Snowmine_Curfews",
+    "fx_chain": "[{'name': 'reverb', 'params': {'room_size': 0.35, 'damping': 0.35, 'width': 0.15, 'mix_ratio': 0.9}}, {'name': 'limiter', 'params': {'threshold_db': -20.0, 'release_ms': 550.0}}, {'name': 'gain', 'params': {'gain_db': -12.0}}, {'name': 'stereo_widener', 'params': {'width': 1.3}}, {'name': 'panner', 'params': {'pan': 0.4}}, {'name': 'delay', 'params': {'delay_seconds': 0.1, 'feedback': 0.25, 'mix_ratio': 0.2}}, {'name': 'equalizer', 'params': {'low_gain_db': -20.0, 'low_cutoff_freq': 360.0, 'low_q_factor': 5.6, 'mid_gain_db': 6.0, 'mid_cutoff_freq': 1250.0, 'mid_q_factor': 0.6, 'high_gain_db': -20.0, 'high_cutoff_freq': 8000.0, 'high_q_factor': 1.1}}, {'name': 'distortion', 'params': {'drive_db': 2.0}}, {'name': 'compressor', 'params': {'threshold_db': -35.0, 'ratio': 3.5, 'attack_ms': 120.0, 'release_ms': 400.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track of a Pop clean electric guitar sound. Can you help me understand the mixing style used and provide the audio effect parameters for it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The order of the effects in the chain is: gain, compressor, distortion, equalizer, delay, reverb, stereo_widener, panner, limiter. This sequence is typical for mixing a clean electric guitar, where dynamics and level are controlled first, followed by tonal shaping and spatial effects. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The gain is set to reduce the input level for optimal headroom. The compressor is used to even out the dynamic range with a moderate threshold and ratio. The distortion adds a small amount of saturation for warmth. The equalizer is used to sculpt the tone by cutting lows and highs and boosting mids. The delay adds a subtle echo for depth. The reverb adds a sense of space with a small room size and low mix. The stereo widener enhances the stereo image. The panner places the guitar in the stereo field. The limiter ensures the output does not exceed the desired ceiling.",
+            "tools": [
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.35,
+                        "damping": 0.35,
+                        "width": 0.15,
+                        "mix_ratio": 0.9
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "release_ms": 550.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -12.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.3
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.4
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.1,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -20.0,
+                        "low_cutoff_freq": 360.0,
+                        "low_q_factor": 5.6,
+                        "mid_gain_db": 6.0,
+                        "mid_cutoff_freq": 1250.0,
+                        "mid_q_factor": 0.6,
+                        "high_gain_db": -20.0,
+                        "high_cutoff_freq": 8000.0,
+                        "high_q_factor": 1.1
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 2.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -35.0,
+                        "ratio": 3.5,
+                        "attack_ms": 120.0,
+                        "release_ms": 400.0
+                    }
+                }
+            ],
+            "content": "The mixing chain starts with a gain reduction for level matching, followed by a compressor to control dynamics. A light distortion adds subtle warmth. The equalizer boosts mids and cuts lows and highs for clarity. A short delay and reverb are added for depth, with a stereo widener to enhance spatiality. A limiter ensures the final output stays within safe levels. The panner is used to place the guitar slightly to the right in the stereo field."
+        }
+    ]
+}

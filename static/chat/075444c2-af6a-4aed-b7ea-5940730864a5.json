@@ -1,0 +1,43 @@
+{
+    "id": "075444c2-af6a-4aed-b7ea-5940730864a5",
+    "filename": "TrevorAndTheSoundwaves_AloneAndSad_RAW_03_04",
+    "instrument": "clean electric guitar",
+    "genre": "Rock",
+    "fname": "TrevorAndTheSoundwaves_AloneAndSad",
+    "fx_chain": "[{'name': 'limiter', 'params': {'threshold_db': -5.0, 'release_ms': 175.0}}, {'name': 'compressor', 'params': {'threshold_db': -10.0, 'ratio': 1.0, 'attack_ms': 8.0, 'release_ms': 25.0}}, {'name': 'panner', 'params': {'pan': 0.4}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track with a clean electric guitar sound in a Rock style. I want to know the mixing style and the audio effect parameters used in the reference. Can you help me with that?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The typical chain for a clean electric guitar in a Rock style includes a gain stage for volume control, followed by a compressor for dynamic control, then a panner for stereo placement, and finally a limiter to prevent clipping. No distortion or reverb is used for a clean tone. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The gain should be set to match the desired level in the mix. The compressor should have a threshold set to catch only the loudest peaks with a low ratio for minimal dynamic change, fast attack, and a moderate release. The panner should be set to a slight rightward pan to place the guitar in the stereo field. The limiter should be set with a threshold just above the peak level and a release time that allows the signal to breathe naturally.",
+            "tools": [
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -5.0,
+                        "release_ms": 175.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "ratio": 1.0,
+                        "attack_ms": 8.0,
+                        "release_ms": 25.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.4
+                    }
+                }
+            ],
+            "content": "Based on typical mixing styles for clean electric guitars in Rock, a common approach includes a compressor to even out dynamics, a panner for stereo placement, and a limiter to control peak levels. The compressor is applied first with a threshold of -10 dB and a 1:1 ratio for subtle control, followed by a panner set to a 40% right pan for stereo spread. Finally, a limiter with a threshold of -5 dB and a 175 ms release ensures no peaks exceed the desired level."
+        }
+    ]
+}

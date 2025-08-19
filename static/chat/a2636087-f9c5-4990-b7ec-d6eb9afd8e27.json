@@ -1,0 +1,80 @@
+{
+    "id": "a2636087-f9c5-4990-b7ec-d6eb9afd8e27",
+    "filename": "BigTroubles_Phantom_RAW_06_01",
+    "instrument": "male singer",
+    "genre": "Rock",
+    "fname": "BigTroubles_Phantom",
+    "fx_chain": "[{'name': 'limiter', 'params': {'threshold_db': -4.0, 'release_ms': 125.0}}, {'name': 'distortion', 'params': {'drive_db': 7.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.07, 'feedback': 0.25, 'mix_ratio': 0.7}}, {'name': 'reverb', 'params': {'room_size': 0.45, 'damping': 0.5, 'width': 0.3, 'mix_ratio': 0.1}}, {'name': 'compressor', 'params': {'threshold_db': -18.0, 'ratio': 3.0, 'attack_ms': 11.0, 'release_ms': 25.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 6.0, 'low_cutoff_freq': 100.0, 'low_q_factor': 1.0, 'mid_gain_db': -3.0, 'mid_cutoff_freq': 500.0, 'mid_q_factor': 2.0, 'high_gain_db': -3.0, 'high_cutoff_freq': 5500.0, 'high_q_factor': 1.0}}, {'name': 'panner', 'params': {'pan': 0.4}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Rock male singer and I want to know the mixing style used. Can you provide the audio effect parameters used in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the audio effects used in the chain are: equalizer, compressor, distortion, delay, reverb, panner, and limiter. The order is equalizer first for tonal shaping, followed by compression to manage dynamics, then distortion for harmonic saturation, delay and reverb for spatial effects, panning for stereo positioning, and finally a limiter to prevent clipping.\\nStep 2. The general FX parameter prediction plan includes: equalizer to boost low frequencies and cut mids/highs for clarity; compressor with a low threshold and moderate ratio for dynamic control; distortion with moderate drive to add warmth; delay with short time and low feedback for subtle echoes; reverb with a small room size and low mix for depth; panner to shift the signal slightly right; and limiter with a threshold just above 0 dB to prevent clipping.",
+            "tools": [
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -4.0,
+                        "release_ms": 125.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 7.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.07,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.7
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.45,
+                        "damping": 0.5,
+                        "width": 0.3,
+                        "mix_ratio": 0.1
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -18.0,
+                        "ratio": 3.0,
+                        "attack_ms": 11.0,
+                        "release_ms": 25.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 6.0,
+                        "low_cutoff_freq": 100.0,
+                        "low_q_factor": 1.0,
+                        "mid_gain_db": -3.0,
+                        "mid_cutoff_freq": 500.0,
+                        "mid_q_factor": 2.0,
+                        "high_gain_db": -3.0,
+                        "high_cutoff_freq": 5500.0,
+                        "high_q_factor": 1.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.4
+                    }
+                }
+            ],
+            "content": "The mixing chain for the Rock male singer includes an equalizer to boost low frequencies and cut mid and high frequencies for clarity, followed by a compressor to control dynamics. A subtle distortion adds warmth, while a short delay and light reverb provide depth and space. A limiter ensures the final output doesn't clip. The signal is panned slightly to the right for stereo placement."
+        }
+    ]
+}

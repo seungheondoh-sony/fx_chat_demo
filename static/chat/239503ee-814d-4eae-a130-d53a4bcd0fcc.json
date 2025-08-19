@@ -1,0 +1,29 @@
+{
+    "id": "239503ee-814d-4eae-a130-d53a4bcd0fcc",
+    "filename": "TablaBreakbeatScience_MiloVsMongo_RAW_09_02",
+    "instrument": "tabla",
+    "genre": "Electronic/Fusion",
+    "fname": "TablaBreakbeatScience_MiloVsMongo",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.55, 'feedback': 0.25, 'mix_ratio': 1.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Electronic/Fusion tabla sounds, and I want to understand the mixing style. Can you help me by providing some audio effect parameters that might be used in this style?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. Based on the Electronic/Fusion tabla style, the typical chain may include: gain, equalizer, distortion, compressor, delay, reverb, stereo_widener, panner, and limiter.\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For gain, use a moderate boost or reduction for level matching. For equalizer, carve out space by cutting low-mids or boosting highs for clarity. For distortion, apply mild saturation to add warmth. For compressor, set a moderate threshold and ratio for dynamic control. For delay, adjust time and feedback to match the rhythm. For reverb, use a small room size and damping for a natural space. For stereo_widener, enhance the stereo image without overwidening. For panner, pan elements for stereo balance. For limiter, set a ceiling to prevent clipping.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.55,
+                        "feedback": 0.25,
+                        "mix_ratio": 1.0
+                    }
+                }
+            ],
+            "content": "A delay effect is commonly used in Electronic/Fusion tabla mixing to add space and rhythm. A typical setup uses a delay time of 0.55 seconds, feedback of 0.25, and a mix ratio of 1.0 to blend the delayed signal with the original."
+        }
+    ]
+}

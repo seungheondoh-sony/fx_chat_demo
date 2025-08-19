@@ -1,0 +1,42 @@
+{
+    "id": "ac88492f-0229-44d4-99f9-203e6aa66ec7",
+    "filename": "MusicDelta_Disco_RAW_03_01",
+    "instrument": "clean electric guitar",
+    "genre": "Pop",
+    "fname": "MusicDelta_Disco",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 0.5}}, {'name': 'gain', 'params': {'gain_db': 6.0}}, {'name': 'reverb', 'params': {'room_size': 0.1, 'damping': 0.6, 'width': 0.7, 'mix_ratio': 1.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Pop clean electric guitar track. Can you tell me the mixing style and the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. Based on the reference audio and the previous response, the effects in the chain are: Gain, Stereo Widener, Reverb. Step 2. For parameter prediction, start by using a moderate gain boost to ensure the track sits well in the mix. Apply a stereo widener to enhance the width without over-processing. Add a subtle reverb with a small room size and moderate damping to add depth without muddying the clarity.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.5
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 6.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.1,
+                        "damping": 0.6,
+                        "width": 0.7,
+                        "mix_ratio": 1.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the Pop clean electric guitar typically uses a stereo widener to enhance the spatial width, followed by a gain boost to balance the level. A small room reverb is added to give a subtle sense of space without overwhelming the track. The parameters are: Stereo Widener (Width: 50%), Gain (6 dB), Reverb (Room Size: 10%, Damping: 60%, Width: 70%, Mix Ratio: 100%)."
+        }
+    ]
+}

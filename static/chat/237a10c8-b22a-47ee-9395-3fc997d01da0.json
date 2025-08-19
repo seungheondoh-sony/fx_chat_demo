@@ -1,0 +1,55 @@
+{
+    "id": "237a10c8-b22a-47ee-9395-3fc997d01da0",
+    "filename": "TablaBreakbeatScience_Scorpio_RAW_01_02",
+    "instrument": "drum machine",
+    "genre": "Electronic/Fusion",
+    "fname": "TablaBreakbeatScience_Scorpio",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -17.0, 'ratio': 1.5, 'attack_ms': 12.0, 'release_ms': 125.0}}, {'name': 'limiter', 'params': {'threshold_db': -8.0, 'release_ms': 125.0}}, {'name': 'gain', 'params': {'gain_db': -6.0}}, {'name': 'panner', 'params': {'pan': 0.0}}, {'name': 'stereo_widener', 'params': {'width': 1.2}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Electronic/Fusion drum machine sounds and I want to know the mixing style. Can you tell me the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The effects used are compressor, limiter, gain, panner, and stereo_widener, in that order. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The compressor should have a moderate threshold and a low ratio to gently tame dynamics, with fast attack and medium release for punchy transients. The limiter should be set to a higher threshold to prevent clipping and a medium release for smooth transitions. The gain should be used to adjust the overall level to a suitable range. The panner should be centered for consistent placement, and the stereo_widener should be set to a moderate width to enhance spatial depth without causing phase issues.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -17.0,
+                        "ratio": 1.5,
+                        "attack_ms": 12.0,
+                        "release_ms": 125.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -8.0,
+                        "release_ms": 125.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -6.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                }
+            ],
+            "content": "The reference audio uses a compressor to gently control dynamics, a limiter for final level control, a gain stage for volume adjustment, a panner for center placement, and a stereo widener to enhance the spatial width. The settings are optimized for clarity and punch in Electronic/Fusion drum sounds."
+        }
+    ]
+}

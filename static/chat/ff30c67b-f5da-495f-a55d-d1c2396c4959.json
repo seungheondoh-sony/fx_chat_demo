@@ -1,0 +1,53 @@
+{
+    "id": "ff30c67b-f5da-495f-a55d-d1c2396c4959",
+    "filename": "AClassicEducation_NightOwl_RAW_04_01",
+    "instrument": "distorted electric guitar",
+    "genre": "Singer/Songwriter",
+    "fname": "AClassicEducation_NightOwl",
+    "fx_chain": "[{'name': 'panner', 'params': {'pan': -0.4}}, {'name': 'equalizer', 'params': {'low_gain_db': 5.0, 'low_cutoff_freq': 70.0, 'low_q_factor': 1.0, 'mid_gain_db': -6.0, 'mid_cutoff_freq': 250.0, 'mid_q_factor': 0.5, 'high_gain_db': -4.0, 'high_cutoff_freq': 4000.0, 'high_q_factor': 2.5}}, {'name': 'distortion', 'params': {'drive_db': 9.0}}, {'name': 'stereo_widener', 'params': {'width': 1.4}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Singer/Songwriter track with distorted electric guitar. Can you help me identify the mixing style and suggest the audio effect parameters used in the track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1: From the reference audio, the audio effects in the chain for the distorted electric guitar are: panner, equalizer, distortion, and stereo_widener. Step 2: The general parameter prediction plan is to pan the guitar left to avoid clashing with the vocal, use the EQ to boost low frequencies for warmth, cut mids to reduce boxiness, and slightly reduce high frequencies to avoid harshness. Distortion is applied with moderate drive to add grit and character. Finally, the stereo widener is used to enhance the stereo image and create a sense of space.",
+            "tools": [
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.4
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 5.0,
+                        "low_cutoff_freq": 70.0,
+                        "low_q_factor": 1.0,
+                        "mid_gain_db": -6.0,
+                        "mid_cutoff_freq": 250.0,
+                        "mid_q_factor": 0.5,
+                        "high_gain_db": -4.0,
+                        "high_cutoff_freq": 4000.0,
+                        "high_q_factor": 2.5
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 9.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                }
+            ],
+            "content": "The mixing style for the distorted electric guitar in the reference audio appears to use a combination of panning, EQ shaping, distortion, and stereo widening. The signal is first panned left to create space (-0.4 pan). An equalizer boosts low frequencies for warmth, cuts mids to reduce boxiness, and gently tames harsh high frequencies. A distortion plugin adds grit with moderate drive. Finally, a stereo widener enhances the spatial image for a fuller sound."
+        }
+    ]
+}

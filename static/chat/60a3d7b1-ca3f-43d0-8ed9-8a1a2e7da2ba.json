@@ -1,0 +1,66 @@
+{
+    "id": "60a3d7b1-ca3f-43d0-8ed9-8a1a2e7da2ba",
+    "filename": "Auctioneer_OurFutureFaces_RAW_07_02",
+    "instrument": "vibraphone",
+    "genre": "Singer/Songwriter",
+    "fname": "Auctioneer_OurFutureFaces",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.15, 'feedback': 0.01, 'mix_ratio': 0.7}}, {'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.8, 'width': 0.1, 'mix_ratio': 0.6}}, {'name': 'limiter', 'params': {'threshold_db': -16.0, 'release_ms': 1000.0}}, {'name': 'compressor', 'params': {'threshold_db': -10.0, 'ratio': 4.5, 'attack_ms': 460.0, 'release_ms': 800.0}}, {'name': 'stereo_widener', 'params': {'width': 1.0}}, {'name': 'distortion', 'params': {'drive_db': 2.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Singer/Songwriter track with vibraphone sounds. I want to understand the mixing style and the audio effects used. Can you help me extract the audio effect parameters?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1: The reference audio plugin chain includes delay, reverb, distortion, stereo widener, compressor, and limiter, in that order. Step 2: For the delay, focus on subtle slapback with low feedback and a moderate mix ratio. For reverb, emphasize a small room ambience with moderate mix and width. Distortion should add mild harmonic content with low drive. Stereo widener should maintain or slightly enhance the stereo field. Compressor should control dynamics with a medium threshold, ratio, and slower attack/release. Limiter should prevent clipping with a moderate threshold and long release.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.15,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.7
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.8,
+                        "width": 0.1,
+                        "mix_ratio": 0.6
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -16.0,
+                        "release_ms": 1000.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "ratio": 4.5,
+                        "attack_ms": 460.0,
+                        "release_ms": 800.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 2.0
+                    }
+                }
+            ],
+            "content": "The plugin chain for the reference audio is ordered as follows: delay, reverb, distortion, stereo widener, compressor, and limiter. The delay adds a subtle slapback effect with low feedback, reverb adds a small room ambience, distortion adds mild saturation, stereo widener enhances the width, compressor controls dynamics, and limiter prevents clipping. The parameters are designed to give a clean yet textured sound suitable for a Singer/Songwriter vibe."
+        }
+    ]
+}

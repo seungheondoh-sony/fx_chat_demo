@@ -1,0 +1,27 @@
+{
+    "id": "4c750512-132d-4559-b143-a2bcfe3c9020",
+    "filename": "AimeeNorwich_Flying_RAW_01_05",
+    "instrument": "toms",
+    "genre": "World/Folk",
+    "fname": "AimeeNorwich_Flying",
+    "fx_chain": "[{'name': 'panner', 'params': {'pan': -0.2}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with World/Folk toms, and I want to know the mixing style and effects used. Can you help me find the parameters?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. Based on the characteristics of World/Folk toms, the typical effect chain may include: gain adjustment, distortion for warmth, compression for dynamic control, reverb for ambient depth, delay for rhythmic echoes, and panning for stereo placement.\\n\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For gain, aim for a moderate level to balance with the mix. Distortion should be subtle to add harmonic richness without over-saturation. Compression should be set to a medium ratio with a threshold that tames the loudest hits. Reverb should be warm and short with a moderate mix to add space. Delay should have a short time and low feedback to create a gentle echo. Panning should be used to place the tom slightly left or right for stereo width.",
+            "tools": [
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.2
+                    }
+                }
+            ],
+            "content": "Based on the reference audio, the tom sound appears to use a panning effect to create a subtle leftward placement. A panner plugin with a pan value of -0.2 is used to achieve this. This helps in placing the tom in the stereo field for a more natural and immersive mix."
+        }
+    ]
+}

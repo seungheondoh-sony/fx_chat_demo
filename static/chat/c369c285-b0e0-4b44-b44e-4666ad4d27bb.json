@@ -1,0 +1,85 @@
+{
+    "id": "c369c285-b0e0-4b44-b44e-4666ad4d27bb",
+    "filename": "DeadMilkmen_PrisonersCinema_RAW_05_01",
+    "instrument": "shaker",
+    "genre": "Rock",
+    "fname": "DeadMilkmen_PrisonersCinema",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': 14.0}}, {'name': 'compressor', 'params': {'threshold_db': -10.0, 'ratio': 2.0, 'attack_ms': 105.0, 'release_ms': 100.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 6.0, 'low_cutoff_freq': 280.0, 'low_q_factor': 3.6, 'mid_gain_db': 18.0, 'mid_cutoff_freq': 2000.0, 'mid_q_factor': 3.6, 'high_gain_db': -2.0, 'high_cutoff_freq': 8000.0, 'high_q_factor': 4.6}}, {'name': 'stereo_widener', 'params': {'width': 0.5}}, {'name': 'panner', 'params': {'pan': 0.1}}, {'name': 'delay', 'params': {'delay_seconds': 0.4, 'feedback': 0.01, 'mix_ratio': 0.5}}, {'name': 'reverb', 'params': {'room_size': 0.8, 'damping': 0.3, 'width': 0.4, 'mix_ratio': 0.3}}, {'name': 'distortion', 'params': {'drive_db': 16.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with Rock shaker sounds, and I want to understand the mixing style and the audio effect parameters used. Can you help me analyze it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The typical chain for Rock shaker sounds includes gain adjustment to set the input level, followed by compression to manage dynamics, equalization to shape the frequency response, stereo widening and panning for spatial positioning, delay and reverb to add depth, and finally distortion to add character. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Gain should be used to bring the signal to a suitable level without clipping. Compression should have a moderate threshold and ratio with a fast attack and medium release to control transients. Equalization should boost low frequencies for body, enhance mid-range for clarity, and cut high frequencies slightly for balance. Stereo widening should add a moderate width to enhance the stereo image, and panning should place the sound slightly off-center. Delay should have a short delay time with low feedback and a balanced mix, while reverb should use a medium room size, low damping, and a moderate mix to add depth. Distortion should be subtle, with a moderate drive to add warmth without over-saturation.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 14.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "ratio": 2.0,
+                        "attack_ms": 105.0,
+                        "release_ms": 100.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 6.0,
+                        "low_cutoff_freq": 280.0,
+                        "low_q_factor": 3.6,
+                        "mid_gain_db": 18.0,
+                        "mid_cutoff_freq": 2000.0,
+                        "mid_q_factor": 3.6,
+                        "high_gain_db": -2.0,
+                        "high_cutoff_freq": 8000.0,
+                        "high_q_factor": 4.6
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.5
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.1
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.4,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.5
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.8,
+                        "damping": 0.3,
+                        "width": 0.4,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 16.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the Rock shaker sounds includes boosting low frequencies for body, enhancing mid-range for clarity, and slight high-frequency reduction for balance. The signal chain starts with gain adjustment, followed by compression to control dynamics. Equalization shapes the tone with a low shelf, mid-boost, and high-cut. Stereo widening and panning add spatiality, while delay and reverb create depth. A subtle distortion adds warmth and character."
+        }
+    ]
+}

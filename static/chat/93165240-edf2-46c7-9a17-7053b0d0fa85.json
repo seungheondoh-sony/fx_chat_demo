@@ -1,0 +1,92 @@
+{
+    "id": "93165240-edf2-46c7-9a17-7053b0d0fa85",
+    "filename": "MusicDelta_FunkJazz_RAW_03_01",
+    "instrument": "electric piano",
+    "genre": "Jazz",
+    "fname": "MusicDelta_FunkJazz",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -19.0, 'ratio': 1.5, 'attack_ms': 5.0, 'release_ms': 250.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -6.0, 'low_cutoff_freq': 70.0, 'low_q_factor': 2.5, 'mid_gain_db': -2.0, 'mid_cutoff_freq': 1000.0, 'mid_q_factor': 1.5, 'high_gain_db': -4.0, 'high_cutoff_freq': 6500.0, 'high_q_factor': 3.0}}, {'name': 'distortion', 'params': {'drive_db': 6.0}}, {'name': 'limiter', 'params': {'threshold_db': -8.0, 'release_ms': 50.0}}, {'name': 'gain', 'params': {'gain_db': -4.0}}, {'name': 'stereo_widener', 'params': {'width': 1.2}}, {'name': 'reverb', 'params': {'room_size': 0.5, 'damping': 0.55, 'width': 0.4, 'mix_ratio': 0.4}}, {'name': 'panner', 'params': {'pan': -0.5}}, {'name': 'delay', 'params': {'delay_seconds': 0.1, 'feedback': 0.01, 'mix_ratio': 0.6}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Jazz electric piano sounds, and I want to understand the mixing style. Can you provide the audio effect parameters used in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the effects are ordered as: compressor, equalizer, distortion, limiter, gain, stereo_widener, reverb, panner, and delay. Step 2. The parameter prediction plan starts with the compressor to gently tame dynamics using a low ratio and moderate attack/release. The equalizer is used to sculpt the tone by reducing low and high frequencies and slightly adjusting mids. Distortion adds subtle warmth with a low drive. The limiter ensures the signal doesn't clip while maintaining headroom. Gain is adjusted for level consistency. The stereo widener enhances the stereo image without overwidening. Reverb adds a subtle sense of space. Panning positions the piano in the stereo field. Finally, a short delay with low feedback is used to add depth without overwhelming the sound.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -19.0,
+                        "ratio": 1.5,
+                        "attack_ms": 5.0,
+                        "release_ms": 250.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -6.0,
+                        "low_cutoff_freq": 70.0,
+                        "low_q_factor": 2.5,
+                        "mid_gain_db": -2.0,
+                        "mid_cutoff_freq": 1000.0,
+                        "mid_q_factor": 1.5,
+                        "high_gain_db": -4.0,
+                        "high_cutoff_freq": 6500.0,
+                        "high_q_factor": 3.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 6.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -8.0,
+                        "release_ms": 50.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -4.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.5,
+                        "damping": 0.55,
+                        "width": 0.4,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.5
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.1,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.6
+                    }
+                }
+            ],
+            "content": "The mixing chain for the Jazz electric piano includes a compressor to gently control dynamics, an equalizer to carve out low and high frequencies and slightly reduce mids, a light distortion for warmth, a limiter for final loudness control, a gain stage for level adjustment, stereo widening for spatial depth, reverb for subtle room ambiance, panning to place the sound in the mix, and a short delay for a subtle time-based effect."
+        }
+    ]
+}

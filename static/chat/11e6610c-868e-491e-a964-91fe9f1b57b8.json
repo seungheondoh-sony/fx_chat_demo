@@ -1,0 +1,79 @@
+{
+    "id": "11e6610c-868e-491e-a964-91fe9f1b57b8",
+    "filename": "FilthyBird_IdLikeToKnow_RAW_07_01",
+    "instrument": "distorted electric guitar",
+    "genre": "Rock",
+    "fname": "FilthyBird_IdLikeToKnow",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': 3.0, 'low_cutoff_freq': 90.0, 'low_q_factor': 3.0, 'mid_gain_db': 4.0, 'mid_cutoff_freq': 250.0, 'mid_q_factor': 0.5, 'high_gain_db': 2.0, 'high_cutoff_freq': 5500.0, 'high_q_factor': 1.0}}, {'name': 'reverb', 'params': {'room_size': 0.5, 'damping': 0.35, 'width': 0.5, 'mix_ratio': 1.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.12, 'feedback': 0.25, 'mix_ratio': 0.1}}, {'name': 'panner', 'params': {'pan': 0.1}}, {'name': 'gain', 'params': {'gain_db': -2.0}}, {'name': 'compressor', 'params': {'threshold_db': -20.0, 'ratio': 3.0, 'attack_ms': 3.0, 'release_ms': 150.0}}, {'name': 'stereo_widener', 'params': {'width': 1.1}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file that features a distorted electric guitar in a rock style. I want to know the mixing style of the reference audio and the audio effect parameters that might have been used."
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are: equalizer, reverb, delay, panner, gain, compressor, and stereo widener. Step 2. For the FX parameter prediction plan, the equalizer is used to shape the frequency content with boosts in low, mid, and high bands. Reverb is used to add a sense of space with moderate room size and mix. Delay is applied with a short time and low feedback for subtle depth. Panning positions the guitar slightly in the stereo field. Gain is used to adjust the overall level. Compression controls dynamics with a moderate threshold and ratio. The stereo widener enhances the stereo image without overwidening.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 3.0,
+                        "low_cutoff_freq": 90.0,
+                        "low_q_factor": 3.0,
+                        "mid_gain_db": 4.0,
+                        "mid_cutoff_freq": 250.0,
+                        "mid_q_factor": 0.5,
+                        "high_gain_db": 2.0,
+                        "high_cutoff_freq": 5500.0,
+                        "high_q_factor": 1.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.5,
+                        "damping": 0.35,
+                        "width": 0.5,
+                        "mix_ratio": 1.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.12,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.1
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.1
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -2.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "ratio": 3.0,
+                        "attack_ms": 3.0,
+                        "release_ms": 150.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                }
+            ],
+            "content": "The mixing style for the distorted electric guitar in a rock context involves a chain of audio effects. It starts with an equalizer boosting lows at 90Hz, mids at 250Hz, and highs at 5.5kHz for clarity and punch. Next, reverb adds space with a small room size and moderate mix. A short delay with low feedback adds subtle depth. The signal is panned slightly left, then a gain stage reduces the overall level by 2dB. A compressor with a threshold of -20dB and a 3:1 ratio controls dynamics. Finally, a stereo widener enhances the spatial image slightly."
+        }
+    ]
+}

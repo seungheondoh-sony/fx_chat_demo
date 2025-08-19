@@ -1,0 +1,86 @@
+{
+    "id": "52fa2a9a-5d77-4998-b962-126a88528982",
+    "filename": "HopAlong_SisterCities_RAW_04_11",
+    "instrument": "toms",
+    "genre": "Rock",
+    "fname": "HopAlong_SisterCities",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': 6.0}}, {'name': 'stereo_widener', 'params': {'width': 1.1}}, {'name': 'reverb', 'params': {'room_size': 0.5, 'damping': 0.1, 'width': 0.7, 'mix_ratio': 0.1}}, {'name': 'equalizer', 'params': {'low_gain_db': -18.0, 'low_cutoff_freq': 280.0, 'low_q_factor': 5.1, 'mid_gain_db': -14.0, 'mid_cutoff_freq': 1000.0, 'mid_q_factor': 3.1, 'high_gain_db': -6.0, 'high_cutoff_freq': 7000.0, 'high_q_factor': 0.6}}, {'name': 'panner', 'params': {'pan': -0.5}}, {'name': 'compressor', 'params': {'threshold_db': -10.0, 'ratio': 4.0, 'attack_ms': 335.0, 'release_ms': 250.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.05, 'feedback': 0.25, 'mix_ratio': 0.7}}, {'name': 'limiter', 'params': {'threshold_db': -8.0, 'release_ms': 250.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock toms, and I want to know the mixing style used. Can you provide the audio effect parameters used in this track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain appear to be: gain, panner, equalizer, compressor, stereo_widener, reverb, delay, and limiter. Step 2. The FX parameter prediction plan involves increasing the overall volume with a gain boost, positioning the toms to the left with panning, using an equalizer to carve out the frequency spectrum for clarity, applying compression for dynamic control, widening the stereo image, adding a subtle reverb for depth, using a short delay for a sense of time, and finally using a limiter to control the output level and prevent clipping.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 6.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.5,
+                        "damping": 0.1,
+                        "width": 0.7,
+                        "mix_ratio": 0.1
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -18.0,
+                        "low_cutoff_freq": 280.0,
+                        "low_q_factor": 5.1,
+                        "mid_gain_db": -14.0,
+                        "mid_cutoff_freq": 1000.0,
+                        "mid_q_factor": 3.1,
+                        "high_gain_db": -6.0,
+                        "high_cutoff_freq": 7000.0,
+                        "high_q_factor": 0.6
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.5
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "ratio": 4.0,
+                        "attack_ms": 335.0,
+                        "release_ms": 250.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.05,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.7
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -8.0,
+                        "release_ms": 250.0
+                    }
+                }
+            ],
+            "content": "The mixing style uses a gain boost of 6 dB to increase volume, a stereo widener for a wider sound, reverb for a small room-like ambience, an equalizer to cut low and mid frequencies while slightly reducing high frequencies, a panner to position the toms to the left, a compressor for dynamic control, a short delay for subtle time effects, and a limiter to prevent clipping."
+        }
+    ]
+}

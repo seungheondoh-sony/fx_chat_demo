@@ -1,0 +1,57 @@
+{
+    "id": "72f77f48-1cae-437c-bb15-75f0d880cb94",
+    "filename": "FilthyBird_IdLikeToKnow_RAW_07_01",
+    "instrument": "distorted electric guitar",
+    "genre": "Rock",
+    "fname": "FilthyBird_IdLikeToKnow",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': 6.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -1.0, 'low_cutoff_freq': 120.0, 'low_q_factor': 3.0, 'mid_gain_db': 6.0, 'mid_cutoff_freq': 1000.0, 'mid_q_factor': 0.5, 'high_gain_db': -3.0, 'high_cutoff_freq': 6000.0, 'high_q_factor': 2.0}}, {'name': 'limiter', 'params': {'threshold_db': -7.0, 'release_ms': 225.0}}, {'name': 'reverb', 'params': {'room_size': 0.5, 'damping': 0.3, 'width': 0.55, 'mix_ratio': 0.5}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with distorted electric guitar sounds in a Rock style. Can you tell me the mixing style and the audio effect parameters used in the reference audio?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the identified effect chain consists of Gain, Equalizer, Limiter, and Reverb. The Gain is used to boost the signal, the Equalizer shapes the frequency content, the Limiter controls dynamics, and the Reverb adds spatial depth. Step 2. For the FX parameter prediction plan, the Gain should be set to a moderate boost to increase the signal level without overdriving. The Equalizer will cut low frequencies for clarity, boost mids for presence, and cut highs to reduce harshness. The Limiter should be set with a threshold to control peaks and a medium release time for smooth dynamics. The Reverb will use a medium room size and damping for a natural space, with a balanced dry/wet mix to add subtle depth without overpowering the sound.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 6.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -1.0,
+                        "low_cutoff_freq": 120.0,
+                        "low_q_factor": 3.0,
+                        "mid_gain_db": 6.0,
+                        "mid_cutoff_freq": 1000.0,
+                        "mid_q_factor": 0.5,
+                        "high_gain_db": -3.0,
+                        "high_cutoff_freq": 6000.0,
+                        "high_q_factor": 2.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -7.0,
+                        "release_ms": 225.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.5,
+                        "damping": 0.3,
+                        "width": 0.55,
+                        "mix_ratio": 0.5
+                    }
+                }
+            ],
+            "content": "The mixing style for the distorted electric guitar in the reference audio involves a classic Rock approach. The signal is first boosted with a gain stage to add level. An equalizer is used to shape the tone by cutting low frequencies slightly for clarity, boosting mid-range frequencies to enhance presence, and cutting high frequencies to reduce harshness. A limiter ensures dynamic control and prevents clipping, while a reverb is added for a subtle sense of space."
+        }
+    ]
+}

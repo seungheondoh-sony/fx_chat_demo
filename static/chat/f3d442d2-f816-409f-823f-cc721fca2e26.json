@@ -1,0 +1,57 @@
+{
+    "id": "f3d442d2-f816-409f-823f-cc721fca2e26",
+    "filename": "Auctioneer_OurFutureFaces_RAW_07_02",
+    "instrument": "vibraphone",
+    "genre": "Singer/Songwriter",
+    "fname": "Auctioneer_OurFutureFaces",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -19.0, 'ratio': 2.0, 'attack_ms': 20.0, 'release_ms': 125.0}}, {'name': 'panner', 'params': {'pan': -0.4}}, {'name': 'gain', 'params': {'gain_db': -3.0}}, {'name': 'limiter', 'params': {'threshold_db': -5.0, 'release_ms': 75.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.08, 'feedback': 0.25, 'mix_ratio': 0.7}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Singer/Songwriter track with vibraphone sounds, and I want to understand its mixing style. Can you provide me with the audio effect parameters used in the reference audio?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the audio effects in the chain are: compressor, panner, gain, limiter, and delay. Step 2. The FX parameter prediction plan begins with compression to tame dynamics with a low ratio and fast attack. Panning will be used to position the vibraphone slightly left. A gain stage will reduce the overall level for headroom. A limiter will set a ceiling to avoid clipping with a moderate release time. Finally, a short delay with low feedback and a balanced mix ratio will add subtle depth without overwhelming the track.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -19.0,
+                        "ratio": 2.0,
+                        "attack_ms": 20.0,
+                        "release_ms": 125.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.4
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -3.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -5.0,
+                        "release_ms": 75.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.08,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.7
+                    }
+                }
+            ],
+            "content": "The mixing style for the reference audio uses a compressor to control dynamics with a light ratio, a panner to place the vibraphone slightly left, a gain stage to reduce overall level, a limiter to prevent clipping, and a short delay to add subtle spatial depth."
+        }
+    ]
+}

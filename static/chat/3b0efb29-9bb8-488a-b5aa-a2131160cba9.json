@@ -1,0 +1,78 @@
+{
+    "id": "3b0efb29-9bb8-488a-b5aa-a2131160cba9",
+    "filename": "Snowmine_Curfews_RAW_08_01",
+    "instrument": "clean electric guitar",
+    "genre": "Pop",
+    "fname": "Snowmine_Curfews",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 0.1}}, {'name': 'limiter', 'params': {'threshold_db': -8.0, 'release_ms': 950.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -16.0, 'low_cutoff_freq': 180.0, 'low_q_factor': 3.1, 'mid_gain_db': -18.0, 'mid_cutoff_freq': 1000.0, 'mid_q_factor': 1.6, 'high_gain_db': -14.0, 'high_cutoff_freq': 17000.0, 'high_q_factor': 5.1}}, {'name': 'reverb', 'params': {'room_size': 0.35, 'damping': 0.15, 'width': 0.75, 'mix_ratio': 0.9}}, {'name': 'gain', 'params': {'gain_db': 14.0}}, {'name': 'panner', 'params': {'pan': 0.1}}, {'name': 'compressor', 'params': {'threshold_db': -30.0, 'ratio': 5.0, 'attack_ms': 350.0, 'release_ms': 500.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file of a Pop clean electric guitar track, and I want to know the mixing style and the audio effect parameters used in it. Can you help me?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the effects are ordered as: compressor, gain, equalizer, reverb, stereo_widener, panner, limiter. This chain ensures dynamics control first, then level adjustment, tonal shaping, spatial depth, width, stereo placement, and final limiting. Step 2. The FX parameter prediction plan is as follows: the compressor will have a moderate threshold and ratio with a fast attack and medium release for tight dynamics. The gain will provide a slight boost to bring the track up. The equalizer will cut low-end muddiness, reduce mid-range boxiness, and gently roll off harsh highs. The reverb will add a subtle sense of space with a small room size, low damping, and a balanced wet mix. The stereo_widener will slightly widen the image without over-processing. The panner will place the guitar slightly left in the stereo field. The limiter will set a ceiling to ensure the track does not clip and maintains a clean output.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.1
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -8.0,
+                        "release_ms": 950.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -16.0,
+                        "low_cutoff_freq": 180.0,
+                        "low_q_factor": 3.1,
+                        "mid_gain_db": -18.0,
+                        "mid_cutoff_freq": 1000.0,
+                        "mid_q_factor": 1.6,
+                        "high_gain_db": -14.0,
+                        "high_cutoff_freq": 17000.0,
+                        "high_q_factor": 5.1
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.35,
+                        "damping": 0.15,
+                        "width": 0.75,
+                        "mix_ratio": 0.9
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 14.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.1
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -30.0,
+                        "ratio": 5.0,
+                        "attack_ms": 350.0,
+                        "release_ms": 500.0
+                    }
+                }
+            ],
+            "content": "The mixing style for this Pop clean electric guitar track uses a compressor to control dynamics, followed by a subtle gain boost, an equalizer to shape the tone, a reverb for spatial depth, a stereo widener for a slight sense of width, and a limiter for final level control. Parameters are set to clean and balanced tones suitable for pop production."
+        }
+    ]
+}

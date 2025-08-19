@@ -1,0 +1,61 @@
+{
+    "id": "9abcba28-6ab2-497c-93b1-8c7bacb7fc78",
+    "filename": "FruitCathedral_KeepMeRunnin_RAW_04_01",
+    "instrument": "vocalists",
+    "genre": "Singer/Songwriter",
+    "fname": "FruitCathedral_KeepMeRunnin",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.12, 'feedback': 0.25, 'mix_ratio': 0.9}}, {'name': 'compressor', 'params': {'threshold_db': -12.0, 'ratio': 1.5, 'attack_ms': 27.0, 'release_ms': 150.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 3.0, 'low_cutoff_freq': 60.0, 'low_q_factor': 2.0, 'mid_gain_db': 5.0, 'mid_cutoff_freq': 250.0, 'mid_q_factor': 2.0, 'high_gain_db': 3.0, 'high_cutoff_freq': 7500.0, 'high_q_factor': 1.5}}, {'name': 'reverb', 'params': {'room_size': 0.5, 'damping': 0.3, 'width': 0.35, 'mix_ratio': 0.1}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Singer/Songwriter vocal track, and I want to know the mixing style used. Can you provide the audio effect parameters that might be used in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The typical chain for a Singer/Songwriter vocal track is: gain, equalizer, compressor, reverb, delay, limiter. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters. Start with a slight gain adjustment for proper input level, use the equalizer to boost low and mid frequencies for warmth and presence while taming harsh highs, apply compression to even out dynamics with a medium ratio and attack/release settings, add a subtle reverb to enhance depth with a small room size and low mix, apply a short delay for a natural echo effect, and finish with a limiter to ensure the final output does not clip.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.12,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.9
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -12.0,
+                        "ratio": 1.5,
+                        "attack_ms": 27.0,
+                        "release_ms": 150.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 3.0,
+                        "low_cutoff_freq": 60.0,
+                        "low_q_factor": 2.0,
+                        "mid_gain_db": 5.0,
+                        "mid_cutoff_freq": 250.0,
+                        "mid_q_factor": 2.0,
+                        "high_gain_db": 3.0,
+                        "high_cutoff_freq": 7500.0,
+                        "high_q_factor": 1.5
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.5,
+                        "damping": 0.3,
+                        "width": 0.35,
+                        "mix_ratio": 0.1
+                    }
+                }
+            ],
+            "content": "The typical mixing chain for a Singer/Songwriter vocal track includes an equalizer to enhance low, mid, and high frequencies, followed by a compressor to control dynamics. A short delay and subtle reverb are then applied to add depth and space. The parameters provided reflect a balanced approach to achieve a natural and intimate vocal sound."
+        }
+    ]
+}

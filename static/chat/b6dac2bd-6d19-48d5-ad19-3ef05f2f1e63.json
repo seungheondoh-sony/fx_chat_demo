@@ -1,0 +1,54 @@
+{
+    "id": "b6dac2bd-6d19-48d5-ad19-3ef05f2f1e63",
+    "filename": "DreamersOfTheGhetto_HeavyLove_RAW_04_02",
+    "instrument": "tambourine",
+    "genre": "Pop",
+    "fname": "DreamersOfTheGhetto_HeavyLove",
+    "fx_chain": "[{'name': 'reverb', 'params': {'room_size': 0.75, 'damping': 0.35, 'width': 0.9, 'mix_ratio': 1.0}}, {'name': 'panner', 'params': {'pan': -0.1}}, {'name': 'distortion', 'params': {'drive_db': 2.0}}, {'name': 'stereo_widener', 'params': {'width': 0.3}}, {'name': 'gain', 'params': {'gain_db': -10.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track with Pop tambourine sounds, and I want to know the mixing style and audio effect parameters used in the reference. Can you help me?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. Based on the reference audio description, the effects are ordered as gain, panner, distortion, stereo widener, and reverb, which is consistent with the typical mixing workflow of adjusting volume, positioning, adding character, enhancing stereo width, and adding spatial depth. Step 2. For the FX parameter prediction plan, start with gain to set a proper level for the tambourine, ensuring it sits well in the mix. Use panner to place the tambourine slightly left in the stereo field for spatial balance. Apply a subtle distortion to add warmth and harmonic content without overdriving the signal. Adjust stereo widener to enhance the stereo image for a more immersive sound. Finally, use reverb with a medium room size and wide stereo width to create a sense of space and depth.",
+            "tools": [
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.75,
+                        "damping": 0.35,
+                        "width": 0.9,
+                        "mix_ratio": 1.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.1
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 2.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.3
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -10.0
+                    }
+                }
+            ],
+            "content": "The processing order is: gain, panner, distortion, stereo widener, and reverb. The gain reduces the input by 10dB to prevent clipping. The panner slightly shifts the sound to the left. A light distortion of 2dB adds warmth, followed by a subtle stereo widening of 30%. Finally, a reverb with a medium room size (75%) and wide stereo spread (90%) adds depth and space to the tambourine."
+        }
+    ]
+}

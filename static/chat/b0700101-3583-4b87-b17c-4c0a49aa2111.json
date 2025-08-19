@@ -1,0 +1,59 @@
+{
+    "id": "b0700101-3583-4b87-b17c-4c0a49aa2111",
+    "filename": "NightPanther_Fire_RAW_06_05",
+    "instrument": "brass section",
+    "genre": "Pop",
+    "fname": "NightPanther_Fire",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': 1.0, 'low_cutoff_freq': 110.0, 'low_q_factor': 2.0, 'mid_gain_db': -6.0, 'mid_cutoff_freq': 1000.0, 'mid_q_factor': 1.5, 'high_gain_db': 4.0, 'high_cutoff_freq': 4500.0, 'high_q_factor': 2.0}}, {'name': 'reverb', 'params': {'room_size': 0.4, 'damping': 0.35, 'width': 0.5, 'mix_ratio': 0.3}}, {'name': 'compressor', 'params': {'threshold_db': -14.0, 'ratio': 3.0, 'attack_ms': 10.0, 'release_ms': 200.0}}, {'name': 'panner', 'params': {'pan': 0.1}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track with a pop brass section. I'd like to know the mixing style and the audio effect parameters used in it."
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are: equalizer, reverb, compressor, and panner. Step 2. The FX parameter prediction plan includes boosting low frequencies, reducing mids, and increasing highs with the equalizer; applying subtle reverb with a small room size and moderate mix; using a compressor with a medium threshold and ratio to control dynamics; and setting a slight pan to the left to place the brass in the stereo field.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 1.0,
+                        "low_cutoff_freq": 110.0,
+                        "low_q_factor": 2.0,
+                        "mid_gain_db": -6.0,
+                        "mid_cutoff_freq": 1000.0,
+                        "mid_q_factor": 1.5,
+                        "high_gain_db": 4.0,
+                        "high_cutoff_freq": 4500.0,
+                        "high_q_factor": 2.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.4,
+                        "damping": 0.35,
+                        "width": 0.5,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -14.0,
+                        "ratio": 3.0,
+                        "attack_ms": 10.0,
+                        "release_ms": 200.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.1
+                    }
+                }
+            ],
+            "content": "The mixing style for the pop brass section includes an equalizer to boost low frequencies, cut mid frequencies, and enhance high frequencies. A reverb adds subtle spatial depth, while a compressor controls dynamics with a moderate ratio. A panner slightly shifts the sound to the left in the stereo field."
+        }
+    ]
+}

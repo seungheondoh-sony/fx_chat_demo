@@ -1,0 +1,65 @@
+{
+    "id": "bb248b37-552f-44ef-bcd4-69c38c953963",
+    "filename": "BigTroubles_Phantom_RAW_06_01",
+    "instrument": "male singer",
+    "genre": "Rock",
+    "fname": "BigTroubles_Phantom",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -35.0, 'ratio': 3.5, 'attack_ms': 340.0, 'release_ms': 500.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.1, 'feedback': 0.01, 'mix_ratio': 0.1}}, {'name': 'panner', 'params': {'pan': -0.7}}, {'name': 'stereo_widener', 'params': {'width': 0.4}}, {'name': 'distortion', 'params': {'drive_db': 18.0}}, {'name': 'reverb', 'params': {'room_size': 0.45, 'damping': 0.3, 'width': 0.05, 'mix_ratio': 1.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Rock male singer, and I want to know the mixing style used. Can you provide the audio effect parameters that might be used in this case?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The typical Rock male vocal chain starts with gain for level control, followed by compression to manage dynamics. Distortion is added for warmth and edge, followed by EQ for tonal shaping. Delay and reverb add spatial depth, and panning and stereo widening finalize the stereo image. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Gain should be set to match the vocal's input level. Compression requires a moderate threshold and ratio to control dynamics without over-squashing, with a slower attack and release for natural response. Distortion should be subtle to add character without harshness. EQ should focus on boosting clarity in the mid-range and rolling off unnecessary low frequencies. Delay and reverb should be used sparingly to add depth without overwhelming the vocal. Panning and stereo widening should be used to place the vocal in the mix and enhance stereo width.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -35.0,
+                        "ratio": 3.5,
+                        "attack_ms": 340.0,
+                        "release_ms": 500.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.1,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.1
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.7
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.4
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 18.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.45,
+                        "damping": 0.3,
+                        "width": 0.05,
+                        "mix_ratio": 1.0
+                    }
+                }
+            ],
+            "content": "The mixing style includes a compressor to control dynamics, followed by a subtle delay for depth. The vocal is panned slightly left and widened for stereo presence. Distortion adds a slight edge, while reverb creates a roomy feel. These settings are typical for a Rock male vocal mix."
+        }
+    ]
+}

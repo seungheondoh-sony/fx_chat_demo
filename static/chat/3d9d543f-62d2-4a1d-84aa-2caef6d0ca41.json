@@ -1,0 +1,92 @@
+{
+    "id": "3d9d543f-62d2-4a1d-84aa-2caef6d0ca41",
+    "filename": "DeadMilkmen_PrisonersCinema_RAW_05_01",
+    "instrument": "shaker",
+    "genre": "Rock",
+    "fname": "DeadMilkmen_PrisonersCinema",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 0.3}}, {'name': 'panner', 'params': {'pan': 0.0}}, {'name': 'limiter', 'params': {'threshold_db': -11.0, 'release_ms': 700.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.5, 'feedback': 0.01, 'mix_ratio': 0.1}}, {'name': 'equalizer', 'params': {'low_gain_db': 6.0, 'low_cutoff_freq': 340.0, 'low_q_factor': 1.6, 'mid_gain_db': -6.0, 'mid_cutoff_freq': 1250.0, 'mid_q_factor': 2.1, 'high_gain_db': -18.0, 'high_cutoff_freq': 7000.0, 'high_q_factor': 5.1}}, {'name': 'gain', 'params': {'gain_db': 10.0}}, {'name': 'compressor', 'params': {'threshold_db': -35.0, 'ratio': 5.5, 'attack_ms': 145.0, 'release_ms': 150.0}}, {'name': 'reverb', 'params': {'room_size': 0.7, 'damping': 0.35, 'width': 0.1, 'mix_ratio': 0.2}}, {'name': 'distortion', 'params': {'drive_db': 16.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock shaker sounds and I want to know the mixing style and the audio effect parameters used. Can you help me?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. Based on the reference audio description and the provided effect chain, the order of audio effects is: gain, equalizer, distortion, compressor, reverb, delay, stereo_widener, panner, and limiter. This order ensures proper signal flow for mixing and mastering. Step 2. The FX parameter prediction plan involves: boosting the gain to increase signal level, using EQ to cut or boost specific frequencies for clarity, applying distortion to add harmonic content, compressing to control dynamics, adding reverb for depth, using delay for subtle echo, widening the stereo image, centering the panning, and limiting to control peak levels. Parameter adjustments will follow a balanced and natural approach to maintain the rock shaker's character.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.3
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -11.0,
+                        "release_ms": 700.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.5,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.1
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 6.0,
+                        "low_cutoff_freq": 340.0,
+                        "low_q_factor": 1.6,
+                        "mid_gain_db": -6.0,
+                        "mid_cutoff_freq": 1250.0,
+                        "mid_q_factor": 2.1,
+                        "high_gain_db": -18.0,
+                        "high_cutoff_freq": 7000.0,
+                        "high_q_factor": 5.1
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 10.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -35.0,
+                        "ratio": 5.5,
+                        "attack_ms": 145.0,
+                        "release_ms": 150.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.7,
+                        "damping": 0.35,
+                        "width": 0.1,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 16.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the Rock shaker sound uses a chain of effects starting with a gain boost to increase loudness, followed by a low-cut and high-cut EQ to shape the frequency spectrum. Distortion is added for texture, then a compressor for dynamic control. Reverb and a subtle delay create depth and spatiality, while a limiter ensures peak control. The stereo widener and panner keep the sound centered but slightly wider. Parameters are set for a balanced, natural rock mix."
+        }
+    ]
+}

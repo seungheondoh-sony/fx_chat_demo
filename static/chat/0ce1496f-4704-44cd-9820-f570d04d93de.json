@@ -1,0 +1,50 @@
+{
+    "id": "0ce1496f-4704-44cd-9820-f570d04d93de",
+    "filename": "PortStWillow_StayEven_RAW_03_06",
+    "instrument": "kick drum",
+    "genre": "Singer/Songwriter",
+    "fname": "PortStWillow_StayEven",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.15, 'feedback': 0.01, 'mix_ratio': 0.7}}, {'name': 'compressor', 'params': {'threshold_db': -35.0, 'ratio': 3.5, 'attack_ms': 295.0, 'release_ms': 800.0}}, {'name': 'stereo_widener', 'params': {'width': 0.1}}, {'name': 'distortion', 'params': {'drive_db': 2.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Singer/Songwriter kick drum. Can you tell me what audio effect parameters were used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The effects used are delay, compressor, distortion, and stereo_widener. The order is delay first, followed by compression, distortion, and stereo_widener. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For delay, use a short delay time and minimal feedback for subtle echoes. For the compressor, use a low threshold and medium ratio with a fast attack and slower release for dynamic control. For distortion, apply a low drive for subtle saturation. For stereo_widener, use a small width adjustment for subtle spatial enhancement.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.15,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.7
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -35.0,
+                        "ratio": 3.5,
+                        "attack_ms": 295.0,
+                        "release_ms": 800.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.1
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 2.0
+                    }
+                }
+            ],
+            "content": "The processing chain includes a delay with a short time and low feedback for subtle tail, a compressor to control dynamics with a medium attack and slow release, a stereo widener for slight spatial enhancement, and a low drive distortion for added grit. The order is delay first, followed by compression, then distortion, and finally stereo widening."
+        }
+    ]
+}

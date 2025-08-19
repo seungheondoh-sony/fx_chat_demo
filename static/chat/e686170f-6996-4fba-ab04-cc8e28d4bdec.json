@@ -1,0 +1,63 @@
+{
+    "id": "e686170f-6996-4fba-ab04-cc8e28d4bdec",
+    "filename": "TheDistricts_Vermont_RAW_03_03",
+    "instrument": "drum set",
+    "genre": "Rock",
+    "fname": "TheDistricts_Vermont",
+    "fx_chain": "[{'name': 'limiter', 'params': {'threshold_db': -3.0, 'release_ms': 200.0}}, {'name': 'distortion', 'params': {'drive_db': 6.0}}, {'name': 'reverb', 'params': {'room_size': 0.35, 'damping': 0.3, 'width': 0.35, 'mix_ratio': 0.1}}, {'name': 'equalizer', 'params': {'low_gain_db': -4.0, 'low_cutoff_freq': 70.0, 'low_q_factor': 1.0, 'mid_gain_db': 6.0, 'mid_cutoff_freq': 250.0, 'mid_q_factor': 1.0, 'high_gain_db': -6.0, 'high_cutoff_freq': 2000.0, 'high_q_factor': 3.0}}, {'name': 'stereo_widener', 'params': {'width': 1.4}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Rock drum set and I want to understand the mixing style of the track. Can you provide the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain: equalizer, distortion, reverb, stereo widener, and limiter. Step 2. Create an FX parameter prediction plan: Use the equalizer to carve out space in the frequency spectrum, apply distortion for warmth and character, add reverb to create a sense of space, widen the stereo image using the stereo widener, and finally use the limiter to control the final output level and ensure consistent loudness.",
+            "tools": [
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -3.0,
+                        "release_ms": 200.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 6.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.35,
+                        "damping": 0.3,
+                        "width": 0.35,
+                        "mix_ratio": 0.1
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -4.0,
+                        "low_cutoff_freq": 70.0,
+                        "low_q_factor": 1.0,
+                        "mid_gain_db": 6.0,
+                        "mid_cutoff_freq": 250.0,
+                        "mid_q_factor": 1.0,
+                        "high_gain_db": -6.0,
+                        "high_cutoff_freq": 2000.0,
+                        "high_q_factor": 3.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                }
+            ],
+            "content": "The mixing style includes an equalizer to shape the frequency balance, a distortion plugin for subtle drive, a reverb for a small room ambience, a stereo widener to enhance spatial width, and a limiter to control dynamics. The effects are applied in the order of equalizer, distortion, reverb, stereo widener, and limiter."
+        }
+    ]
+}

@@ -1,0 +1,66 @@
+{
+    "id": "dca182df-3cbb-4c77-a958-d1448103745c",
+    "filename": "MatthewEntwistle_DontYouEver_RAW_07_01",
+    "instrument": "male singer",
+    "genre": "Jazz",
+    "fname": "MatthewEntwistle_DontYouEver",
+    "fx_chain": "[{'name': 'panner', 'params': {'pan': 0.1}}, {'name': 'stereo_widener', 'params': {'width': 1.1}}, {'name': 'distortion', 'params': {'drive_db': 4.0}}, {'name': 'gain', 'params': {'gain_db': -6.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -2.0, 'low_cutoff_freq': 240.0, 'low_q_factor': 1.1, 'mid_gain_db': -2.0, 'mid_cutoff_freq': 3250.0, 'mid_q_factor': 5.1, 'high_gain_db': -6.0, 'high_cutoff_freq': 7000.0, 'high_q_factor': 5.1}}, {'name': 'limiter', 'params': {'threshold_db': -16.0, 'release_ms': 400.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Jazz male singer. Can you help me understand the mixing style and provide the audio effect parameters used in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The reference used panner, stereo_widener, distortion, gain, equalizer, and limiter in the given order. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Panning should be slightly left for a natural stereo image. Stereo width should be enhanced slightly for a more open sound. Distortion should be subtle to add warmth without over-saturation. Gain should be adjusted to balance the signal level. The equalizer should cut lows and mids to reduce muddiness and cut highs to avoid harshness. The limiter should control dynamics and prevent clipping with a moderate release time.",
+            "tools": [
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.1
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 4.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -6.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -2.0,
+                        "low_cutoff_freq": 240.0,
+                        "low_q_factor": 1.1,
+                        "mid_gain_db": -2.0,
+                        "mid_cutoff_freq": 3250.0,
+                        "mid_q_factor": 5.1,
+                        "high_gain_db": -6.0,
+                        "high_cutoff_freq": 7000.0,
+                        "high_q_factor": 5.1
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -16.0,
+                        "release_ms": 400.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the Jazz male singer uses a chain of effects: Panning is slightly left (0.1), stereo width is enhanced (1.1), and subtle distortion (4.0 dB) adds warmth. The gain is reduced by 6.0 dB for balance. The equalizer cuts lows at 240 Hz (-2 dB), mids at 3250 Hz (-2 dB), and highs at 7000 Hz (-6 dB) to shape clarity and reduce harshness. A limiter with -16.0 dB threshold and 400 ms release ensures dynamic control."
+        }
+    ]
+}

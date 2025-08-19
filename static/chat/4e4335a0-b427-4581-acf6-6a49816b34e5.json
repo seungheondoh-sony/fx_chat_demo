@@ -1,0 +1,83 @@
+{
+    "id": "4e4335a0-b427-4581-acf6-6a49816b34e5",
+    "filename": "PatternIsMovement_SaveMe_RAW_08_02",
+    "instrument": "electronic organ",
+    "genre": "Electronic/Fusion",
+    "fname": "PatternIsMovement_SaveMe",
+    "fx_chain": "[{'name': 'limiter', 'params': {'threshold_db': -5.0, 'release_ms': 75.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -1.0, 'low_cutoff_freq': 90.0, 'low_q_factor': 0.5, 'mid_gain_db': -4.0, 'mid_cutoff_freq': 250.0, 'mid_q_factor': 2.0, 'high_gain_db': 2.0, 'high_cutoff_freq': 3000.0, 'high_q_factor': 3.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.08, 'feedback': 0.01, 'mix_ratio': 0.1}}, {'name': 'distortion', 'params': {'drive_db': 5.0}}, {'name': 'panner', 'params': {'pan': 0.2}}, {'name': 'compressor', 'params': {'threshold_db': -14.0, 'ratio': 2.5, 'attack_ms': 18.0, 'release_ms': 275.0}}, {'name': 'stereo_widener', 'params': {'width': 1.4}}, {'name': 'gain', 'params': {'gain_db': 6.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio that contains Electronic/Fusion electronic organ sounds. Can you tell me the mixing style of the reference and provide the audio effect parameters used?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The signal chain follows a typical mixing order: gain, compressor, equalizer, distortion, panner, stereo widener, delay, and limiter. This order ensures volume normalization, dynamic control, tonal shaping, harmonic enhancement, stereo positioning, spatial expansion, depth creation, and final level control.\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The gain should be used to set an optimal input level. The compressor should be set with a moderate threshold and ratio for dynamic control. The equalizer should be used to shape the frequency response, with low cuts to reduce muddiness, mid cuts for clarity, and high boosts for brightness. The distortion should apply a subtle amount of drive to add warmth. The panner should slightly offset the sound in the stereo field. The stereo widener should enhance the stereo image. The delay should add a short, subtle echo. The limiter should ensure the signal does not exceed the desired ceiling.",
+            "tools": [
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -5.0,
+                        "release_ms": 75.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -1.0,
+                        "low_cutoff_freq": 90.0,
+                        "low_q_factor": 0.5,
+                        "mid_gain_db": -4.0,
+                        "mid_cutoff_freq": 250.0,
+                        "mid_q_factor": 2.0,
+                        "high_gain_db": 2.0,
+                        "high_cutoff_freq": 3000.0,
+                        "high_q_factor": 3.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.08,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.1
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 5.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.2
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -14.0,
+                        "ratio": 2.5,
+                        "attack_ms": 18.0,
+                        "release_ms": 275.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 6.0
+                    }
+                }
+            ],
+            "content": "The mixing style enhances clarity and presence of the organ sound. The signal chain includes: a gain boost of 6 dB, followed by a compressor to control dynamics, an equalizer to cut lows and mids while boosting highs for brightness, a subtle distortion for character, a panner to slightly position the sound in the stereo field, a stereo widener for a spacious feel, a delay for subtle depth, and a limiter to prevent clipping."
+        }
+    ]
+}

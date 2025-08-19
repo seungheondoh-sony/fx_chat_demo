@@ -1,0 +1,86 @@
+{
+    "id": "e2c780b1-7947-4ba6-bcd4-55f7b89632c7",
+    "filename": "MusicDelta_FusionJazz_RAW_06_01",
+    "instrument": "trumpet",
+    "genre": "Jazz",
+    "fname": "MusicDelta_FusionJazz",
+    "fx_chain": "[{'name': 'reverb', 'params': {'room_size': 0.5, 'damping': 0.5, 'width': 0.35, 'mix_ratio': 1.0}}, {'name': 'distortion', 'params': {'drive_db': 6.0}}, {'name': 'compressor', 'params': {'threshold_db': -18.0, 'ratio': 3.0, 'attack_ms': 9.0, 'release_ms': 75.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 6.0, 'low_cutoff_freq': 90.0, 'low_q_factor': 1.5, 'mid_gain_db': -4.0, 'mid_cutoff_freq': 500.0, 'mid_q_factor': 2.0, 'high_gain_db': -1.0, 'high_cutoff_freq': 6500.0, 'high_q_factor': 2.0}}, {'name': 'stereo_widener', 'params': {'width': 1.1}}, {'name': 'panner', 'params': {'pan': 0.4}}, {'name': 'delay', 'params': {'delay_seconds': 0.08, 'feedback': 0.01, 'mix_ratio': 0.3}}, {'name': 'limiter', 'params': {'threshold_db': -8.0, 'release_ms': 150.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Jazz trumpet sounds, and I want to know the mixing style and audio effect parameters used in it."
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the audio effects are ordered as follows: gain, equalizer, distortion, compressor, panner, stereo_widener, delay, reverb, and limiter. This order ensures tonal shaping and dynamic control before spatial and final level adjustments. Step 2. For FX parameter prediction, the gain should be set to a moderate level to ensure the signal is neither too hot nor too quiet. The equalizer will emphasize low frequencies for warmth and de-emphasize mid and high frequencies to avoid harshness. The distortion will add mild harmonic content. The compressor will be set with a low threshold and moderate ratio to control dynamics. The panner will sit the trumpet slightly in the stereo field. The stereo widener will add subtle width. The delay will be short with low feedback for a natural echo effect. The reverb will add a moderate sense of space with a balanced mix. The limiter will be used to prevent clipping while preserving dynamic range.",
+            "tools": [
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.5,
+                        "damping": 0.5,
+                        "width": 0.35,
+                        "mix_ratio": 1.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 6.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -18.0,
+                        "ratio": 3.0,
+                        "attack_ms": 9.0,
+                        "release_ms": 75.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 6.0,
+                        "low_cutoff_freq": 90.0,
+                        "low_q_factor": 1.5,
+                        "mid_gain_db": -4.0,
+                        "mid_cutoff_freq": 500.0,
+                        "mid_q_factor": 2.0,
+                        "high_gain_db": -1.0,
+                        "high_cutoff_freq": 6500.0,
+                        "high_q_factor": 2.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.4
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.08,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -8.0,
+                        "release_ms": 150.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the Jazz trumpet reference audio includes a compressor to control dynamics, an equalizer to shape the tone, a reverb to add space, a delay for subtle timing effects, a limiter for peak control, and a stereo widener. The signal is panned slightly and a mild distortion is applied for warmth. Parameters are set to enhance the natural brass timbre while maintaining clarity and presence."
+        }
+    ]
+}

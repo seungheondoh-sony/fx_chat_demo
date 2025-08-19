@@ -1,0 +1,71 @@
+{
+    "id": "906f5153-44d9-4333-888e-565e198ea03a",
+    "filename": "CassandraJenkins_PerfectDay_RAW_01_07",
+    "instrument": "string section",
+    "genre": "Pop",
+    "fname": "CassandraJenkins_PerfectDay",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': 5.0, 'low_cutoff_freq': 110.0, 'low_q_factor': 3.0, 'mid_gain_db': -1.0, 'mid_cutoff_freq': 500.0, 'mid_q_factor': 0.5, 'high_gain_db': 3.0, 'high_cutoff_freq': 4500.0, 'high_q_factor': 1.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.08, 'feedback': 0.25, 'mix_ratio': 0.2}}, {'name': 'distortion', 'params': {'drive_db': 1.0}}, {'name': 'stereo_widener', 'params': {'width': 1.4}}, {'name': 'limiter', 'params': {'threshold_db': -4.0, 'release_ms': 300.0}}, {'name': 'reverb', 'params': {'room_size': 0.55, 'damping': 0.3, 'width': 0.3, 'mix_ratio': 0.6}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file of a Pop string section and want to know the mixing style used. Can you provide the audio effect parameters used in the mix?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. The reference mix involves the following effects in order: equalizer, delay, distortion, stereo_widener, reverb, and limiter. Step 2. The parameter prediction plan starts with EQ to shape the tone, followed by delay for spatial depth, light distortion for harmonic richness, stereo widening for a broad stereo image, reverb for room ambience, and a limiter to control the final output level and prevent clipping.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 5.0,
+                        "low_cutoff_freq": 110.0,
+                        "low_q_factor": 3.0,
+                        "mid_gain_db": -1.0,
+                        "mid_cutoff_freq": 500.0,
+                        "mid_q_factor": 0.5,
+                        "high_gain_db": 3.0,
+                        "high_cutoff_freq": 4500.0,
+                        "high_q_factor": 1.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.08,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 1.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -4.0,
+                        "release_ms": 300.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.55,
+                        "damping": 0.3,
+                        "width": 0.3,
+                        "mix_ratio": 0.6
+                    }
+                }
+            ],
+            "content": "The mix starts with an equalizer to boost low frequencies (110 Hz, +5 dB), cut mids (500 Hz, -1 dB), and enhance highs (4.5 kHz, +3 dB). A subtle delay (80 ms, 25% feedback, 20% mix) adds depth. A low drive distortion (+1 dB) adds warmth. The stereo widener increases width to 1.4 for a spacious feel. A limiter at -4 dB ensures dynamic control with a 300 ms release. Reverb with a medium room size (55%), 30% damping, and 60% mix adds a natural ambience."
+        }
+    ]
+}

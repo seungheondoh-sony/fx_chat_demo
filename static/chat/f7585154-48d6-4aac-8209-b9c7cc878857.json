@@ -1,0 +1,70 @@
+{
+    "id": "f7585154-48d6-4aac-8209-b9c7cc878857",
+    "filename": "Grants_PunchDrunk_RAW_03_01",
+    "instrument": "male rapper",
+    "genre": "Rap",
+    "fname": "Grants_PunchDrunk",
+    "fx_chain": "[{'name': 'limiter', 'params': {'threshold_db': -10.0, 'release_ms': 100.0}}, {'name': 'distortion', 'params': {'drive_db': 7.0}}, {'name': 'reverb', 'params': {'room_size': 0.4, 'damping': 0.35, 'width': 0.4, 'mix_ratio': 0.3}}, {'name': 'gain', 'params': {'gain_db': -6.0}}, {'name': 'compressor', 'params': {'threshold_db': -14.0, 'ratio': 3.0, 'attack_ms': 20.0, 'release_ms': 200.0}}, {'name': 'stereo_widener', 'params': {'width': 1.4}}, {'name': 'panner', 'params': {'pan': 0.2}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a rap track with a male rapper. I want to understand the mixing style of this track. Can you tell me what audio effect parameters might be used in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1: From the reference audio, the audio effects in the chain are likely in the order of gain, compressor, distortion, reverb, stereo_widener, panner, and limiter. Step 2: For the FX parameter prediction plan, begin with a gain reduction to manage input level, use a compressor with moderate threshold and ratio for dynamic control, apply a subtle distortion for warmth, add a small room reverb with a dry/wet mix for depth, widen the stereo image slightly, pan the track to the right for spatial placement, and finish with a limiter to prevent clipping.",
+            "tools": [
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "release_ms": 100.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 7.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.4,
+                        "damping": 0.35,
+                        "width": 0.4,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -6.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -14.0,
+                        "ratio": 3.0,
+                        "attack_ms": 20.0,
+                        "release_ms": 200.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.2
+                    }
+                }
+            ],
+            "content": "The mixing chain includes a gain adjustment to reduce input level, followed by a compressor for dynamic control. A distortion plugin adds subtle warmth, and a reverb with small room size creates depth. The signal is widened slightly, panned to the right, and a limiter ensures peak control."
+        }
+    ]
+}

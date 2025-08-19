@@ -1,0 +1,43 @@
+{
+    "id": "e2df310d-06f5-4335-b0fe-ca4282b7de7c",
+    "filename": "TablaBreakbeatScience_MiloVsMongo_RAW_09_02",
+    "instrument": "tabla",
+    "genre": "Electronic/Fusion",
+    "fname": "TablaBreakbeatScience_MiloVsMongo",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 1.3}}, {'name': 'limiter', 'params': {'threshold_db': -8.0, 'release_ms': 250.0}}, {'name': 'compressor', 'params': {'threshold_db': -20.0, 'ratio': 5.0, 'attack_ms': 465.0, 'release_ms': 650.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track with Electronic/Fusion tabla sounds, and I want to know the mixing style used. Can you tell me the audio effect parameters used in the track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The previously identified effects are stereo_widener, compressor, and limiter, in that order. Additional effects like gain, distortion, delay, or reverb may be present, but they are not yet confirmed. Step 2. Create an FX parameter prediction plan. For stereo_widener, increase width slightly to enhance the spatial field without overwidening. For the compressor, set a lower threshold to catch more dynamics, use a moderate ratio to maintain punch, and adjust attack and release to complement the tabla's rhythmic nature. For the limiter, set a threshold just below 0 dBFS to avoid clipping and adjust the release to allow natural transients.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.3
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -8.0,
+                        "release_ms": 250.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "ratio": 5.0,
+                        "attack_ms": 465.0,
+                        "release_ms": 650.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the Electronic/Fusion tabla track uses a stereo widener to enhance the spatial width, a compressor to control dynamic range with a medium ratio, and a limiter to prevent clipping while maintaining loudness."
+        }
+    ]
+}

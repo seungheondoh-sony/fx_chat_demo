@@ -1,0 +1,92 @@
+{
+    "id": "d3d7a245-2bba-4f65-a140-e617d0f6213d",
+    "filename": "EthanHein_GirlOnABridge_RAW_04_01",
+    "instrument": "string section",
+    "genre": "Electronic/Fusion",
+    "fname": "EthanHein_GirlOnABridge",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': -18.0, 'low_cutoff_freq': 20.0, 'low_q_factor': 2.6, 'mid_gain_db': 10.0, 'mid_cutoff_freq': 1000.0, 'mid_q_factor': 0.6, 'high_gain_db': -6.0, 'high_cutoff_freq': 14000.0, 'high_q_factor': 5.1}}, {'name': 'distortion', 'params': {'drive_db': 4.0}}, {'name': 'compressor', 'params': {'threshold_db': -40.0, 'ratio': 4.0, 'attack_ms': 190.0, 'release_ms': 200.0}}, {'name': 'gain', 'params': {'gain_db': -4.0}}, {'name': 'limiter', 'params': {'threshold_db': -14.0, 'release_ms': 600.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.25, 'feedback': 0.01, 'mix_ratio': 0.6}}, {'name': 'stereo_widener', 'params': {'width': 1.0}}, {'name': 'reverb', 'params': {'room_size': 0.75, 'damping': 0.85, 'width': 0.25, 'mix_ratio': 0.2}}, {'name': 'panner', 'params': {'pan': -0.4}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with an Electronic/Fusion string section. Can you tell me the mixing style and the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the audio effects are ordered as: equalizer, distortion, compressor, gain, limiter, delay, stereo_widener, reverb, and panner. The chain prioritizes tonal shaping, dynamic control, level adjustment, spatial enhancement, and stereo placement. Step 2. The FX parameter prediction plan will begin with EQ to sculpt the frequency response, then use subtle distortion for warmth. Compression will tame dynamics with medium attack and release. Gain will set the final output level, followed by a limiter to prevent clipping. Delay and reverb will add depth, while the stereo widener and panner will shape the stereo image.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -18.0,
+                        "low_cutoff_freq": 20.0,
+                        "low_q_factor": 2.6,
+                        "mid_gain_db": 10.0,
+                        "mid_cutoff_freq": 1000.0,
+                        "mid_q_factor": 0.6,
+                        "high_gain_db": -6.0,
+                        "high_cutoff_freq": 14000.0,
+                        "high_q_factor": 5.1
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 4.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -40.0,
+                        "ratio": 4.0,
+                        "attack_ms": 190.0,
+                        "release_ms": 200.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -4.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -14.0,
+                        "release_ms": 600.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.25,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.6
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.75,
+                        "damping": 0.85,
+                        "width": 0.25,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.4
+                    }
+                }
+            ],
+            "content": "The mixing style involves a balanced blend of warmth and clarity for the string section. The chain starts with an equalizer to enhance low-mid warmth and control high frequencies. A subtle distortion adds harmonic richness, followed by a compressor for dynamic control. Gain adjustment ensures proper level, and a limiter prevents clipping. Delay and reverb add depth and space, while a stereo widener enhances the spatial feel. The panner slightly positions the sound in the stereo field."
+        }
+    ]
+}

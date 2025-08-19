@@ -1,0 +1,63 @@
+{
+    "id": "7e5db6e2-c1ce-455f-a8e6-0d56fdbe51d3",
+    "filename": "Auctioneer_OurFutureFaces_RAW_07_02",
+    "instrument": "vibraphone",
+    "genre": "Singer/Songwriter",
+    "fname": "Auctioneer_OurFutureFaces",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 1.3}}, {'name': 'distortion', 'params': {'drive_db': 4.0}}, {'name': 'panner', 'params': {'pan': 0.0}}, {'name': 'limiter', 'params': {'threshold_db': -12.0, 'release_ms': 700.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.1, 'feedback': 0.01, 'mix_ratio': 0.3}}, {'name': 'reverb', 'params': {'room_size': 0.65, 'damping': 0.15, 'width': 0.45, 'mix_ratio': 0.5}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track that includes Singer/Songwriter vibraphone sounds. Can you tell me the mixing style used and the parameters of the audio effects applied in the track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the plugin chain includes stereo_widener, distortion, panner, limiter, delay, and reverb, in that order. The effects are applied to enhance spatial depth, add subtle saturation, center the sound, control dynamics, add timing, and create room ambience. Step 2. The stereo widener will be set to a moderate width to enhance spatiality without over-widening. The distortion will apply a light drive to add warmth. The panner will remain centered for a balanced stereo image. The limiter will be set with a moderate threshold and a longer release to manage dynamics smoothly. The delay will have a short time and low feedback for subtle echoes, while the reverb will add a moderate sense of space with controlled mix and width.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.3
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 4.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -12.0,
+                        "release_ms": 700.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.1,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.65,
+                        "damping": 0.15,
+                        "width": 0.45,
+                        "mix_ratio": 0.5
+                    }
+                }
+            ],
+            "content": "The mixing style emphasizes clarity and warmth for the vibraphone sound. The plugin chain includes a stereo widener for spatial depth (width 1.3), light distortion to add subtle grit (4.0 dB drive), a centered panner, a limiter to control dynamics (-12 dB threshold, 700 ms release), a short delay for subtle timing (0.1 seconds, 0.3 mix ratio), and reverb to add room ambience (room size 0.65, 0.5 mix ratio)."
+        }
+    ]
+}

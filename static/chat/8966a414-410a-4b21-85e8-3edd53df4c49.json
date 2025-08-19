@@ -1,0 +1,38 @@
+{
+    "id": "8966a414-410a-4b21-85e8-3edd53df4c49",
+    "filename": "TablaBreakbeatScience_Vger_RAW_09_02",
+    "instrument": "tabla",
+    "genre": "Electronic/Fusion",
+    "fname": "TablaBreakbeatScience_Vger",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -16.0, 'ratio': 2.0, 'attack_ms': 2.0, 'release_ms': 250.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.01, 'feedback': 0.25, 'mix_ratio': 0.7}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track with electronic/fusion tabla sounds. Can you tell me the mixing style and suggest the audio effect parameters used in the track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. Based on the reference audio with electronic/fusion tabla sounds, the likely effect chain includes gain, distortion, equalizer, compressor, reverb, delay, limiter, panner, and stereo widener. Step 2. Start with gain to set a consistent input level, then use distortion to add warmth or edge. Apply equalizer to carve out frequency conflicts, then compressor to manage dynamics. Add reverb for depth, delay for rhythmic echoes, and limiter to ensure the final output is consistent. Use panner for stereo placement and stereo widener to enhance the spatial width.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -16.0,
+                        "ratio": 2.0,
+                        "attack_ms": 2.0,
+                        "release_ms": 250.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.01,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.7
+                    }
+                }
+            ],
+            "content": "A light compression is applied first to control dynamics, followed by a short delay to add subtle spatial depth. The compressor has a threshold of -16 dB, a 2:1 ratio, fast attack, and medium release. The delay adds a 10 ms time offset with 25% feedback and 70% mix to blend naturally with the tabla."
+        }
+    ]
+}

@@ -1,0 +1,64 @@
+{
+    "id": "7940854a-c4e2-454e-8e02-308108354a59",
+    "filename": "Torres_NewSkin_RAW_01_02",
+    "instrument": "distorted electric guitar",
+    "genre": "Rock",
+    "fname": "Torres_NewSkin",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': 16.0, 'low_cutoff_freq': 40.0, 'low_q_factor': 1.6, 'mid_gain_db': -10.0, 'mid_cutoff_freq': 3750.0, 'mid_q_factor': 4.6, 'high_gain_db': -18.0, 'high_cutoff_freq': 14000.0, 'high_q_factor': 4.6}}, {'name': 'stereo_widener', 'params': {'width': 0.6}}, {'name': 'gain', 'params': {'gain_db': 2.0}}, {'name': 'reverb', 'params': {'room_size': 0.1, 'damping': 0.8, 'width': 0.05, 'mix_ratio': 0.2}}, {'name': 'delay', 'params': {'delay_seconds': 0.35, 'feedback': 0.01, 'mix_ratio': 0.1}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track that features a Rock distorted electric guitar sound. I'd like to know the mixing style of the reference audio and the audio effect parameters used. Can you help me understand the processing chain?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1: From the reference audio, the audio effects are ordered as equalizer, stereo_widener, gain, reverb, and delay. This is a typical post-processing chain for a distorted electric guitar, where EQ is applied first to shape the tone, followed by stereo imaging, level adjustment, reverb for depth, and a subtle delay for timing.\\nStep 2: For the FX parameter prediction plan, the equalizer will likely boost low frequencies for warmth and cut mids and highs to avoid harshness. The stereo_widener will be set to a moderate width to enhance stereo imaging without overwidening. Gain will be used to adjust the signal level before time-based effects. The reverb will have a small room size with high damping for a tight sound and a low mix ratio for subtle depth. The delay will have a short time with low feedback and a low mix to create a slight echo without overshadowing the dry signal.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 16.0,
+                        "low_cutoff_freq": 40.0,
+                        "low_q_factor": 1.6,
+                        "mid_gain_db": -10.0,
+                        "mid_cutoff_freq": 3750.0,
+                        "mid_q_factor": 4.6,
+                        "high_gain_db": -18.0,
+                        "high_cutoff_freq": 14000.0,
+                        "high_q_factor": 4.6
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.6
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 2.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.1,
+                        "damping": 0.8,
+                        "width": 0.05,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.35,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.1
+                    }
+                }
+            ],
+            "content": "The mixing style for the Rock distorted electric guitar is designed to enhance low frequencies, cut harsh midrange, and reduce overly bright high frequencies. The processing chain includes an equalizer boosting low-end, a stereo widener for subtle spatiality, a gain stage for level matching, a short reverb for depth, and a minimal delay for subtle timing effects."
+        }
+    ]
+}

@@ -1,0 +1,30 @@
+{
+    "id": "4441f027-0cae-4c22-bd63-613065a218f4",
+    "filename": "MusicDelta_Vivaldi_RAW_03_01",
+    "instrument": "cello",
+    "genre": "Classical",
+    "fname": "MusicDelta_Vivaldi",
+    "fx_chain": "[{'name': 'reverb', 'params': {'room_size': 0.35, 'damping': 0.5, 'width': 0.35, 'mix_ratio': 0.5}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with classical cello sounds. Can you help me identify the mixing style and the audio effect parameters used in the reference audio?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. Classical cello mixes often start with gain control to set the input level, followed by an equalizer to shape the tone, then a compressor to manage dynamics, and finally reverb to add spatial depth. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For the gain, a moderate boost may be applied to achieve a balanced level. The equalizer will likely target the low and high frequencies to enhance body and clarity. The compressor will have a medium threshold and ratio to gently control dynamics, with a fast attack and moderate release. The reverb will maintain a natural sound with a small to medium room size and balanced mix.",
+            "tools": [
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.35,
+                        "damping": 0.5,
+                        "width": 0.35,
+                        "mix_ratio": 0.5
+                    }
+                }
+            ],
+            "content": "The mixing style for classical cello often emphasizes natural reverb to create a sense of space. A reverb effect with a small to medium room size, moderate damping, and a balanced mix ratio is commonly used. The provided reverb parameters create a subtle and warm spatial effect suitable for classical cello sounds."
+        }
+    ]
+}

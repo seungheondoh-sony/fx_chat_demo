@@ -1,0 +1,80 @@
+{
+    "id": "5a646851-8ecd-41a8-a928-935fa03b205f",
+    "filename": "MusicDelta_GriegTrolltog_RAW_17_01",
+    "instrument": "timpani",
+    "genre": "Classical",
+    "fname": "MusicDelta_GriegTrolltog",
+    "fx_chain": "[{'name': 'reverb', 'params': {'room_size': 0.35, 'damping': 0.45, 'width': 0.3, 'mix_ratio': 0.8}}, {'name': 'limiter', 'params': {'threshold_db': -2.0, 'release_ms': 250.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.18, 'feedback': 0.01, 'mix_ratio': 0.2}}, {'name': 'stereo_widener', 'params': {'width': 1.4}}, {'name': 'equalizer', 'params': {'low_gain_db': 2.0, 'low_cutoff_freq': 100.0, 'low_q_factor': 3.0, 'mid_gain_db': 5.0, 'mid_cutoff_freq': 1000.0, 'mid_q_factor': 0.5, 'high_gain_db': -1.0, 'high_cutoff_freq': 7500.0, 'high_q_factor': 2.0}}, {'name': 'distortion', 'params': {'drive_db': 10.0}}, {'name': 'compressor', 'params': {'threshold_db': -13.0, 'ratio': 1.0, 'attack_ms': 21.0, 'release_ms': 125.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with classical timpani sounds and I want to know the mixing style of it. Can you help me find out the audio effect parameters used in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the audio effects in the chain are: distortion, equalizer, stereo_widener, reverb, delay, compressor, and limiter. Step 2. The FX parameter prediction plan includes increasing low and mid frequencies with the equalizer for a full timpani sound, applying moderate distortion for harmonic richness, widening the stereo field slightly, adding subtle reverb for space, using minimal delay for depth, employing a compressor with a low ratio for gentle dynamic control, and a limiter to ensure clean headroom.",
+            "tools": [
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.35,
+                        "damping": 0.45,
+                        "width": 0.3,
+                        "mix_ratio": 0.8
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -2.0,
+                        "release_ms": 250.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.18,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 2.0,
+                        "low_cutoff_freq": 100.0,
+                        "low_q_factor": 3.0,
+                        "mid_gain_db": 5.0,
+                        "mid_cutoff_freq": 1000.0,
+                        "mid_q_factor": 0.5,
+                        "high_gain_db": -1.0,
+                        "high_cutoff_freq": 7500.0,
+                        "high_q_factor": 2.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 10.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -13.0,
+                        "ratio": 1.0,
+                        "attack_ms": 21.0,
+                        "release_ms": 125.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the classical timpani includes a compressor for dynamic control, a limiter to prevent clipping, an equalizer to shape the tonal balance, a reverb to add spatial depth, a stereo widener for a broader soundstage, a delay for subtle time-based effects, and a distortion plugin for added harmonic content."
+        }
+    ]
+}

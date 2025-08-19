@@ -1,0 +1,86 @@
+{
+    "id": "b4310c92-b1f4-4de5-b59c-e042df6283fc",
+    "filename": "Meaxic_YouListen_RAW_07_02",
+    "instrument": "kick drum",
+    "genre": "Rock",
+    "fname": "Meaxic_YouListen",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': -1.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 4.0, 'low_cutoff_freq': 100.0, 'low_q_factor': 2.0, 'mid_gain_db': 3.0, 'mid_cutoff_freq': 1000.0, 'mid_q_factor': 1.5, 'high_gain_db': -4.0, 'high_cutoff_freq': 3500.0, 'high_q_factor': 3.0}}, {'name': 'limiter', 'params': {'threshold_db': -8.0, 'release_ms': 250.0}}, {'name': 'compressor', 'params': {'threshold_db': -20.0, 'ratio': 2.0, 'attack_ms': 12.0, 'release_ms': 200.0}}, {'name': 'reverb', 'params': {'room_size': 0.45, 'damping': 0.55, 'width': 0.4, 'mix_ratio': 0.5}}, {'name': 'panner', 'params': {'pan': 0.1}}, {'name': 'distortion', 'params': {'drive_db': 2.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.12, 'feedback': 0.25, 'mix_ratio': 0.2}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock kick drum sounds, and I want to know the mixing style and audio effect parameters used in it. Can you help me with that?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. Based on the reference audio of a Rock kick drum, the typical effect chain is: gain, equalizer, compressor, distortion, reverb, delay, panner, and limiter. This order ensures level normalization, frequency shaping, dynamic control, harmonic enhancement, spatial depth, rhythmic echo, stereo positioning, and final level protection. Step 2. The FX parameter prediction plan is as follows: Adjust gain to normalize the input level. Use the equalizer to boost low frequencies for punch, mid frequencies for presence, and cut high frequencies to avoid harshness. Set the compressor threshold to catch peaks, with a moderate ratio, fast attack, and medium release. Apply subtle distortion to add warmth and character. Use reverb with a small room size and moderate mix to add depth without overwhelming. Set delay with short time and low feedback for subtle echoes. Pan the kick slightly towards the center. Finally, use a limiter with a ceiling just below 0 dB to prevent clipping.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -1.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 4.0,
+                        "low_cutoff_freq": 100.0,
+                        "low_q_factor": 2.0,
+                        "mid_gain_db": 3.0,
+                        "mid_cutoff_freq": 1000.0,
+                        "mid_q_factor": 1.5,
+                        "high_gain_db": -4.0,
+                        "high_cutoff_freq": 3500.0,
+                        "high_q_factor": 3.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -8.0,
+                        "release_ms": 250.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "ratio": 2.0,
+                        "attack_ms": 12.0,
+                        "release_ms": 200.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.45,
+                        "damping": 0.55,
+                        "width": 0.4,
+                        "mix_ratio": 0.5
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.1
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 2.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.12,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.2
+                    }
+                }
+            ],
+            "content": "Here is a typical mixing chain for a Rock kick drum: Start with a gain adjustment to normalize the level. Use an equalizer to boost low frequencies for punch, mid frequencies for presence, and cut high frequencies to reduce harshness. Apply a compressor to control dynamics, add a touch of distortion for grit, and use reverb and delay for space and depth. Finish with a limiter to prevent clipping. The panner keeps the kick centered in the mix."
+        }
+    ]
+}

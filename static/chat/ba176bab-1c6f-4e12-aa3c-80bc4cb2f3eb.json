@@ -1,0 +1,28 @@
+{
+    "id": "ba176bab-1c6f-4e12-aa3c-80bc4cb2f3eb",
+    "filename": "DeadMilkmen_PrisonersCinema_RAW_05_01",
+    "instrument": "shaker",
+    "genre": "Rock",
+    "fname": "DeadMilkmen_PrisonersCinema",
+    "fx_chain": "[{'name': 'limiter', 'params': {'threshold_db': -2.0, 'release_ms': 200.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio that contains Rock shaker sounds. Can you tell me the mixing style and suggest the audio effect parameters similar to the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The typical chain for Rock shaker sounds would include: gain, equalizer, distortion, compressor, reverb, delay, panner, stereo_widener, and limiter. Step 2. Create an FX parameter prediction plan. Begin with gain to set the initial volume. Use equalizer to carve out low frequencies and enhance mid/high frequencies. Apply distortion to add warmth and character. Use compressor to tame dynamics and add sustain. Add reverb for depth and space. Introduce delay for rhythmic echoes. Adjust panning to position in the stereo field. Use stereo_widener to enhance width. Finish with a limiter to control peak levels and ensure loudness.",
+            "tools": [
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -2.0,
+                        "release_ms": 200.0
+                    }
+                }
+            ],
+            "content": "The mixing style for Rock shaker sounds typically involves using a limiter to control peak levels and ensure clarity in the mix. A limiter with a threshold of -2 dB and a release time of 200 ms helps maintain loudness while preserving the dynamic feel of the sound."
+        }
+    ]
+}

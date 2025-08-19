@@ -1,0 +1,77 @@
+{
+    "id": "84ec8c98-c94a-4a7b-8c0b-fb9ac87e9979",
+    "filename": "MatthewEntwistle_DontYouEver_RAW_07_01",
+    "instrument": "male singer",
+    "genre": "Jazz",
+    "fname": "MatthewEntwistle_DontYouEver",
+    "fx_chain": "[{'name': 'reverb', 'params': {'room_size': 0.9, 'damping': 0.25, 'width': 0.35, 'mix_ratio': 0.2}}, {'name': 'delay', 'params': {'delay_seconds': 0.15, 'feedback': 0.01, 'mix_ratio': 0.3}}, {'name': 'limiter', 'params': {'threshold_db': -5.0, 'release_ms': 800.0}}, {'name': 'stereo_widener', 'params': {'width': 0.5}}, {'name': 'panner', 'params': {'pan': 0.8}}, {'name': 'equalizer', 'params': {'low_gain_db': -6.0, 'low_cutoff_freq': 180.0, 'low_q_factor': 4.1, 'mid_gain_db': 20.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 3.6, 'high_gain_db': 14.0, 'high_cutoff_freq': 14000.0, 'high_q_factor': 3.6}}, {'name': 'distortion', 'params': {'drive_db': 4.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Jazz male singer and I want to understand the mixing style used in the audio. Could you provide me with the audio effect parameters similar to the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The plugin chain includes: Equalizer, Distortion, Panner, Stereo Widener, Reverb, Delay, and Limiter. The order suggests tonal shaping first, followed by subtle saturation, stereo positioning, spatial effects, and final dynamic control. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The Equalizer should focus on a low-cut to remove rumble, a mid-boost to enhance vocal clarity, and a high-boost for air. Distortion should apply a gentle drive to add warmth without over-saturation. Panning should slightly place the vocal in the stereo field for a natural feel. The Stereo Widener should enhance the width without creating an unnatural sense of space. Reverb should add a sense of depth with a medium room size and subtle mix. Delay should create a short, minimal feedback tail to complement the rhythm. The Limiter should control the output level with a moderate threshold and slower release for smooth dynamics.",
+            "tools": [
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.9,
+                        "damping": 0.25,
+                        "width": 0.35,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.15,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -5.0,
+                        "release_ms": 800.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.5
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.8
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -6.0,
+                        "low_cutoff_freq": 180.0,
+                        "low_q_factor": 4.1,
+                        "mid_gain_db": 20.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 3.6,
+                        "high_gain_db": 14.0,
+                        "high_cutoff_freq": 14000.0,
+                        "high_q_factor": 3.6
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 4.0
+                    }
+                }
+            ],
+            "content": "The suggested plugin chain for the Jazz male singer is: 1) Equalizer to shape the tone with low-cut, mid-boost, and high-boost, 2) Distortion for subtle warmth, 3) Panner to place the vocal in the stereo field, 4) Stereo widener to enhance spatiality, 5) Reverb to add space and depth, 6) Delay for rhythmic tail, and 7) Limiter to control dynamic range. Parameters are optimized for a smooth and natural Jazz vocal mix."
+        }
+    ]
+}

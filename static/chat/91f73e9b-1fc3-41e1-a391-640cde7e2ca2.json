@@ -1,0 +1,58 @@
+{
+    "id": "91f73e9b-1fc3-41e1-a391-640cde7e2ca2",
+    "filename": "SweetLights_YouLetMeDown_RAW_06_14",
+    "instrument": "snare drum",
+    "genre": "Pop",
+    "fname": "SweetLights_YouLetMeDown",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 1.4}}, {'name': 'delay', 'params': {'delay_seconds': 0.01, 'feedback': 0.25, 'mix_ratio': 0.6}}, {'name': 'equalizer', 'params': {'low_gain_db': 4.0, 'low_cutoff_freq': 110.0, 'low_q_factor': 1.0, 'mid_gain_db': 1.0, 'mid_cutoff_freq': 250.0, 'mid_q_factor': 1.0, 'high_gain_db': 6.0, 'high_cutoff_freq': 6000.0, 'high_q_factor': 0.5}}, {'name': 'compressor', 'params': {'threshold_db': -16.0, 'ratio': 2.0, 'attack_ms': 17.0, 'release_ms': 75.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with a Pop snare drum sound. Can you tell me the mixing style of the reference audio by providing the audio effect parameters used?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The effects used are stereo_widener, delay, equalizer, and compressor. The order suggests widening first, followed by delay for spatial depth, then EQ for tonal shaping, and finally compression for dynamic control. Step 2. Create an FX parameter prediction plan. For stereo_widener, increase width to emphasize stereo presence. For delay, use a short delay time with low feedback to create subtle echoes. For the equalizer, boost low frequencies for punch and high frequencies for clarity. For the compressor, set a moderate threshold and ratio with fast attack and medium release to control dynamics and enhance sustain.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.01,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.6
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 4.0,
+                        "low_cutoff_freq": 110.0,
+                        "low_q_factor": 1.0,
+                        "mid_gain_db": 1.0,
+                        "mid_cutoff_freq": 250.0,
+                        "mid_q_factor": 1.0,
+                        "high_gain_db": 6.0,
+                        "high_cutoff_freq": 6000.0,
+                        "high_q_factor": 0.5
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -16.0,
+                        "ratio": 2.0,
+                        "attack_ms": 17.0,
+                        "release_ms": 75.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the Pop snare drum uses a stereo widener to enhance width, a short delay for subtle spatial depth, an equalizer boosting low and high frequencies for punch and clarity, and a compressor to control dynamics and add sustain."
+        }
+    ]
+}

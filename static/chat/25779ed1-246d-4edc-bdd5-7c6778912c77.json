@@ -1,0 +1,74 @@
+{
+    "id": "25779ed1-246d-4edc-bdd5-7c6778912c77",
+    "filename": "AimeeNorwich_Child_RAW_01_07",
+    "instrument": "toms",
+    "genre": "Singer/Songwriter",
+    "fname": "AimeeNorwich_Child",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': -5.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -1.0, 'low_cutoff_freq': 60.0, 'low_q_factor': 3.0, 'mid_gain_db': 4.0, 'mid_cutoff_freq': 1000.0, 'mid_q_factor': 0.5, 'high_gain_db': 2.0, 'high_cutoff_freq': 4500.0, 'high_q_factor': 2.0}}, {'name': 'panner', 'params': {'pan': -0.5}}, {'name': 'distortion', 'params': {'drive_db': 10.0}}, {'name': 'limiter', 'params': {'threshold_db': -4.0, 'release_ms': 250.0}}, {'name': 'stereo_widener', 'params': {'width': 1.3}}, {'name': 'delay', 'params': {'delay_seconds': 0.09, 'feedback': 0.25, 'mix_ratio': 0.7}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file of a Singer/Songwriter track with toms. Can you analyze the mixing style and provide the audio effect parameters used in the track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The effects are ordered as: gain, equalizer, panner, distortion, stereo_widener, delay, limiter. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For gain, lower the input level slightly to prevent clipping. For the equalizer, cut low frequencies to reduce muddiness, boost mid frequencies to add presence, and slightly enhance high frequencies for clarity. For the panner, place the toms slightly to the left in the stereo field. For the distortion, apply a moderate amount of drive to add warmth and character. For the stereo_widener, increase the width to create a more immersive stereo image. For the delay, set a short delay time with low feedback to add subtle depth without overwhelming the mix. For the limiter, set a ceiling just above the peak level and use a medium release time to control dynamics without harshness.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -5.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -1.0,
+                        "low_cutoff_freq": 60.0,
+                        "low_q_factor": 3.0,
+                        "mid_gain_db": 4.0,
+                        "mid_cutoff_freq": 1000.0,
+                        "mid_q_factor": 0.5,
+                        "high_gain_db": 2.0,
+                        "high_cutoff_freq": 4500.0,
+                        "high_q_factor": 2.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.5
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 10.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -4.0,
+                        "release_ms": 250.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.3
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.09,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.7
+                    }
+                }
+            ],
+            "content": "The mixing style for the Singer/Songwriter toms is achieved through a chain of effects: a gain stage to lower the level, a 3-band equalizer to shape the tone with a subtle low roll-off, boosted mid-range, and high-end clarity, a panner for stereo positioning, a distortion for warmth, a limiter to control peaks, a stereo widener to enhance spatiality, and a delay for added depth. The parameters are tailored to bring clarity and presence while preserving the organic character of the toms."
+        }
+    ]
+}

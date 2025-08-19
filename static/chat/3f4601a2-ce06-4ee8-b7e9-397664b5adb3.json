@@ -1,0 +1,78 @@
+{
+    "id": "3f4601a2-ce06-4ee8-b7e9-397664b5adb3",
+    "filename": "AimeeNorwich_Child_RAW_01_07",
+    "instrument": "toms",
+    "genre": "Singer/Songwriter",
+    "fname": "AimeeNorwich_Child",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 1.4}}, {'name': 'compressor', 'params': {'threshold_db': -18.0, 'ratio': 2.5, 'attack_ms': 23.0, 'release_ms': 300.0}}, {'name': 'distortion', 'params': {'drive_db': 8.0}}, {'name': 'limiter', 'params': {'threshold_db': -10.0, 'release_ms': 25.0}}, {'name': 'gain', 'params': {'gain_db': -1.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 2.0, 'low_cutoff_freq': 60.0, 'low_q_factor': 1.5, 'mid_gain_db': -1.0, 'mid_cutoff_freq': 500.0, 'mid_q_factor': 1.0, 'high_gain_db': -1.0, 'high_cutoff_freq': 2000.0, 'high_q_factor': 1.0}}, {'name': 'reverb', 'params': {'room_size': 0.35, 'damping': 0.35, 'width': 0.3, 'mix_ratio': 0.5}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of Singer/Songwriter toms and want to know the mixing style and audio effect parameters used."
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The reference audio for the Singer/Songwriter toms uses the following effect chain: gain, equalizer, compressor, distortion, stereo_widener, reverb, and limiter. These effects are ordered to first set the level, shape the frequency content, control dynamics, add character, widen the stereo image, add spatial depth, and finally limit the output to prevent clipping. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The gain should be set to a level that balances the signal without overloading. The equalizer should cut low frequencies below 60Hz for clarity, slightly boost the low-mid range for warmth, and reduce the high-mid range to avoid harshness. The compressor should have a moderate threshold to catch peaks, a low ratio for gentle compression, a fast attack to tame transients, and a medium release for smooth dynamics. The distortion should add a subtle amount of harmonic content to enhance the tom's body. The stereo_widener should enhance the stereo field to create a sense of space. The reverb should add a small room-like ambience with moderate mix to blend naturally. Finally, the limiter should set an output ceiling to ensure the audio remains within safe levels.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -18.0,
+                        "ratio": 2.5,
+                        "attack_ms": 23.0,
+                        "release_ms": 300.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 8.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "release_ms": 25.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -1.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 2.0,
+                        "low_cutoff_freq": 60.0,
+                        "low_q_factor": 1.5,
+                        "mid_gain_db": -1.0,
+                        "mid_cutoff_freq": 500.0,
+                        "mid_q_factor": 1.0,
+                        "high_gain_db": -1.0,
+                        "high_cutoff_freq": 2000.0,
+                        "high_q_factor": 1.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.35,
+                        "damping": 0.35,
+                        "width": 0.3,
+                        "mix_ratio": 0.5
+                    }
+                }
+            ],
+            "content": "The mixing style for the Singer/Songwriter toms includes a chain of effects: gain adjustment, low-cut and mid/high EQ, light compression, subtle distortion, stereo widening, and reverb. The parameters are set to enhance clarity, warmth, and spatial depth while maintaining natural dynamics."
+        }
+    ]
+}

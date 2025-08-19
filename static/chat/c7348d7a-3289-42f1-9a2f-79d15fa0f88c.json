@@ -1,0 +1,51 @@
+{
+    "id": "c7348d7a-3289-42f1-9a2f-79d15fa0f88c",
+    "filename": "Auctioneer_OurFutureFaces_RAW_07_02",
+    "instrument": "vibraphone",
+    "genre": "Singer/Songwriter",
+    "fname": "Auctioneer_OurFutureFaces",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -25.0, 'ratio': 2.5, 'attack_ms': 45.0, 'release_ms': 550.0}}, {'name': 'panner', 'params': {'pan': -0.6}}, {'name': 'reverb', 'params': {'room_size': 0.1, 'damping': 0.55, 'width': 0.9, 'mix_ratio': 0.5}}, {'name': 'distortion', 'params': {'drive_db': 14.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with Singer/Songwriter vibraphone sounds. Can you tell me the mixing style and provide the audio effect parameters used in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The plugin chain order is compressor \u2192 panner \u2192 reverb \u2192 distortion. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For the compressor, aim for a moderate threshold and low ratio to maintain dynamics, with a fast attack and medium release. The panner should be set slightly to the left for spatial placement. The reverb should have a small room size with medium damping and a balanced wet/dry mix for subtle depth. The distortion should have a low to moderate drive to add warmth without over-saturation.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -25.0,
+                        "ratio": 2.5,
+                        "attack_ms": 45.0,
+                        "release_ms": 550.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.6
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.1,
+                        "damping": 0.55,
+                        "width": 0.9,
+                        "mix_ratio": 0.5
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 14.0
+                    }
+                }
+            ],
+            "content": "The mixing style involves a subtle dynamic control with a compressor to tame peaks, a panner to place the sound slightly left, a short reverb for depth, and a light distortion to add warmth. The plugin chain order is compressor \u2192 panner \u2192 reverb \u2192 distortion."
+        }
+    ]
+}

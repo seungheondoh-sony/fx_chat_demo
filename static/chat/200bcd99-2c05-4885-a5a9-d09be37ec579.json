@@ -1,0 +1,85 @@
+{
+    "id": "200bcd99-2c05-4885-a5a9-d09be37ec579",
+    "filename": "TheDistricts_Vermont_RAW_03_03",
+    "instrument": "drum set",
+    "genre": "Rock",
+    "fname": "TheDistricts_Vermont",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': -10.0, 'low_cutoff_freq': 160.0, 'low_q_factor': 3.6, 'mid_gain_db': 18.0, 'mid_cutoff_freq': 500.0, 'mid_q_factor': 1.1, 'high_gain_db': -8.0, 'high_cutoff_freq': 5000.0, 'high_q_factor': 3.1}}, {'name': 'gain', 'params': {'gain_db': 2.0}}, {'name': 'reverb', 'params': {'room_size': 0.6, 'damping': 0.2, 'width': 0.4, 'mix_ratio': 0.1}}, {'name': 'panner', 'params': {'pan': -0.7}}, {'name': 'distortion', 'params': {'drive_db': 20.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.55, 'feedback': 0.01, 'mix_ratio': 0.3}}, {'name': 'compressor', 'params': {'threshold_db': -10.0, 'ratio': 5.0, 'attack_ms': 295.0, 'release_ms': 800.0}}, {'name': 'stereo_widener', 'params': {'width': 0.4}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Rock drum set and I want to know the mixing style of it. Can you provide the audio effect parameters used in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the audio effects are ordered as follows: equalizer, gain, reverb, panner, distortion, delay, compressor, and stereo widener. Step 2. For the parameter prediction plan: The equalizer will cut low frequencies and boost mids for clarity, gain will increase the overall level slightly, reverb will add a subtle spatial depth with a small room, panner will place the drum set to the left in the stereo field, distortion will add harmonic content and grit, delay will add short echoes to enhance rhythm, compressor will tame dynamics with a moderate ratio and fast attack, and stereo widener will slightly expand the stereo image for a more immersive mix.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -10.0,
+                        "low_cutoff_freq": 160.0,
+                        "low_q_factor": 3.6,
+                        "mid_gain_db": 18.0,
+                        "mid_cutoff_freq": 500.0,
+                        "mid_q_factor": 1.1,
+                        "high_gain_db": -8.0,
+                        "high_cutoff_freq": 5000.0,
+                        "high_q_factor": 3.1
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 2.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.6,
+                        "damping": 0.2,
+                        "width": 0.4,
+                        "mix_ratio": 0.1
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.7
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 20.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.55,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "ratio": 5.0,
+                        "attack_ms": 295.0,
+                        "release_ms": 800.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.4
+                    }
+                }
+            ],
+            "content": "The mixing chain for the Rock drum set includes an equalizer to cut low frequencies and boost mids, followed by a 2 dB gain boost. A reverb adds subtle spatial depth with a small room size. The panner shifts the sound to the left, while distortion adds a slight edge. A short delay with minimal feedback enhances the rhythmic feel. A compressor controls dynamics with a moderate ratio and fast attack. Finally, a stereo widener slightly expands the width for a more immersive sound."
+        }
+    ]
+}

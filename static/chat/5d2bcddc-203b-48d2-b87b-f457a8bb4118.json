@@ -1,0 +1,84 @@
+{
+    "id": "5d2bcddc-203b-48d2-b87b-f457a8bb4118",
+    "filename": "SecretMountains_HighHorse_RAW_07_04",
+    "instrument": "piano",
+    "genre": "Pop",
+    "fname": "SecretMountains_HighHorse",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -11.0, 'ratio': 1.0, 'attack_ms': 10.0, 'release_ms': 250.0}}, {'name': 'panner', 'params': {'pan': 0.3}}, {'name': 'limiter', 'params': {'threshold_db': -6.0, 'release_ms': 125.0}}, {'name': 'gain', 'params': {'gain_db': 2.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 1.0, 'low_cutoff_freq': 120.0, 'low_q_factor': 0.5, 'mid_gain_db': 5.0, 'mid_cutoff_freq': 1000.0, 'mid_q_factor': 2.5, 'high_gain_db': 5.0, 'high_cutoff_freq': 3000.0, 'high_q_factor': 2.0}}, {'name': 'distortion', 'params': {'drive_db': 2.0}}, {'name': 'stereo_widener', 'params': {'width': 1.2}}, {'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.55, 'width': 0.3, 'mix_ratio': 1.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference Pop piano track and want to know the mixing style used. Can you provide the audio effect parameters for it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The effects are ordered as gain, distortion, equalizer, compressor, panner, reverb, stereo widener, and limiter. This sequence ensures volume adjustment, warmth addition, frequency shaping, dynamic control, stereo placement, spatial depth, stereo expansion, and final peak limiting. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Begin with a gain boost to set the track's level, apply subtle distortion for harmonic richness, use the equalizer to carve out the frequency spectrum, apply a compressor to manage dynamics with a moderate ratio and threshold, position the piano in the stereo field with the panner, add reverb for depth with a small room size and controlled mix, widen the stereo image slightly with the stereo widener, and finally apply a limiter to ensure the track stays within a safe output level.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -11.0,
+                        "ratio": 1.0,
+                        "attack_ms": 10.0,
+                        "release_ms": 250.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.3
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -6.0,
+                        "release_ms": 125.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 2.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 1.0,
+                        "low_cutoff_freq": 120.0,
+                        "low_q_factor": 0.5,
+                        "mid_gain_db": 5.0,
+                        "mid_cutoff_freq": 1000.0,
+                        "mid_q_factor": 2.5,
+                        "high_gain_db": 5.0,
+                        "high_cutoff_freq": 3000.0,
+                        "high_q_factor": 2.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 2.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.55,
+                        "width": 0.3,
+                        "mix_ratio": 1.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the Pop piano track involves a compressor to control dynamics, a panner for stereo placement, a limiter for peak control, a gain boost for volume, an equalizer to enhance low, mid, and high frequencies, a subtle distortion for warmth, a stereo widener to expand the sound, and a reverb for depth and space."
+        }
+    ]
+}

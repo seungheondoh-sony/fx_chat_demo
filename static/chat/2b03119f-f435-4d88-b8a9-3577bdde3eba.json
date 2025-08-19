@@ -1,0 +1,30 @@
+{
+    "id": "2b03119f-f435-4d88-b8a9-3577bdde3eba",
+    "filename": "Torres_NewSkin_RAW_01_02",
+    "instrument": "distorted electric guitar",
+    "genre": "Rock",
+    "fname": "Torres_NewSkin",
+    "fx_chain": "[{'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.55, 'width': 0.4, 'mix_ratio': 0.4}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock distorted electric guitar sounds. Can you tell me the mixing style and suggest some audio effect parameters to match it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The typical effect chain for Rock distorted electric guitar includes gain, distortion, equalizer, compressor, delay, reverb, and limiter. Step 2. Create an FX parameter prediction plan. Start with gain to set the input level, followed by distortion to add harmonic content and drive. Use equalizer to shape the tone by boosting or cutting specific frequencies. Apply a compressor to even out the dynamics. Add a subtle delay for depth and a reverb to create space. Finally, use a limiter to control the output level and prevent clipping.",
+            "tools": [
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.55,
+                        "width": 0.4,
+                        "mix_ratio": 0.4
+                    }
+                }
+            ],
+            "content": "The mixing style for Rock distorted electric guitar often includes reverb for depth. A small room reverb with moderate damping helps maintain clarity. The suggested reverb parameters are: room size 0.3, damping 0.55, width 0.4, and mix ratio 0.4."
+        }
+    ]
+}

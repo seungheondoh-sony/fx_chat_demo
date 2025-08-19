@@ -1,0 +1,36 @@
+{
+    "id": "aa8fc705-8509-4451-9c87-777305e3e117",
+    "filename": "TrevorAndTheSoundwaves_AloneAndSad_RAW_03_04",
+    "instrument": "clean electric guitar",
+    "genre": "Rock",
+    "fname": "TrevorAndTheSoundwaves_AloneAndSad",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 6.0}}, {'name': 'compressor', 'params': {'threshold_db': -13.0, 'ratio': 2.5, 'attack_ms': 10.0, 'release_ms': 300.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Rock clean electric guitar. Can you tell me what mixing style and audio effects are used in it? I want to recreate the sound."
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the typical Rock clean electric guitar effect chain includes a gain stage for level control, a distortion to add warmth, a compressor to control dynamics, an equalizer for tonal shaping, reverb for depth, and a limiter to prevent clipping. Step 2. For the gain, slightly increase the input level without overdriving. For the distortion, keep the drive low for subtle saturation. For the compressor, use a moderate threshold and ratio to smooth dynamics, with a fast attack and medium release. The equalizer should boost the lows and highs slightly for clarity and body, while taming mids if needed. Reverb should be light with a small room size and low mix to add space without washing the tone. Finally, the limiter should be set to a ceiling just below 0 dB to ensure the track is loud and clean.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 6.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -13.0,
+                        "ratio": 2.5,
+                        "attack_ms": 10.0,
+                        "release_ms": 300.0
+                    }
+                }
+            ],
+            "content": "The reference audio likely uses a light distortion effect to add subtle warmth and harmonic content, followed by a compressor to even out the dynamics. The distortion has a drive of 6 dB, and the compressor is set with a threshold of -13 dB, a ratio of 2.5:1, a fast attack of 10 ms, and a release of 300 ms to maintain a clean yet controlled tone typical of Rock clean electric guitar sounds."
+        }
+    ]
+}

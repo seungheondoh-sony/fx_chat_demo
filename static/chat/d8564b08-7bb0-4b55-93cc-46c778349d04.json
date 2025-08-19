@@ -1,0 +1,70 @@
+{
+    "id": "d8564b08-7bb0-4b55-93cc-46c778349d04",
+    "filename": "MatthewEntwistle_DontYouEver_RAW_07_01",
+    "instrument": "male singer",
+    "genre": "Jazz",
+    "fname": "MatthewEntwistle_DontYouEver",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 2.0}}, {'name': 'limiter', 'params': {'threshold_db': -2.0, 'release_ms': 200.0}}, {'name': 'stereo_widener', 'params': {'width': 1.1}}, {'name': 'panner', 'params': {'pan': -0.2}}, {'name': 'compressor', 'params': {'threshold_db': -19.0, 'ratio': 1.0, 'attack_ms': 24.0, 'release_ms': 275.0}}, {'name': 'gain', 'params': {'gain_db': -6.0}}, {'name': 'reverb', 'params': {'room_size': 0.45, 'damping': 0.45, 'width': 0.55, 'mix_ratio': 0.5}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Jazz male singer and I want to know the mixing style used. Can you tell me the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The plugin chain includes gain, compressor, distortion, panner, stereo_widener, reverb, and limiter. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Gain is used to adjust the input level, typically reducing it to avoid clipping. The compressor is set to a low threshold with a 1:1 ratio for minimal compression to smooth dynamics. Distortion adds subtle warmth with a low drive value. Panning slightly shifts the audio to the left for stereo placement. The stereo widener increases the width slightly to enhance the stereo image. Reverb is used with moderate room size and damping to add depth and space without overwhelming the signal. The limiter is set to a high threshold with a moderate release time to control peak levels and prevent distortion.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 2.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -2.0,
+                        "release_ms": 200.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.2
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -19.0,
+                        "ratio": 1.0,
+                        "attack_ms": 24.0,
+                        "release_ms": 275.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -6.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.45,
+                        "damping": 0.45,
+                        "width": 0.55,
+                        "mix_ratio": 0.5
+                    }
+                }
+            ],
+            "content": "The plugin chain includes a gain stage first to reduce the input level (-6 dB), followed by a compressor with light compression (-19 dB threshold, 1:1 ratio) to smooth dynamics. A subtle distortion (2 dB drive) adds warmth, then a panner slightly shifts the signal left (-0.2 pan). A stereo widener (1.1 width) expands the image, and reverb adds space (room size 0.45, damping 0.45, 55% width, 50% mix). Finally, a limiter (-2 dB threshold, 200 ms release) controls peaks."
+        }
+    ]
+}

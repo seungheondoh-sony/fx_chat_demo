@@ -1,0 +1,48 @@
+{
+    "id": "4dc72117-f631-4e01-a6d6-c92bcbc21252",
+    "filename": "Meaxic_YouListen_RAW_07_02",
+    "instrument": "kick drum",
+    "genre": "Rock",
+    "fname": "Meaxic_YouListen",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': -4.0}}, {'name': 'distortion', 'params': {'drive_db': 8.0}}, {'name': 'compressor', 'params': {'threshold_db': -25.0, 'ratio': 3.5, 'attack_ms': 465.0, 'release_ms': 800.0}}, {'name': 'panner', 'params': {'pan': -0.3}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file of a Rock kick drum, and I want to know the mixing style and the audio effect parameters used in the track. Can you help me with that?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the effect chain is Gain \u2192 Distortion \u2192 Compressor \u2192 Panner. Step 2. The parameter prediction plan involves starting with a slight gain reduction to control input level, adding subtle distortion for harmonic content, using compression to manage dynamics with a moderate ratio and slower attack/release for punch, and finally panning the kick slightly left to sit well in the stereo mix.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -4.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 8.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -25.0,
+                        "ratio": 3.5,
+                        "attack_ms": 465.0,
+                        "release_ms": 800.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.3
+                    }
+                }
+            ],
+            "content": "The mixing style for the Rock kick drum in the reference audio uses a chain starting with a gain reduction of -4 dB to lower the input level, followed by a subtle 8 dB drive from a distortion effect to add warmth. A compressor with a threshold of -25 dB and a ratio of 3.5:1 tames the dynamics, with a 465 ms attack and 800 ms release to maintain punch and smoothness. Finally, the kick is panned slightly left at -0.3 to create stereo space."
+        }
+    ]
+}

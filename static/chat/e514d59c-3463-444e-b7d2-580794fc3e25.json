@@ -1,0 +1,86 @@
+{
+    "id": "e514d59c-3463-444e-b7d2-580794fc3e25",
+    "filename": "TablaBreakbeatScience_MiloVsMongo_RAW_09_02",
+    "instrument": "tabla",
+    "genre": "Electronic/Fusion",
+    "fname": "TablaBreakbeatScience_MiloVsMongo",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': 2.0}}, {'name': 'limiter', 'params': {'threshold_db': -17.0, 'release_ms': 200.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.4, 'feedback': 0.01, 'mix_ratio': 0.2}}, {'name': 'stereo_widener', 'params': {'width': 0.4}}, {'name': 'reverb', 'params': {'room_size': 0.25, 'damping': 0.5, 'width': 0.8, 'mix_ratio': 0.1}}, {'name': 'compressor', 'params': {'threshold_db': -5.0, 'ratio': 1.5, 'attack_ms': 20.0, 'release_ms': 900.0}}, {'name': 'panner', 'params': {'pan': 0.5}}, {'name': 'equalizer', 'params': {'low_gain_db': -10.0, 'low_cutoff_freq': 380.0, 'low_q_factor': 5.6, 'mid_gain_db': 10.0, 'mid_cutoff_freq': 5750.0, 'mid_q_factor': 4.1, 'high_gain_db': 10.0, 'high_cutoff_freq': 16000.0, 'high_q_factor': 1.1}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Electronic/Fusion tabla sounds and I want to know the mixing style. Can you provide the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1: From the reference audio, the category and order of audio effects in the chain are: gain, compressor, equalizer, stereo_widener, delay, reverb, panner, and limiter. Step 2: The FX parameter prediction plan involves increasing the gain slightly to set the initial level, using a compressor with a moderate threshold and a low ratio to control dynamics, applying the equalizer to cut low frequencies and boost mids and highs for clarity, widening the stereo image with the stereo widener, adding subtle delay and reverb for spatial depth, panning the sound to the right for stereo placement, and finally using a limiter to ensure the output doesn't exceed a safe threshold.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 2.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -17.0,
+                        "release_ms": 200.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.4,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.4
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.25,
+                        "damping": 0.5,
+                        "width": 0.8,
+                        "mix_ratio": 0.1
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -5.0,
+                        "ratio": 1.5,
+                        "attack_ms": 20.0,
+                        "release_ms": 900.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.5
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -10.0,
+                        "low_cutoff_freq": 380.0,
+                        "low_q_factor": 5.6,
+                        "mid_gain_db": 10.0,
+                        "mid_cutoff_freq": 5750.0,
+                        "mid_q_factor": 4.1,
+                        "high_gain_db": 10.0,
+                        "high_cutoff_freq": 16000.0,
+                        "high_q_factor": 1.1
+                    }
+                }
+            ],
+            "content": "The mixing style for the Electronic/Fusion tabla sounds uses a chain starting with a gain boost of 2 dB, followed by a compressor with a threshold of -5 dB and a 1.5:1 ratio. An equalizer shapes the tone by reducing low frequencies and boosting mid and high frequencies. A stereo widener enhances the spatial width, and a short delay with minimal feedback adds subtle depth. A reverb with a small room size and damping adds a light ambience. Finally, a limiter with a threshold of -17 dB and a 200 ms release ensures clean peak control. The signal is panned slightly to the right for stereo positioning."
+        }
+    ]
+}

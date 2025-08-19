@@ -1,0 +1,27 @@
+{
+    "id": "36741b5e-d767-4963-8560-d2c0805a1657",
+    "filename": "PortStWillow_StayEven_RAW_03_06",
+    "instrument": "kick drum",
+    "genre": "Singer/Songwriter",
+    "fname": "PortStWillow_StayEven",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': -10.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Singer/Songwriter track and want to know the mixing style. Can you help me find the audio effect parameters used in the kick drum?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. Based on typical kick drum processing in Singer/Songwriter tracks, the likely effect chain includes gain, compression, EQ, and possibly some subtle saturation or limiting.\\n\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The gain should reduce the input level for headroom. The compressor should have a moderate ratio and fast attack with a medium release. The EQ should cut low-mid muddiness and boost low-end punch. Distortion, if present, should be subtle, and a limiter may be used to prevent clipping.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -10.0
+                    }
+                }
+            ],
+            "content": "The kick drum in Singer/Songwriter tracks is often clean with subtle compression and EQ. A typical chain might include a compressor with a 4:1 ratio, 10 ms attack, and 50 ms release, followed by a high-pass filter at 80 Hz and a low-shelf boost around 60 Hz. A gain reduction of -10 dB is applied to balance the level in the mix."
+        }
+    ]
+}

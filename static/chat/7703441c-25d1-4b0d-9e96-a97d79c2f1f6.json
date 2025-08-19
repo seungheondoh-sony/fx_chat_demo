@@ -1,0 +1,79 @@
+{
+    "id": "7703441c-25d1-4b0d-9e96-a97d79c2f1f6",
+    "filename": "PeterMatthewBauer_YouAlwaysLookForSomeoneLost_RAW_02_04",
+    "instrument": "toms",
+    "genre": "Singer/Songwriter",
+    "fname": "PeterMatthewBauer_YouAlwaysLookForSomeoneLost",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': 14.0, 'low_cutoff_freq': 60.0, 'low_q_factor': 4.1, 'mid_gain_db': 14.0, 'mid_cutoff_freq': 3750.0, 'mid_q_factor': 4.1, 'high_gain_db': 12.0, 'high_cutoff_freq': 17000.0, 'high_q_factor': 3.6}}, {'name': 'stereo_widener', 'params': {'width': 1.2}}, {'name': 'compressor', 'params': {'threshold_db': -15.0, 'ratio': 2.5, 'attack_ms': 35.0, 'release_ms': 250.0}}, {'name': 'panner', 'params': {'pan': 0.6}}, {'name': 'delay', 'params': {'delay_seconds': 0.5, 'feedback': 0.01, 'mix_ratio': 0.2}}, {'name': 'gain', 'params': {'gain_db': 8.0}}, {'name': 'reverb', 'params': {'room_size': 0.15, 'damping': 0.7, 'width': 0.9, 'mix_ratio': 0.6}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track with Singer/Songwriter toms and want to know the mixing style used. Can you provide the audio effect parameters used in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are: equalizer, stereo_widener, compressor, panner, delay, reverb, gain. Step 2. The FX parameter prediction plan is: start with the equalizer to boost lows, mids, and highs for tonal shaping; apply a stereo widener to enhance the stereo image; use a compressor to control dynamics with a moderate threshold and ratio; pan the toms to the right for spatial placement; add a subtle delay for slight echo depth; apply reverb to create a sense of space; and finally, adjust the gain to ensure proper volume balance.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 14.0,
+                        "low_cutoff_freq": 60.0,
+                        "low_q_factor": 4.1,
+                        "mid_gain_db": 14.0,
+                        "mid_cutoff_freq": 3750.0,
+                        "mid_q_factor": 4.1,
+                        "high_gain_db": 12.0,
+                        "high_cutoff_freq": 17000.0,
+                        "high_q_factor": 3.6
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -15.0,
+                        "ratio": 2.5,
+                        "attack_ms": 35.0,
+                        "release_ms": 250.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.6
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.5,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 8.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.15,
+                        "damping": 0.7,
+                        "width": 0.9,
+                        "mix_ratio": 0.6
+                    }
+                }
+            ],
+            "content": "The reference audio uses a chain of effects to shape the Singer/Songwriter toms. It starts with an equalizer boosting lows (60Hz), mids (3750Hz), and highs (17kHz) for clarity and body. A stereo widener slightly widens the sound. A compressor adds dynamic control with a moderate ratio. The toms are panned to the right (60%). A subtle delay and reverb add depth and space. The final gain ensures the level is balanced."
+        }
+    ]
+}

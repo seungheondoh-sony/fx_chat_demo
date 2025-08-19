@@ -1,0 +1,66 @@
+{
+    "id": "4a061b41-6e5f-4286-8fd8-8816311df371",
+    "filename": "BigTroubles_Phantom_RAW_06_01",
+    "instrument": "male singer",
+    "genre": "Rock",
+    "fname": "BigTroubles_Phantom",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': -16.0}}, {'name': 'compressor', 'params': {'threshold_db': -40.0, 'ratio': 5.5, 'attack_ms': 490.0, 'release_ms': 500.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.3, 'feedback': 0.01, 'mix_ratio': 0.8}}, {'name': 'limiter', 'params': {'threshold_db': -18.0, 'release_ms': 750.0}}, {'name': 'reverb', 'params': {'room_size': 0.9, 'damping': 0.4, 'width': 0.6, 'mix_ratio': 0.9}}, {'name': 'stereo_widener', 'params': {'width': 0.5}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Rock male singer, and I want to know the mixing style of the audio. Can you tell me the audio effect parameters used in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. Based on the reference audio of a Rock male singer, the identified effect chain likely includes gain, compressor, reverb, delay, stereo widener, and limiter. The order is typically: gain \u2192 compressor \u2192 reverb \u2192 delay \u2192 stereo widener \u2192 limiter. Step 2. The FX parameter prediction plan will focus on: adjusting gain to set an optimal input level, using a compressor to control dynamics with a moderate threshold and ratio, applying reverb to add depth with a large room size and moderate mix, using delay for subtle echoes with short time and low feedback, widening the stereo field with a stereo widener, and finally using a limiter to prevent clipping with a slightly high threshold and a medium release time.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -16.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -40.0,
+                        "ratio": 5.5,
+                        "attack_ms": 490.0,
+                        "release_ms": 500.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.3,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.8
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -18.0,
+                        "release_ms": 750.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.9,
+                        "damping": 0.4,
+                        "width": 0.6,
+                        "mix_ratio": 0.9
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.5
+                    }
+                }
+            ],
+            "content": "The mixing chain includes a gain stage to reduce the input level by 16 dB, followed by a compressor with a threshold of -40 dB and a 5.5:1 ratio for dynamic control. A short delay of 0.3 seconds with minimal feedback and 80% mix is used for subtle spatial effects. Reverb with a large room size (0.9) and 60% width adds depth. A stereo widener increases the stereo field by 50%. Finally, a limiter at -18 dB threshold ensures the final output doesn\u2019t clip."
+        }
+    ]
+}

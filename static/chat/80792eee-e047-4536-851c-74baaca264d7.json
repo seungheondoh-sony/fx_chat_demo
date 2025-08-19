@@ -1,0 +1,85 @@
+{
+    "id": "80792eee-e047-4536-851c-74baaca264d7",
+    "filename": "AimeeNorwich_Child_RAW_01_07",
+    "instrument": "toms",
+    "genre": "Singer/Songwriter",
+    "fname": "AimeeNorwich_Child",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': -10.0, 'low_cutoff_freq': 260.0, 'low_q_factor': 1.1, 'mid_gain_db': 6.0, 'mid_cutoff_freq': 2750.0, 'mid_q_factor': 0.1, 'high_gain_db': -12.0, 'high_cutoff_freq': 8000.0, 'high_q_factor': 4.1}}, {'name': 'stereo_widener', 'params': {'width': 1.2}}, {'name': 'delay', 'params': {'delay_seconds': 0.3, 'feedback': 0.25, 'mix_ratio': 0.4}}, {'name': 'gain', 'params': {'gain_db': -2.0}}, {'name': 'panner', 'params': {'pan': -1.0}}, {'name': 'distortion', 'params': {'drive_db': 8.0}}, {'name': 'reverb', 'params': {'room_size': 0.55, 'damping': 0.85, 'width': 0.9, 'mix_ratio': 0.4}}, {'name': 'compressor', 'params': {'threshold_db': -20.0, 'ratio': 2.5, 'attack_ms': 350.0, 'release_ms': 650.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Singer/Songwriter toms sounds. Can you tell me the mixing style of the audio and the audio effect parameters used?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The signal starts with an equalizer to shape the tonal balance, followed by a stereo widener to enhance spatial width. A delay is used to add depth and echoes, then a gain stage to adjust the overall level. The panner positions the toms in the stereo field, while a distortion plugin adds subtle saturation. A reverb plugin creates a sense of space, and finally, a compressor is used to control dynamic range. Do not specify exact values.\\n\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The equalizer should focus on reducing low-end muddiness, boosting mid-range presence, and taming harsh high frequencies. The stereo widener should be set to a moderate width to enhance the stereo image without overwidening. The delay should use a short time with low feedback to add subtle depth. The gain should be adjusted to ensure the toms sit well in the mix. The panner should place the toms on the left side for stereo positioning. The distortion should apply a small amount of drive to add warmth and character. The reverb should use a small room size with moderate damping to create a natural tail. The compressor should use a moderate threshold and ratio with a slower attack and release to maintain the natural dynamics of the toms.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -10.0,
+                        "low_cutoff_freq": 260.0,
+                        "low_q_factor": 1.1,
+                        "mid_gain_db": 6.0,
+                        "mid_cutoff_freq": 2750.0,
+                        "mid_q_factor": 0.1,
+                        "high_gain_db": -12.0,
+                        "high_cutoff_freq": 8000.0,
+                        "high_q_factor": 4.1
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.3,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -2.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -1.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 8.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.55,
+                        "damping": 0.85,
+                        "width": 0.9,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "ratio": 2.5,
+                        "attack_ms": 350.0,
+                        "release_ms": 650.0
+                    }
+                }
+            ],
+            "content": "The mixing style emphasizes clarity and depth for Singer/Songwriter toms. The signal starts with an equalizer to cut low muddiness, boost mid-range presence, and reduce harsh high frequencies. Next, a stereo widener enhances the spatial feel. A subtle delay adds depth, followed by a slight gain reduction. The toms are panned left for stereo positioning, with a touch of distortion for character. A reverb with a small room size creates a natural tail, and a compressor gently tames dynamics. This setup ensures a clean, warm, and textured tom sound."
+        }
+    ]
+}

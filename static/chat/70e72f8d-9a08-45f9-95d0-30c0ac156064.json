@@ -1,0 +1,48 @@
+{
+    "id": "70e72f8d-9a08-45f9-95d0-30c0ac156064",
+    "filename": "SweetLights_YouLetMeDown_RAW_06_14",
+    "instrument": "snare drum",
+    "genre": "Pop",
+    "fname": "SweetLights_YouLetMeDown",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': -6.0}}, {'name': 'limiter', 'params': {'threshold_db': -8.0, 'release_ms': 100.0}}, {'name': 'distortion', 'params': {'drive_db': 2.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.02, 'feedback': 0.01, 'mix_ratio': 0.2}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with a Pop snare drum sound. Can you tell me the mixing style and the audio effect parameters used for it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1: From the reference Pop snare drum sound, the typical effect chain includes gain control for volume balance, distortion for warmth, compression for dynamic control, reverb for space, and a limiter for peak control. Step 2: For the gain, reduce the level slightly to fit the snare in the mix. Apply light distortion to add harmonic content without over-saturation. Use a compressor with a moderate threshold and ratio to tighten the dynamics, with fast attack and medium release. Add a subtle reverb with a small room size and low mix for depth. Finally, apply a limiter to ensure the snare doesn't clip and maintains consistent loudness.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -6.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -8.0,
+                        "release_ms": 100.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 2.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.02,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.2
+                    }
+                }
+            ],
+            "content": "The mixing style includes a subtle gain reduction, light distortion for warmth, a limiter to control peaks, and a short delay for subtle depth. The gain is reduced by 6 dB, distortion adds 2 dB of drive, limiter threshold is set to -8 dB with a 100 ms release, and delay is 0.02 seconds with 1% feedback and 20% mix."
+        }
+    ]
+}

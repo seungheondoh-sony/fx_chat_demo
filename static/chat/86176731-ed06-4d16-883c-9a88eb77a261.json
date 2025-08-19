@@ -1,0 +1,78 @@
+{
+    "id": "86176731-ed06-4d16-883c-9a88eb77a261",
+    "filename": "SecretMountains_HighHorse_RAW_07_04",
+    "instrument": "piano",
+    "genre": "Pop",
+    "fname": "SecretMountains_HighHorse",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -35.0, 'ratio': 1.0, 'attack_ms': 460.0, 'release_ms': 50.0}}, {'name': 'panner', 'params': {'pan': -0.7}}, {'name': 'gain', 'params': {'gain_db': -10.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 18.0, 'low_cutoff_freq': 160.0, 'low_q_factor': 4.1, 'mid_gain_db': -18.0, 'mid_cutoff_freq': 500.0, 'mid_q_factor': 3.1, 'high_gain_db': -16.0, 'high_cutoff_freq': 8000.0, 'high_q_factor': 3.1}}, {'name': 'stereo_widener', 'params': {'width': 0.3}}, {'name': 'limiter', 'params': {'threshold_db': -9.0, 'release_ms': 600.0}}, {'name': 'reverb', 'params': {'room_size': 0.1, 'damping': 0.15, 'width': 0.75, 'mix_ratio': 1.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track of a Pop piano. Can you tell me what audio effect parameters were used to process it? I'm new to audio production, so I'd appreciate a simple explanation."
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are: compressor, panner, gain, equalizer, stereo_widener, limiter, reverb. Step 2. The FX parameter prediction plan is: Start with a compressor to gently reduce dynamic range, set a low panning position for stereo placement, apply a gain stage to adjust volume, use an equalizer to enhance low frequencies and manage mids and highs, add subtle stereo widening, apply a limiter to control peak levels, and finish with reverb to add space and depth.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -35.0,
+                        "ratio": 1.0,
+                        "attack_ms": 460.0,
+                        "release_ms": 50.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.7
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -10.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 18.0,
+                        "low_cutoff_freq": 160.0,
+                        "low_q_factor": 4.1,
+                        "mid_gain_db": -18.0,
+                        "mid_cutoff_freq": 500.0,
+                        "mid_q_factor": 3.1,
+                        "high_gain_db": -16.0,
+                        "high_cutoff_freq": 8000.0,
+                        "high_q_factor": 3.1
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.3
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -9.0,
+                        "release_ms": 600.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.1,
+                        "damping": 0.15,
+                        "width": 0.75,
+                        "mix_ratio": 1.0
+                    }
+                }
+            ],
+            "content": "The plugin chain starts with a compressor to gently control dynamics, followed by panning the piano slightly left. A gain stage reduces the level before an equalizer boosts low frequencies, cuts mid-range muddiness, and tames harsh highs. A subtle stereo widener adds width, and a limiter ensures the track stays within a safe level. A small reverb adds a touch of space at the end. These settings help create a clear, balanced Pop piano sound."
+        }
+    ]
+}

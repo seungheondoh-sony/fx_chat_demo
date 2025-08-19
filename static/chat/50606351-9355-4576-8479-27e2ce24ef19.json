@@ -1,0 +1,92 @@
+{
+    "id": "50606351-9355-4576-8479-27e2ce24ef19",
+    "filename": "TablaBreakbeatScience_Scorpio_RAW_01_02",
+    "instrument": "drum machine",
+    "genre": "Electronic/Fusion",
+    "fname": "TablaBreakbeatScience_Scorpio",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': 4.0, 'low_cutoff_freq': 220.0, 'low_q_factor': 4.1, 'mid_gain_db': -4.0, 'mid_cutoff_freq': 4750.0, 'mid_q_factor': 2.6, 'high_gain_db': -2.0, 'high_cutoff_freq': 19000.0, 'high_q_factor': 5.1}}, {'name': 'reverb', 'params': {'room_size': 0.6, 'damping': 0.45, 'width': 0.8, 'mix_ratio': 0.8}}, {'name': 'gain', 'params': {'gain_db': -4.0}}, {'name': 'stereo_widener', 'params': {'width': 0.3}}, {'name': 'delay', 'params': {'delay_seconds': 0.4, 'feedback': 0.01, 'mix_ratio': 0.1}}, {'name': 'compressor', 'params': {'threshold_db': -25.0, 'ratio': 3.0, 'attack_ms': 205.0, 'release_ms': 150.0}}, {'name': 'panner', 'params': {'pan': -0.3}}, {'name': 'limiter', 'params': {'threshold_db': -2.0, 'release_ms': 400.0}}, {'name': 'distortion', 'params': {'drive_db': 6.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track with Electronic/Fusion drum machine sounds and I want to understand its mixing style. Can you provide the audio effect parameters used in the track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the audio effects are ordered as: equalizer, reverb, gain, stereo_widener, delay, compressor, panner, limiter, distortion. Step 2. The FX parameter prediction plan will first use the equalizer to boost low frequencies for warmth and cut mids and highs for clarity. Reverb will be set to a moderate room size and damping to add subtle depth. Gain will reduce the overall level for balance. The stereo widener will slightly increase width without over-saturation. The delay will be short with low feedback and mix to add subtle echoes. The compressor will use a medium threshold and ratio with fast attack and moderate release for dynamic control. The panner will shift the sound slightly to the left for stereo placement. The limiter will be set to a ceiling just below 0dB to prevent clipping. Distortion will be applied with a low drive to add subtle saturation.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 4.0,
+                        "low_cutoff_freq": 220.0,
+                        "low_q_factor": 4.1,
+                        "mid_gain_db": -4.0,
+                        "mid_cutoff_freq": 4750.0,
+                        "mid_q_factor": 2.6,
+                        "high_gain_db": -2.0,
+                        "high_cutoff_freq": 19000.0,
+                        "high_q_factor": 5.1
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.6,
+                        "damping": 0.45,
+                        "width": 0.8,
+                        "mix_ratio": 0.8
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -4.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.3
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.4,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.1
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -25.0,
+                        "ratio": 3.0,
+                        "attack_ms": 205.0,
+                        "release_ms": 150.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.3
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -2.0,
+                        "release_ms": 400.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 6.0
+                    }
+                }
+            ],
+            "content": "The mixing style uses an equalizer to enhance low-end warmth and slightly reduce mid and high frequencies for clarity. A reverb adds subtle spatial depth, while a gain stage balances the overall level. A stereo widener slightly broadens the image. A short delay with minimal feedback provides a subtle echo. A compressor controls dynamic range with a moderate ratio. The panner shifts the sound slightly left, and a limiter ensures the track doesn\u2019t exceed the desired loudness. Distortion adds a mild amount of grit."
+        }
+    ]
+}

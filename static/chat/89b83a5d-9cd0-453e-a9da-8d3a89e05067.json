@@ -1,0 +1,92 @@
+{
+    "id": "89b83a5d-9cd0-453e-a9da-8d3a89e05067",
+    "filename": "MusicDelta_FunkJazz_RAW_03_01",
+    "instrument": "electric piano",
+    "genre": "Jazz",
+    "fname": "MusicDelta_FunkJazz",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 4.0}}, {'name': 'compressor', 'params': {'threshold_db': -19.0, 'ratio': 2.0, 'attack_ms': 28.0, 'release_ms': 125.0}}, {'name': 'panner', 'params': {'pan': 0.5}}, {'name': 'equalizer', 'params': {'low_gain_db': -1.0, 'low_cutoff_freq': 100.0, 'low_q_factor': 1.5, 'mid_gain_db': -5.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 1.0, 'high_gain_db': 5.0, 'high_cutoff_freq': 3000.0, 'high_q_factor': 2.5}}, {'name': 'delay', 'params': {'delay_seconds': 0.11, 'feedback': 0.01, 'mix_ratio': 0.5}}, {'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.45, 'width': 0.55, 'mix_ratio': 0.9}}, {'name': 'gain', 'params': {'gain_db': -1.0}}, {'name': 'stereo_widener', 'params': {'width': 1.2}}, {'name': 'limiter', 'params': {'threshold_db': -4.0, 'release_ms': 225.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Jazz electric piano and I want to know the mixing style of it. Could you provide the audio effect parameters used in this track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. Based on the reference audio effects used, the audio effects chain for the Jazz electric piano includes the following in order: distortion, compressor, panner, equalizer, delay, reverb, gain, stereo_widener, and limiter. Step 2. The FX parameter prediction plan should focus on general directions such as applying minimal distortion for warmth, using a compressor to tame dynamics, panning to place the piano in the stereo field, equalizing to enhance clarity and remove muddiness, using a short delay for subtle depth, reverb to add space, adjusting gain for level, widening the stereo image slightly, and using a limiter to prevent clipping.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 4.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -19.0,
+                        "ratio": 2.0,
+                        "attack_ms": 28.0,
+                        "release_ms": 125.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.5
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -1.0,
+                        "low_cutoff_freq": 100.0,
+                        "low_q_factor": 1.5,
+                        "mid_gain_db": -5.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 1.0,
+                        "high_gain_db": 5.0,
+                        "high_cutoff_freq": 3000.0,
+                        "high_q_factor": 2.5
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.11,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.5
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.45,
+                        "width": 0.55,
+                        "mix_ratio": 0.9
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -1.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -4.0,
+                        "release_ms": 225.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the Jazz electric piano uses a chain of effects. It starts with a mild distortion for subtle warmth, followed by a compressor to control dynamics. The signal is then panned slightly to the right. An equalizer cuts low muddiness, reduces mid-range congestion, and boosts high frequencies for clarity. A short delay adds subtle depth, and a reverb with a small room size and moderate mix provides a sense of space. The overall level is adjusted with a gain stage, and the stereo image is widened slightly. Finally, a limiter ensures the signal stays within safe loudness limits."
+        }
+    ]
+}

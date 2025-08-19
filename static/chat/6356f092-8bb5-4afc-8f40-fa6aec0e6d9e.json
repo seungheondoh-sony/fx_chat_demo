@@ -1,0 +1,77 @@
+{
+    "id": "6356f092-8bb5-4afc-8f40-fa6aec0e6d9e",
+    "filename": "Creepoid_OldTree_RAW_10_03",
+    "instrument": "shaker",
+    "genre": "Rock",
+    "fname": "Creepoid_OldTree",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': -5.0}}, {'name': 'compressor', 'params': {'threshold_db': -20.0, 'ratio': 1.0, 'attack_ms': 25.0, 'release_ms': 225.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.15, 'feedback': 0.25, 'mix_ratio': 0.4}}, {'name': 'stereo_widener', 'params': {'width': 1.2}}, {'name': 'equalizer', 'params': {'low_gain_db': 2.0, 'low_cutoff_freq': 90.0, 'low_q_factor': 2.0, 'mid_gain_db': 6.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 2.0, 'high_gain_db': 5.0, 'high_cutoff_freq': 3000.0, 'high_q_factor': 1.0}}, {'name': 'limiter', 'params': {'threshold_db': -7.0, 'release_ms': 225.0}}, {'name': 'panner', 'params': {'pan': 0.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with Rock shaker sounds and I want to know the mixing style of it. Can you tell me the audio effect parameters used in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the audio effects used in the chain are: gain, compressor, delay, stereo_widener, equalizer, limiter, and panner. The order suggests a typical mixing workflow starting with level adjustment, dynamic control, spatial effects, stereo manipulation, tonal shaping, final level control, and panning. Step 2. For the gain, slightly reduce the input level to avoid overloading the following stages. For the compressor, maintain a gentle threshold and a low ratio to avoid over-compression while managing dynamics. For the delay, use a short delay time with moderate feedback and mix to add subtle spatial depth without overwhelming the source. For the stereo_widener, increase the width to create a broader stereo image. For the equalizer, enhance low and mid frequencies to add body and clarity, while boosting high frequencies for brightness. For the limiter, set a ceiling to prevent any peaks from exceeding the desired level, ensuring a clean and controlled output. Finally, for the panner, center the sound for a balanced stereo mix.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -5.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "ratio": 1.0,
+                        "attack_ms": 25.0,
+                        "release_ms": 225.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.15,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 2.0,
+                        "low_cutoff_freq": 90.0,
+                        "low_q_factor": 2.0,
+                        "mid_gain_db": 6.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 2.0,
+                        "high_gain_db": 5.0,
+                        "high_cutoff_freq": 3000.0,
+                        "high_q_factor": 1.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -7.0,
+                        "release_ms": 225.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.0
+                    }
+                }
+            ],
+            "content": "The Rock shaker sound was processed with a typical mixing chain. First, a gain adjustment reduced the input level by -5 dB. A compressor with a threshold of -20 dB and a 1:1 ratio was used to gently control dynamics. A short delay of 0.15 seconds with 25% feedback and 40% mix was added for subtle spatial depth. A stereo widener increased the stereo width to 1.2x. The equalizer boosted low frequencies (2 dB at 90 Hz, Q 2.0), mid frequencies (6 dB at 750 Hz, Q 2.0), and high frequencies (5 dB at 3000 Hz, Q 1.0). Finally, a limiter with a -7 dB threshold and 225 ms release was used to prevent clipping. The sound was panned to the center."
+        }
+    ]
+}

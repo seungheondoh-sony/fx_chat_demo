@@ -1,0 +1,83 @@
+{
+    "id": "b57f8332-dc33-47c5-a79f-47f50da10994",
+    "filename": "TheSoSoGlos_Emergency_RAW_02_01",
+    "instrument": "vocalists",
+    "genre": "Rock",
+    "fname": "TheSoSoGlos_Emergency",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.06, 'feedback': 0.25, 'mix_ratio': 0.6}}, {'name': 'equalizer', 'params': {'low_gain_db': -5.0, 'low_cutoff_freq': 100.0, 'low_q_factor': 1.0, 'mid_gain_db': -3.0, 'mid_cutoff_freq': 1000.0, 'mid_q_factor': 1.0, 'high_gain_db': 3.0, 'high_cutoff_freq': 8000.0, 'high_q_factor': 2.0}}, {'name': 'stereo_widener', 'params': {'width': 1.4}}, {'name': 'limiter', 'params': {'threshold_db': -8.0, 'release_ms': 300.0}}, {'name': 'panner', 'params': {'pan': 0.1}}, {'name': 'gain', 'params': {'gain_db': 2.0}}, {'name': 'reverb', 'params': {'room_size': 0.45, 'damping': 0.55, 'width': 0.3, 'mix_ratio': 0.5}}, {'name': 'distortion', 'params': {'drive_db': 10.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a rock vocalist and I want to know the mixing style used. Can you provide the audio effect parameters that might be used in this mix?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The effects used are in the order: gain, panner, equalizer, distortion, stereo_widener, delay, reverb, and limiter. This order suggests a typical rock vocal processing workflow: volume adjustment, panning, tonal shaping, adding character, spatial widening, time-based effects, ambient space, and final level control.\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Start with a modest gain boost to ensure the vocal sits well in the mix. Apply a slight pan to avoid center clutter. Use the EQ to cut muddiness in the low-mid range and enhance clarity in the high frequencies. Add a subtle distortion to introduce warmth and grit. Use a stereo widener to enhance the spatial presence. Apply a short delay with moderate feedback to add depth without overwhelming the vocal. Use reverb with a medium room size to simulate a natural space. Finally, apply a limiter to control peaks and maintain consistent loudness.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.06,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.6
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -5.0,
+                        "low_cutoff_freq": 100.0,
+                        "low_q_factor": 1.0,
+                        "mid_gain_db": -3.0,
+                        "mid_cutoff_freq": 1000.0,
+                        "mid_q_factor": 1.0,
+                        "high_gain_db": 3.0,
+                        "high_cutoff_freq": 8000.0,
+                        "high_q_factor": 2.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -8.0,
+                        "release_ms": 300.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.1
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 2.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.45,
+                        "damping": 0.55,
+                        "width": 0.3,
+                        "mix_ratio": 0.5
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 10.0
+                    }
+                }
+            ],
+            "content": "The plugin chain includes a gain boost of 2 dB, a panned position of 10% to the right, a subtle low-cut and high-boost EQ, a light stereo widener, a delay with 0.06-second time and 25% feedback, a reverb with a medium room size and damping, and a 10 dB distortion drive for grit. The limiter ensures consistent loudness. This setup suits a rock vocal with clarity, presence, and a touch of character."
+        }
+    ]
+}

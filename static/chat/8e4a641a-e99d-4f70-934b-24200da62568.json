@@ -1,0 +1,92 @@
+{
+    "id": "8e4a641a-e99d-4f70-934b-24200da62568",
+    "filename": "FruitCathedral_KeepMeRunnin_RAW_04_01",
+    "instrument": "vocalists",
+    "genre": "Singer/Songwriter",
+    "fname": "FruitCathedral_KeepMeRunnin",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -17.0, 'ratio': 2.0, 'attack_ms': 25.0, 'release_ms': 225.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.16, 'feedback': 0.25, 'mix_ratio': 0.3}}, {'name': 'equalizer', 'params': {'low_gain_db': 2.0, 'low_cutoff_freq': 80.0, 'low_q_factor': 2.5, 'mid_gain_db': 6.0, 'mid_cutoff_freq': 500.0, 'mid_q_factor': 2.5, 'high_gain_db': 4.0, 'high_cutoff_freq': 6500.0, 'high_q_factor': 1.0}}, {'name': 'panner', 'params': {'pan': -0.2}}, {'name': 'gain', 'params': {'gain_db': 4.0}}, {'name': 'limiter', 'params': {'threshold_db': -2.0, 'release_ms': 125.0}}, {'name': 'reverb', 'params': {'room_size': 0.55, 'damping': 0.4, 'width': 0.5, 'mix_ratio': 0.2}}, {'name': 'stereo_widener', 'params': {'width': 1.4}}, {'name': 'distortion', 'params': {'drive_db': 8.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with a Singer/Songwriter vocalist. Can you tell me the mixing style and the audio effect parameters used in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The typical post-production chain for a Singer/Songwriter vocalist is: gain, distortion, compressor, equalizer, panner, delay, reverb, stereo_widener, limiter. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Gain: Start with a moderate volume boost to ensure the vocal sits well in the mix. Distortion: Apply light saturation to add warmth and subtle character. Compressor: Use a gentle compression to even out dynamics without squashing the natural feel. Equalizer: Enhance low-end body, mid-range presence, and high-end clarity. Panner: Slightly pan the vocal to the left for stereo interest. Delay: Add a short delay for subtle depth and space. Reverb: Apply a moderate room reverb to give a sense of space without overwhelming the vocal. Stereo Wider: Slightly widen the stereo image for a more expansive sound. Limiter: Set a ceiling to prevent clipping and ensure consistent loudness.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -17.0,
+                        "ratio": 2.0,
+                        "attack_ms": 25.0,
+                        "release_ms": 225.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.16,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 2.0,
+                        "low_cutoff_freq": 80.0,
+                        "low_q_factor": 2.5,
+                        "mid_gain_db": 6.0,
+                        "mid_cutoff_freq": 500.0,
+                        "mid_q_factor": 2.5,
+                        "high_gain_db": 4.0,
+                        "high_cutoff_freq": 6500.0,
+                        "high_q_factor": 1.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.2
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 4.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -2.0,
+                        "release_ms": 125.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.55,
+                        "damping": 0.4,
+                        "width": 0.5,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 8.0
+                    }
+                }
+            ],
+            "content": "The mixing style emphasizes clarity and warmth, suitable for Singer/Songwriter vocals. The plugin chain starts with a compressor to control dynamics, followed by an equalizer to boost low, mid, and high frequencies. A subtle delay and reverb add depth, while a stereo widener enhances spatiality. A panner slightly shifts the vocal to the left, and a limiter ensures peak control. Light distortion and gain boost add subtle character and volume."
+        }
+    ]
+}

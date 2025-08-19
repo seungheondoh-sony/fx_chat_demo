@@ -1,0 +1,47 @@
+{
+    "id": "e04dfe83-f2fc-4972-b41a-3f21eb7aa3e2",
+    "filename": "PortStWillow_StayEven_RAW_03_06",
+    "instrument": "kick drum",
+    "genre": "Singer/Songwriter",
+    "fname": "PortStWillow_StayEven",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': -1.0, 'low_cutoff_freq': 110.0, 'low_q_factor': 2.0, 'mid_gain_db': -5.0, 'mid_cutoff_freq': 250.0, 'mid_q_factor': 2.0, 'high_gain_db': 3.0, 'high_cutoff_freq': 4500.0, 'high_q_factor': 1.0}}, {'name': 'distortion', 'params': {'drive_db': 9.0}}, {'name': 'stereo_widener', 'params': {'width': 1.1}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Singer/Songwriter kick drum sounds and want to understand the mixing style. Can you help me get the audio effect parameters used in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The likely effect chain includes an equalizer for tonal shaping, followed by a distortion unit to add warmth, and a stereo widener to enhance the spatial image. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The equalizer should have a low-frequency cut to reduce rumble, a mid-frequency cut to clear muddiness, and a high-frequency boost for presence. The distortion should apply a moderate drive to add harmonic content without overloading the signal. The stereo widener should widen the image subtly to create a more immersive sound.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -1.0,
+                        "low_cutoff_freq": 110.0,
+                        "low_q_factor": 2.0,
+                        "mid_gain_db": -5.0,
+                        "mid_cutoff_freq": 250.0,
+                        "mid_q_factor": 2.0,
+                        "high_gain_db": 3.0,
+                        "high_cutoff_freq": 4500.0,
+                        "high_q_factor": 1.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 9.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                }
+            ],
+            "content": "The mixing style involves an equalizer with a subtle low cut at 110 Hz, a mid-range cut at 250 Hz to reduce muddiness, and a slight high-frequency boost at 4.5 kHz for clarity. Distortion is applied with a drive of 9 dB for warmth, followed by a stereo widener to enhance the spatial width slightly."
+        }
+    ]
+}

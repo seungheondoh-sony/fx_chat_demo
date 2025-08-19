@@ -1,0 +1,70 @@
+{
+    "id": "c26b739b-aebb-4163-a9ae-11946d71cde1",
+    "filename": "DreamersOfTheGhetto_HeavyLove_RAW_04_02",
+    "instrument": "tambourine",
+    "genre": "Pop",
+    "fname": "DreamersOfTheGhetto_HeavyLove",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -19.0, 'ratio': 1.0, 'attack_ms': 2.0, 'release_ms': 200.0}}, {'name': 'stereo_widener', 'params': {'width': 1.4}}, {'name': 'gain', 'params': {'gain_db': 3.0}}, {'name': 'limiter', 'params': {'threshold_db': -4.0, 'release_ms': 150.0}}, {'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.55, 'width': 0.4, 'mix_ratio': 0.5}}, {'name': 'panner', 'params': {'pan': 0.1}}, {'name': 'distortion', 'params': {'drive_db': 3.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Pop tambourine sounds and I want to know the mixing style of it. Can you provide the audio effect parameters used in the reference audio?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The reference audio uses the following chain: Compressor, Stereo Widener, Gain, Limiter, Reverb, Panner, Distortion. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The compressor should have a low threshold and a moderate ratio with fast attack and moderate release to control the tambourine's transients. The stereo widener should be set to a value slightly above 1.0 to enhance the stereo field. The gain stage should boost the level to a suitable volume. The limiter should have a threshold just below 0 dB to prevent clipping with a moderate release time. The reverb should use a small room size with moderate damping and a balanced dry/wet mix for subtle ambience. The panner should be set to a slight left or right position for stereo placement. The distortion should have a low drive to add subtle warmth without over-saturation.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -19.0,
+                        "ratio": 1.0,
+                        "attack_ms": 2.0,
+                        "release_ms": 200.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 3.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -4.0,
+                        "release_ms": 150.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.55,
+                        "width": 0.4,
+                        "mix_ratio": 0.5
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.1
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 3.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the Pop tambourine sounds uses a compressor to control dynamics, followed by a stereo widener for spatial depth. A gain stage boosts the level, and a limiter prevents clipping. Reverb adds subtle ambience, while a panner slightly shifts the stereo position. Light distortion adds subtle warmth. Plugin order: Compressor \u2192 Stereo Widener \u2192 Gain \u2192 Limiter \u2192 Reverb \u2192 Panner \u2192 Distortion."
+        }
+    ]
+}

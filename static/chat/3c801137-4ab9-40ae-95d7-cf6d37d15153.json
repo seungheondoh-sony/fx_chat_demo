@@ -1,0 +1,57 @@
+{
+    "id": "3c801137-4ab9-40ae-95d7-cf6d37d15153",
+    "filename": "MusicDelta_FusionJazz_RAW_06_01",
+    "instrument": "trumpet",
+    "genre": "Jazz",
+    "fname": "MusicDelta_FusionJazz",
+    "fx_chain": "[{'name': 'limiter', 'params': {'threshold_db': -1.0, 'release_ms': 900.0}}, {'name': 'gain', 'params': {'gain_db': 6.0}}, {'name': 'reverb', 'params': {'room_size': 0.85, 'damping': 0.8, 'width': 0.25, 'mix_ratio': 0.1}}, {'name': 'stereo_widener', 'params': {'width': 1.2}}, {'name': 'delay', 'params': {'delay_seconds': 0.2, 'feedback': 0.25, 'mix_ratio': 0.9}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Jazz trumpet sounds and I would like to know the mixing style used. Can you provide me with the audio effect parameters used in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the identified effect chain is gain, reverb, stereo widener, delay, and limiter. Step 2. For the FX parameter prediction plan, start with gain to boost the signal level, then apply reverb with a medium room size and damping for ambience, use stereo widener to enhance the stereo image, add delay with short time and moderate feedback for depth, and finish with a limiter to control peak levels and ensure loudness.",
+            "tools": [
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -1.0,
+                        "release_ms": 900.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 6.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.85,
+                        "damping": 0.8,
+                        "width": 0.25,
+                        "mix_ratio": 0.1
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.2,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.9
+                    }
+                }
+            ],
+            "content": "The reference audio likely uses a plugin chain in this order: gain, reverb, stereo widener, delay, and limiter. The gain increases the signal level by 6 dB. Reverb adds a moderate amount of room-like ambience with a 0.85 room size, 0.8 damping, 0.25 width, and 10% mix. The stereo widener slightly widens the sound with 1.2 width. A short delay of 0.2 seconds with 25% feedback and 90% mix adds depth. Finally, a limiter with a -1 dB threshold and 900 ms release ensures loudness control."
+        }
+    ]
+}

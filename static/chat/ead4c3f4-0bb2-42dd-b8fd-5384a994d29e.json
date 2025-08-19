@@ -1,0 +1,41 @@
+{
+    "id": "ead4c3f4-0bb2-42dd-b8fd-5384a994d29e",
+    "filename": "NightPanther_Fire_RAW_06_05",
+    "instrument": "brass section",
+    "genre": "Pop",
+    "fname": "NightPanther_Fire",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': -1.0, 'low_cutoff_freq': 80.0, 'low_q_factor': 0.5, 'mid_gain_db': 5.0, 'mid_cutoff_freq': 250.0, 'mid_q_factor': 0.5, 'high_gain_db': -2.0, 'high_cutoff_freq': 4500.0, 'high_q_factor': 0.5}}, {'name': 'stereo_widener', 'params': {'width': 1.3}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Pop brass section and I want to know the mixing style. Can you tell me what audio effect parameters might be used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The typical chain for a Pop brass section may start with a gain adjustment for level, followed by an equalizer to shape the frequency content, then a stereo widener to enhance the stereo image, and finally a limiter to ensure the signal remains within a desired range. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The gain may be adjusted to match the desired level, the equalizer may cut lows, boost mids, and adjust highs for clarity, the stereo widener may increase the stereo width, and the limiter may be set to a moderate threshold with a fast release to prevent clipping.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -1.0,
+                        "low_cutoff_freq": 80.0,
+                        "low_q_factor": 0.5,
+                        "mid_gain_db": 5.0,
+                        "mid_cutoff_freq": 250.0,
+                        "mid_q_factor": 0.5,
+                        "high_gain_db": -2.0,
+                        "high_cutoff_freq": 4500.0,
+                        "high_q_factor": 0.5
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.3
+                    }
+                }
+            ],
+            "content": "For a Pop brass section, a typical mixing style involves using an equalizer to cut low frequencies below 80 Hz for clarity, boost mid frequencies around 250 Hz for body, and slightly cut high frequencies above 4.5 kHz for brightness. A stereo widener is then used to enhance the spatial width of the brass section."
+        }
+    ]
+}

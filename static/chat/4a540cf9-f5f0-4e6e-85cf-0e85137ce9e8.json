@@ -1,0 +1,61 @@
+{
+    "id": "4a540cf9-f5f0-4e6e-85cf-0e85137ce9e8",
+    "filename": "Creepoid_OldTree_RAW_10_03",
+    "instrument": "shaker",
+    "genre": "Rock",
+    "fname": "Creepoid_OldTree",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -30.0, 'ratio': 5.0, 'attack_ms': 160.0, 'release_ms': 50.0}}, {'name': 'limiter', 'params': {'threshold_db': -9.0, 'release_ms': 900.0}}, {'name': 'stereo_widener', 'params': {'width': 1.4}}, {'name': 'panner', 'params': {'pan': -0.3}}, {'name': 'gain', 'params': {'gain_db': -20.0}}, {'name': 'distortion', 'params': {'drive_db': 16.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio that contains Rock shaker sounds, and I want to understand the mixing style used. Can you tell me the audio effect parameters that were likely used on it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The likely effect chain is: gain, distortion, compressor, panner, stereo_widener, limiter. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For gain, reduce the input level to prevent distortion clipping. For distortion, apply moderate drive to add harmonic richness. For compressor, set a threshold to control dynamics with a fast attack and medium release. For panner, shift the sound to the left to place it in the stereo field. For stereo_widener, enhance the width to give a broader spatial presence. For limiter, set a ceiling to ensure the output doesn't exceed a safe level.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -30.0,
+                        "ratio": 5.0,
+                        "attack_ms": 160.0,
+                        "release_ms": 50.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -9.0,
+                        "release_ms": 900.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.3
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -20.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 16.0
+                    }
+                }
+            ],
+            "content": "The mixing style likely involves a compressor to control dynamics, a limiter for final level control, a stereo widener to enhance spatiality, a panner to place the sound leftward, a gain stage to reduce level, and a distortion plugin to add character. The parameters are set for a balanced, slightly gritty, and wide Rock shaker sound."
+        }
+    ]
+}

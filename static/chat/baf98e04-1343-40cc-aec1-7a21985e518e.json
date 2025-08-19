@@ -1,0 +1,83 @@
+{
+    "id": "baf98e04-1343-40cc-aec1-7a21985e518e",
+    "filename": "TheDistricts_Vermont_RAW_03_03",
+    "instrument": "drum set",
+    "genre": "Rock",
+    "fname": "TheDistricts_Vermont",
+    "fx_chain": "[{'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.5, 'width': 0.5, 'mix_ratio': 1.0}}, {'name': 'panner', 'params': {'pan': -0.5}}, {'name': 'delay', 'params': {'delay_seconds': 0.19, 'feedback': 0.25, 'mix_ratio': 0.4}}, {'name': 'equalizer', 'params': {'low_gain_db': -4.0, 'low_cutoff_freq': 120.0, 'low_q_factor': 2.0, 'mid_gain_db': -4.0, 'mid_cutoff_freq': 1000.0, 'mid_q_factor': 3.0, 'high_gain_db': -1.0, 'high_cutoff_freq': 4500.0, 'high_q_factor': 2.5}}, {'name': 'gain', 'params': {'gain_db': 2.0}}, {'name': 'stereo_widener', 'params': {'width': 1.3}}, {'name': 'limiter', 'params': {'threshold_db': -6.0, 'release_ms': 150.0}}, {'name': 'distortion', 'params': {'drive_db': 6.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with a Rock drum set. Can you help me understand the mixing style of the track by providing the audio effect parameters used in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the effects are ordered as: reverb, panner, delay, equalizer, gain, stereo_widener, limiter, distortion. Step 2. The FX parameter prediction plan is as follows: Reverb should start with a small to medium room size and moderate damping for natural ambience. Panning should be set to slightly left for stereo placement. Delay should use short delay times with low feedback to add subtle rhythmic depth. The equalizer should focus on cleaning the low and mid frequencies while slightly taming the highs. Gain should provide a modest boost to balance the signal. The stereo widener should enhance the stereo image without overextending. The limiter should be set to prevent clipping while allowing dynamic expression. Distortion should add gentle warmth without harshness.",
+            "tools": [
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.5,
+                        "width": 0.5,
+                        "mix_ratio": 1.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.5
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.19,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -4.0,
+                        "low_cutoff_freq": 120.0,
+                        "low_q_factor": 2.0,
+                        "mid_gain_db": -4.0,
+                        "mid_cutoff_freq": 1000.0,
+                        "mid_q_factor": 3.0,
+                        "high_gain_db": -1.0,
+                        "high_cutoff_freq": 4500.0,
+                        "high_q_factor": 2.5
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 2.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.3
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -6.0,
+                        "release_ms": 150.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 6.0
+                    }
+                }
+            ],
+            "content": "The mixing chain begins with a reverb with a small room size and moderate damping for subtle ambience. The signal is panned slightly left. A short delay with low feedback is added for rhythmic depth. An equalizer cuts low frequencies at 120 Hz and mid frequencies at 1 kHz to clean up the mix, while slightly reducing high frequencies. A small gain boost follows, then stereo widening to enhance spatiality. Finally, a limiter prevents clipping, and a gentle distortion adds warmth."
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "id": "c34cebde-c0fb-4307-934c-1b3793b6a3be",
+    "filename": "Lushlife_ToynbeeSuite_RAW_26_01",
+    "instrument": "male rapper",
+    "genre": "Rap",
+    "fname": "Lushlife_ToynbeeSuite",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': 4.0, 'low_cutoff_freq': 40.0, 'low_q_factor': 1.1, 'mid_gain_db': 14.0, 'mid_cutoff_freq': 4250.0, 'mid_q_factor': 2.1, 'high_gain_db': 14.0, 'high_cutoff_freq': 11000.0, 'high_q_factor': 5.1}}, {'name': 'compressor', 'params': {'threshold_db': -10.0, 'ratio': 2.0, 'attack_ms': 290.0, 'release_ms': 450.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a rap track with a male rapper. I want to know the mixing style and the audio effect parameters used in it. Can you help me?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The typical rap vocal chain includes: gain, equalizer, compressor, distortion (optional for texture), delay, reverb, panner, stereo_widener, and limiter for final control.\\n\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Gain should be set to a level that brings the vocal to a balanced loudness. The equalizer should boost low frequencies for warmth, mid frequencies for presence, and high frequencies for clarity. The compressor should have a medium threshold and ratio with a slightly fast attack and slower release to tame dynamics. Distortion, if used, should be subtle with low drive for harmonic saturation. Delay should use short delay times and moderate feedback for rhythm. Reverb should be light with a small room size and low mix ratio for depth. Panning should be centered or slightly off-center. Stereo widener should have a width close to 1.0 to maintain clarity. Finally, the limiter should be set to prevent clipping with a release that allows for natural dynamics.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 4.0,
+                        "low_cutoff_freq": 40.0,
+                        "low_q_factor": 1.1,
+                        "mid_gain_db": 14.0,
+                        "mid_cutoff_freq": 4250.0,
+                        "mid_q_factor": 2.1,
+                        "high_gain_db": 14.0,
+                        "high_cutoff_freq": 11000.0,
+                        "high_q_factor": 5.1
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "ratio": 2.0,
+                        "attack_ms": 290.0,
+                        "release_ms": 450.0
+                    }
+                }
+            ],
+            "content": "The mixing style includes an equalizer boosting low frequencies for warmth and high frequencies for clarity, with a mid-range emphasis for vocal presence. A compressor follows to control dynamics with a medium ratio and slower attack/release for a smooth vocal tone."
+        }
+    ]
+}

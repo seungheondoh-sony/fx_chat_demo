@@ -1,0 +1,69 @@
+{
+    "id": "05e5e33c-d566-49bb-be12-5bc4ef00559b",
+    "filename": "AimeeNorwich_Flying_RAW_01_05",
+    "instrument": "toms",
+    "genre": "World/Folk",
+    "fname": "AimeeNorwich_Flying",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -12.0, 'ratio': 1.5, 'attack_ms': 12.0, 'release_ms': 200.0}}, {'name': 'limiter', 'params': {'threshold_db': -6.0, 'release_ms': 250.0}}, {'name': 'panner', 'params': {'pan': 0.1}}, {'name': 'stereo_widener', 'params': {'width': 1.3}}, {'name': 'distortion', 'params': {'drive_db': 10.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.11, 'feedback': 0.01, 'mix_ratio': 0.9}}, {'name': 'gain', 'params': {'gain_db': -5.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with World/Folk toms sounds and I want to understand the mixing style used. Can you provide the audio effect parameters used in the mix?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. The reference audio features World/Folk toms, and the effects chain used in the mix includes a compressor, limiter, panner, stereo widener, distortion, delay, and gain. The order of the effects is: compressor, limiter, panner, stereo widener, distortion, delay, and gain. Step 2. The FX parameter prediction plan starts with the compressor to manage the dynamic range with a moderate threshold and low ratio. The limiter ensures no peaks exceed the threshold. The panner positions the toms slightly to the left. The stereo widener increases the spatial width. The distortion adds subtle harmonic content. The delay adds a short echo for depth. Finally, the gain stage adjusts the overall volume to match the mix.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -12.0,
+                        "ratio": 1.5,
+                        "attack_ms": 12.0,
+                        "release_ms": 200.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -6.0,
+                        "release_ms": 250.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.1
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.3
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 10.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.11,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.9
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -5.0
+                    }
+                }
+            ],
+            "content": "The mixing chain uses a compressor to control dynamics, a limiter for peak control, a panner for slight left positioning, a stereo widener to enhance the spatial width, a distortion unit for subtle character, a delay for short spatial depth, and a gain stage to adjust overall level. The settings are optimized for a balanced and natural tom sound."
+        }
+    ]
+}

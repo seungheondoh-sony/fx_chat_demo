@@ -1,0 +1,63 @@
+{
+    "id": "605e6552-380d-4ea2-b7d0-063963bcb285",
+    "filename": "Meaxic_YouListen_RAW_07_02",
+    "instrument": "kick drum",
+    "genre": "Rock",
+    "fname": "Meaxic_YouListen",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': 2.0, 'low_cutoff_freq': 140.0, 'low_q_factor': 1.1, 'mid_gain_db': 2.0, 'mid_cutoff_freq': 500.0, 'mid_q_factor': 4.6, 'high_gain_db': 6.0, 'high_cutoff_freq': 5000.0, 'high_q_factor': 1.6}}, {'name': 'panner', 'params': {'pan': -0.4}}, {'name': 'gain', 'params': {'gain_db': 2.0}}, {'name': 'reverb', 'params': {'room_size': 0.55, 'damping': 0.3, 'width': 0.6, 'mix_ratio': 0.7}}, {'name': 'limiter', 'params': {'threshold_db': -2.0, 'release_ms': 750.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock kick drum sounds and I want to know the mixing style used. Can you tell me the audio effect parameters used in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are: equalizer, panner, gain, reverb, limiter. Step 2. The FX parameter prediction plan is as follows: the equalizer is used to enhance low and high frequencies for punch and clarity; the panner is used to position the kick in the stereo field; the gain is used to adjust the overall level; the reverb is used to add spatial depth without overwhelming the mix; and the limiter is used to control the output level and prevent clipping.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 2.0,
+                        "low_cutoff_freq": 140.0,
+                        "low_q_factor": 1.1,
+                        "mid_gain_db": 2.0,
+                        "mid_cutoff_freq": 500.0,
+                        "mid_q_factor": 4.6,
+                        "high_gain_db": 6.0,
+                        "high_cutoff_freq": 5000.0,
+                        "high_q_factor": 1.6
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.4
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 2.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.55,
+                        "damping": 0.3,
+                        "width": 0.6,
+                        "mix_ratio": 0.7
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -2.0,
+                        "release_ms": 750.0
+                    }
+                }
+            ],
+            "content": "The plugin chain for the Rock kick drum includes: an equalizer to boost low frequencies at 140 Hz and high frequencies at 5000 Hz, a panner to slightly left-pan the sound, a gain boost of 2 dB, a reverb with a medium room size and 70% mix ratio for depth, and a limiter to prevent clipping at -2 dB. This setup emphasizes punch and clarity while adding spatial depth."
+        }
+    ]
+}

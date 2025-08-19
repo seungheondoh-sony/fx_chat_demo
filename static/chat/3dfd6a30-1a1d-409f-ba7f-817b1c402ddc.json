@@ -1,0 +1,42 @@
+{
+    "id": "3dfd6a30-1a1d-409f-ba7f-817b1c402ddc",
+    "filename": "InvisibleFamiliars_DisturbingWildlife_RAW_03_03",
+    "instrument": "trumpet",
+    "genre": "Singer/Songwriter",
+    "fname": "InvisibleFamiliars_DisturbingWildlife",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 1.3}}, {'name': 'delay', 'params': {'delay_seconds': 0.4, 'feedback': 0.01, 'mix_ratio': 0.7}}, {'name': 'limiter', 'params': {'threshold_db': -20.0, 'release_ms': 200.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Singer/Songwriter trumpet sounds. Can you tell me the mixing style and suggest the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The trumpet sound likely requires a gain adjustment for volume, followed by EQ to shape the tone, then a compressor to control dynamics. Distortion may be applied subtly for warmth, followed by reverb and delay to add depth and space. Panning and stereo widening would enhance the stereo image, and a limiter ensures final loudness control. Step 2. Create an FX parameter prediction plan. Gain: moderate boost to ensure the trumpet sits well in the mix. EQ: slight high-shelf boost for brightness and a low-cut to remove rumble. Compressor: medium threshold and ratio for dynamic control, with fast attack and slower release. Distortion: low drive for gentle saturation. Reverb: small room size with moderate damping and mix. Delay: short delay time, low feedback, and moderate mix. Stereo widener: moderate width to enhance stereo spread. Panner: center position to maintain mono compatibility. Limiter: set threshold just below 0 dBFS with a medium release.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.3
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.4,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.7
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "release_ms": 200.0
+                    }
+                }
+            ],
+            "content": "The mixing style likely emphasizes clarity and space. A stereo widener increases the trumpet's width for a fuller sound, a subtle delay adds depth, and a limiter ensures consistent loudness without distortion. The plugins are ordered as: widener \u2192 delay \u2192 limiter."
+        }
+    ]
+}

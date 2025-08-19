@@ -1,0 +1,62 @@
+{
+    "id": "931bbe3b-d27a-4c9f-9e56-682bb64f91e7",
+    "filename": "Grants_PunchDrunk_RAW_03_01",
+    "instrument": "male rapper",
+    "genre": "Rap",
+    "fname": "Grants_PunchDrunk",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': 6.0}}, {'name': 'distortion', 'params': {'drive_db': 10.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -6.0, 'low_cutoff_freq': 60.0, 'low_q_factor': 0.5, 'mid_gain_db': 3.0, 'mid_cutoff_freq': 500.0, 'mid_q_factor': 0.5, 'high_gain_db': -3.0, 'high_cutoff_freq': 2000.0, 'high_q_factor': 0.5}}, {'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.45, 'width': 0.5, 'mix_ratio': 0.4}}, {'name': 'stereo_widener', 'params': {'width': 1.1}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a male rapper performing rap. I want to know the mixing style of the reference audio. Can you provide me with the audio effect parameters and explain what each step does?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The mixing chain includes gain, distortion, equalizer, reverb, and stereo widener. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The gain should be set to a moderate level to enhance loudness. Distortion should be light to add warmth. The equalizer should cut low frequencies, boost mids for clarity, and slightly reduce highs. Reverb should use a small to medium room size with moderate mix to add depth without muddying the track. Finally, the stereo widener should be used subtly to widen the stereo image.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 6.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 10.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -6.0,
+                        "low_cutoff_freq": 60.0,
+                        "low_q_factor": 0.5,
+                        "mid_gain_db": 3.0,
+                        "mid_cutoff_freq": 500.0,
+                        "mid_q_factor": 0.5,
+                        "high_gain_db": -3.0,
+                        "high_cutoff_freq": 2000.0,
+                        "high_q_factor": 0.5
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.45,
+                        "width": 0.5,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                }
+            ],
+            "content": "The mixing chain starts with a gain boost of 6 dB to increase the overall level. Next, a subtle 10 dB distortion adds warmth. The equalizer cuts low frequencies below 60 Hz by 6 dB, boosts midrange around 500 Hz by 3 dB for clarity, and slightly reduces high frequencies above 2000 Hz by 3 dB. Reverb with a small room size (0.3) and 40% mix adds depth without being overwhelming. Finally, a stereo widener slightly increases the stereo image to 1.1 width for a more spacious sound."
+        }
+    ]
+}

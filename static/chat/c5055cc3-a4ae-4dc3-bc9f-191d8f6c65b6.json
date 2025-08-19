@@ -1,0 +1,71 @@
+{
+    "id": "c5055cc3-a4ae-4dc3-bc9f-191d8f6c65b6",
+    "filename": "MatthewEntwistle_DontYouEver_RAW_07_01",
+    "instrument": "male singer",
+    "genre": "Jazz",
+    "fname": "MatthewEntwistle_DontYouEver",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': -6.0, 'low_cutoff_freq': 320.0, 'low_q_factor': 1.1, 'mid_gain_db': 10.0, 'mid_cutoff_freq': 5000.0, 'mid_q_factor': 2.1, 'high_gain_db': 18.0, 'high_cutoff_freq': 20000.0, 'high_q_factor': 0.6}}, {'name': 'delay', 'params': {'delay_seconds': 0.35, 'feedback': 0.25, 'mix_ratio': 0.1}}, {'name': 'reverb', 'params': {'room_size': 0.65, 'damping': 0.05, 'width': 0.25, 'mix_ratio': 0.4}}, {'name': 'panner', 'params': {'pan': 0.1}}, {'name': 'stereo_widener', 'params': {'width': 0.8}}, {'name': 'limiter', 'params': {'threshold_db': -19.0, 'release_ms': 350.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with a Jazz male singer. Can you help me identify the mixing style and suggest the audio effect parameters used in the track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The chain is: Equalizer \u2192 Delay \u2192 Reverb \u2192 Panner \u2192 Stereo Widener \u2192 Limiter. These effects are commonly used in vocal processing for a Jazz male singer to enhance clarity, add depth, and control loudness. Step 2. Create an FX parameter prediction plan. The equalizer should cut low frequencies and boost mid and high frequencies for vocal clarity. The delay should have a short time and low feedback for a subtle echo. The reverb should use a medium room size and low damping to create a natural ambience. The panner should slightly pan the vocals to add width. The stereo widener should slightly increase the stereo field without over-widening. The limiter should set a threshold just above the peak levels to prevent clipping and ensure consistent loudness.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -6.0,
+                        "low_cutoff_freq": 320.0,
+                        "low_q_factor": 1.1,
+                        "mid_gain_db": 10.0,
+                        "mid_cutoff_freq": 5000.0,
+                        "mid_q_factor": 2.1,
+                        "high_gain_db": 18.0,
+                        "high_cutoff_freq": 20000.0,
+                        "high_q_factor": 0.6
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.35,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.1
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.65,
+                        "damping": 0.05,
+                        "width": 0.25,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.1
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.8
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -19.0,
+                        "release_ms": 350.0
+                    }
+                }
+            ],
+            "content": "The suggested plugin chain for the Jazz male singer is: Equalizer \u2192 Delay \u2192 Reverb \u2192 Panner \u2192 Stereo Widener \u2192 Limiter. The equalizer boosts the midrange for vocal clarity and high frequencies for air, while cutting low frequencies to reduce muddiness. Delay adds subtle depth, and reverb creates a small room ambience. The panner slightly offsets the vocal in the stereo field, the widener enhances the stereo image, and the limiter ensures consistent loudness."
+        }
+    ]
+}

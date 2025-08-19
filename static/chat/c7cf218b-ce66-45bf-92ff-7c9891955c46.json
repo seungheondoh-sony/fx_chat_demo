@@ -1,0 +1,33 @@
+{
+    "id": "c7cf218b-ce66-45bf-92ff-7c9891955c46",
+    "filename": "SweetLights_YouLetMeDown_RAW_06_14",
+    "instrument": "snare drum",
+    "genre": "Pop",
+    "fname": "SweetLights_YouLetMeDown",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': 20.0}}, {'name': 'panner', 'params': {'pan': -0.9}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with a Pop snare drum sound. Can you tell me the mixing style and the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the typical effect chain for a Pop snare includes a gain stage for level setting, followed by an equalizer to shape the tone, a compressor to control dynamics, a stereo widener to enhance spatial presence, and a limiter to prevent clipping. Step 2. For the gain, increase the gain to bring the snare to an appropriate level. For the equalizer, boost the low-mid frequencies for body and high frequencies for brightness, while cutting any muddy frequencies. For the compressor, set a moderate threshold and ratio to tame transients and even out the dynamics with fast attack and medium release. For the stereo widener, increase the width to make the snare sound more expansive. For the limiter, set a ceiling just below 0 dBFS with a medium release time to ensure no peaks exceed the desired level.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 20.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.9
+                    }
+                }
+            ],
+            "content": "Based on the reference audio, the mixing style for the Pop snare includes a gain boost of 20 dB to increase loudness and a hard pan to the left channel (pan value -0.9) for stereo placement. These settings help the snare sit well in the mix and add clarity."
+        }
+    ]
+}

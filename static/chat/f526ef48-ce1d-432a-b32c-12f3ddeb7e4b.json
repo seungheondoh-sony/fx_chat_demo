@@ -1,0 +1,46 @@
+{
+    "id": "f526ef48-ce1d-432a-b32c-12f3ddeb7e4b",
+    "filename": "BigTroubles_Phantom_RAW_06_01",
+    "instrument": "male singer",
+    "genre": "Rock",
+    "fname": "BigTroubles_Phantom",
+    "fx_chain": "[{'name': 'limiter', 'params': {'threshold_db': -8.0, 'release_ms': 600.0}}, {'name': 'reverb', 'params': {'room_size': 0.25, 'damping': 0.45, 'width': 0.7, 'mix_ratio': 0.9}}, {'name': 'compressor', 'params': {'threshold_db': -20.0, 'ratio': 6.0, 'attack_ms': 50.0, 'release_ms': 950.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Rock male singer and want to know the mixing style. Can you tell me the audio effect parameters used in this type of mix?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The typical chain for a Rock male singer is: gain, equalizer, distortion, compressor, reverb, delay, panner, stereo_widener, and limiter. Step 2. Create an FX parameter prediction plan. Gain will be used for initial level setting, equalizer for tonal shaping, distortion for warmth and presence, compressor for dynamic control, reverb for depth, delay for time-based effects, panner for spatial positioning, stereo_widener for stereo image enhancement, and limiter for final loudness control.",
+            "tools": [
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -8.0,
+                        "release_ms": 600.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.25,
+                        "damping": 0.45,
+                        "width": 0.7,
+                        "mix_ratio": 0.9
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "ratio": 6.0,
+                        "attack_ms": 50.0,
+                        "release_ms": 950.0
+                    }
+                }
+            ],
+            "content": "In a typical Rock male singer mix, the signal is first compressed to control dynamics, then sent through a reverb for spatial depth, and finally limited to ensure loudness consistency. The compressor reduces dynamic range, the reverb adds subtle space, and the limiter prevents clipping."
+        }
+    ]
+}

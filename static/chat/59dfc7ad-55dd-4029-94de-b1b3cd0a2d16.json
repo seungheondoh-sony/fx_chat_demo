@@ -1,0 +1,84 @@
+{
+    "id": "59dfc7ad-55dd-4029-94de-b1b3cd0a2d16",
+    "filename": "MusicDelta_Vivaldi_RAW_03_01",
+    "instrument": "cello",
+    "genre": "Classical",
+    "fname": "MusicDelta_Vivaldi",
+    "fx_chain": "[{'name': 'reverb', 'params': {'room_size': 0.35, 'damping': 0.9, 'width': 0.05, 'mix_ratio': 0.8}}, {'name': 'distortion', 'params': {'drive_db': 20.0}}, {'name': 'limiter', 'params': {'threshold_db': -17.0, 'release_ms': 50.0}}, {'name': 'gain', 'params': {'gain_db': 18.0}}, {'name': 'compressor', 'params': {'threshold_db': -20.0, 'ratio': 2.5, 'attack_ms': 5.0, 'release_ms': 450.0}}, {'name': 'stereo_widener', 'params': {'width': 1.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 6.0, 'low_cutoff_freq': 140.0, 'low_q_factor': 0.6, 'mid_gain_db': 20.0, 'mid_cutoff_freq': 3750.0, 'mid_q_factor': 5.6, 'high_gain_db': 12.0, 'high_cutoff_freq': 6000.0, 'high_q_factor': 1.6}}, {'name': 'panner', 'params': {'pan': 0.6}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file of classical cello and want to understand the mixing style used. Can you provide the audio effect parameters that might be used in the mix?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The effects are likely ordered as: gain, compressor, equalizer, panner, distortion, stereo_widener, reverb, limiter. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For gain, increase the volume slightly to set a good starting level. For the compressor, set a moderate threshold and ratio for dynamic control, with fast attack and slow release. For the equalizer, boost low and high frequencies for warmth and clarity, and adjust mid frequencies for presence. Panner should be used to position the cello in the stereo field. Distortion adds subtle saturation, so keep the drive low. Stereo widener can enhance the stereo image slightly. Reverb adds a sense of space with a small room size and low mix. Finally, the limiter should be used to control peaks and ensure the output doesn't clip.",
+            "tools": [
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.35,
+                        "damping": 0.9,
+                        "width": 0.05,
+                        "mix_ratio": 0.8
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 20.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -17.0,
+                        "release_ms": 50.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 18.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "ratio": 2.5,
+                        "attack_ms": 5.0,
+                        "release_ms": 450.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 6.0,
+                        "low_cutoff_freq": 140.0,
+                        "low_q_factor": 0.6,
+                        "mid_gain_db": 20.0,
+                        "mid_cutoff_freq": 3750.0,
+                        "mid_q_factor": 5.6,
+                        "high_gain_db": 12.0,
+                        "high_cutoff_freq": 6000.0,
+                        "high_q_factor": 1.6
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.6
+                    }
+                }
+            ],
+            "content": "The mixing chain includes a gain boost to increase the cello's level, followed by a compressor for dynamic control. An equalizer boosts lows, mids, and highs to enhance the cello's body, presence, and clarity. A stereo widener adds spatial width. A distortion plugin adds subtle saturation, and a reverb plugin adds a small, warm room ambiance. Finally, a limiter ensures the mix stays within a safe level range. The cello is panned slightly to the right for stereo placement."
+        }
+    ]
+}

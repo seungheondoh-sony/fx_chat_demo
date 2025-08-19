@@ -1,0 +1,67 @@
+{
+    "id": "05ae9532-11d1-4b98-a3d1-c99af945dbd1",
+    "filename": "AimeeNorwich_Child_RAW_01_07",
+    "instrument": "toms",
+    "genre": "Singer/Songwriter",
+    "fname": "AimeeNorwich_Child",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -40.0, 'ratio': 1.0, 'attack_ms': 450.0, 'release_ms': 350.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -2.0, 'low_cutoff_freq': 200.0, 'low_q_factor': 2.6, 'mid_gain_db': -20.0, 'mid_cutoff_freq': 5250.0, 'mid_q_factor': 0.6, 'high_gain_db': -2.0, 'high_cutoff_freq': 20000.0, 'high_q_factor': 3.1}}, {'name': 'delay', 'params': {'delay_seconds': 0.45, 'feedback': 0.01, 'mix_ratio': 0.3}}, {'name': 'reverb', 'params': {'room_size': 0.65, 'damping': 0.75, 'width': 0.3, 'mix_ratio': 1.0}}, {'name': 'distortion', 'params': {'drive_db': 6.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file of a Singer/Songwriter track that includes toms. I want to know the mixing style used for the toms in the reference audio. Can you provide the audio effect parameters and explain the processing chain?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are: compressor, equalizer, delay, reverb, and distortion. Step 2. The FX parameter prediction plan includes starting with a compressor to tame the dynamic range with a low threshold and a low ratio for subtle control, followed by an equalizer to carve out unwanted frequencies with low and high cuts and a heavy mid-range cut. Then, a delay with short time and low feedback for subtle depth, a reverb with medium room size and damping to add space, and finally, a distortion with low drive to add warmth without over-saturation.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -40.0,
+                        "ratio": 1.0,
+                        "attack_ms": 450.0,
+                        "release_ms": 350.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -2.0,
+                        "low_cutoff_freq": 200.0,
+                        "low_q_factor": 2.6,
+                        "mid_gain_db": -20.0,
+                        "mid_cutoff_freq": 5250.0,
+                        "mid_q_factor": 0.6,
+                        "high_gain_db": -2.0,
+                        "high_cutoff_freq": 20000.0,
+                        "high_q_factor": 3.1
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.45,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.65,
+                        "damping": 0.75,
+                        "width": 0.3,
+                        "mix_ratio": 1.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 6.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the toms uses a compressor to control dynamics, followed by an equalizer to cut low frequencies, heavily reduce mid-range, and slightly cut high frequencies. A subtle delay adds depth, while a reverb with a medium room size and damping enhances the sense of space. Light distortion adds a touch of warmth. This setup creates a clean and spacious toms sound typical in Singer/Songwriter arrangements."
+        }
+    ]
+}

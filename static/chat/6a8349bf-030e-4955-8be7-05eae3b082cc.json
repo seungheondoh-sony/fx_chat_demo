@@ -1,0 +1,92 @@
+{
+    "id": "6a8349bf-030e-4955-8be7-05eae3b082cc",
+    "filename": "DeadMilkmen_PrisonersCinema_RAW_05_01",
+    "instrument": "shaker",
+    "genre": "Rock",
+    "fname": "DeadMilkmen_PrisonersCinema",
+    "fx_chain": "[{'name': 'panner', 'params': {'pan': -0.3}}, {'name': 'distortion', 'params': {'drive_db': 12.0}}, {'name': 'compressor', 'params': {'threshold_db': -10.0, 'ratio': 4.5, 'attack_ms': 115.0, 'release_ms': 550.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.65, 'feedback': 0.25, 'mix_ratio': 0.4}}, {'name': 'stereo_widener', 'params': {'width': 1.0}}, {'name': 'reverb', 'params': {'room_size': 0.75, 'damping': 0.5, 'width': 0.4, 'mix_ratio': 0.9}}, {'name': 'equalizer', 'params': {'low_gain_db': 14.0, 'low_cutoff_freq': 300.0, 'low_q_factor': 1.1, 'mid_gain_db': 14.0, 'mid_cutoff_freq': 250.0, 'mid_q_factor': 2.1, 'high_gain_db': -6.0, 'high_cutoff_freq': 15000.0, 'high_q_factor': 5.1}}, {'name': 'limiter', 'params': {'threshold_db': -3.0, 'release_ms': 100.0}}, {'name': 'gain', 'params': {'gain_db': -10.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio that contains Rock shaker sounds, and I would like to understand the mixing style and the audio effect parameters used in it. Can you provide me with the parameters and explain what each effect does in simple terms?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the plugin chain for the Rock shaker includes panning, distortion, compression, delay, stereo widening, reverb, equalization, limiting, and gain adjustment. The effects are ordered to first position the sound in the stereo field, add character, control dynamics, add spatial and time-based effects, shape frequency content, and ensure final level control. Step 2. The FX parameter prediction plan includes: 1. Panner: Adjust pan position for stereo placement. 2. Distortion: Add moderate drive for warmth and character. 3. Compressor: Set a moderate threshold and ratio to control dynamics, with a slow attack and fast release for natural feel. 4. Delay: Use a medium delay time and low feedback for subtle echo. 5. Stereo widener: Set width to enhance stereo image without over-processing. 6. Reverb: Apply medium room size and mix for depth without muddying the sound. 7. Equalizer: Boost low and mid frequencies for body and presence, and cut high frequencies to avoid harshness. 8. Limiter: Set threshold just above normal levels to prevent clipping. 9. Gain: Adjust to balance the overall level with the rest of the mix.",
+            "tools": [
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.3
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 12.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "ratio": 4.5,
+                        "attack_ms": 115.0,
+                        "release_ms": 550.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.65,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.75,
+                        "damping": 0.5,
+                        "width": 0.4,
+                        "mix_ratio": 0.9
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 14.0,
+                        "low_cutoff_freq": 300.0,
+                        "low_q_factor": 1.1,
+                        "mid_gain_db": 14.0,
+                        "mid_cutoff_freq": 250.0,
+                        "mid_q_factor": 2.1,
+                        "high_gain_db": -6.0,
+                        "high_cutoff_freq": 15000.0,
+                        "high_q_factor": 5.1
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -3.0,
+                        "release_ms": 100.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -10.0
+                    }
+                }
+            ],
+            "content": "The plugin chain processes the Rock shaker sound as follows: 1. Panner slightly shifts the sound to the left for stereo placement. 2. Distortion adds subtle grit with 12 dB of drive. 3. Compressor evens the dynamics with a threshold of -10 dB and a 4.5:1 ratio. 4. Delay creates a short echo with 0.65 seconds delay time and 25% feedback. 5. Stereo widener maximizes width for a broader soundstage. 6. Reverb adds a medium room ambiance with 75% room size and 90% mix. 7. Equalizer boosts low and mid frequencies while cutting high frequencies for clarity. 8. Limiter prevents clipping with a -3 dB threshold. 9. Gain reduces overall volume by 10 dB for balance."
+        }
+    ]
+}

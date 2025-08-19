@@ -1,0 +1,78 @@
+{
+    "id": "d3300270-d7a3-4a0e-9d31-ad7585dc39ff",
+    "filename": "BigTroubles_Phantom_RAW_06_01",
+    "instrument": "male singer",
+    "genre": "Rock",
+    "fname": "BigTroubles_Phantom",
+    "fx_chain": "[{'name': 'panner', 'params': {'pan': 0.0}}, {'name': 'distortion', 'params': {'drive_db': 14.0}}, {'name': 'compressor', 'params': {'threshold_db': -20.0, 'ratio': 5.0, 'attack_ms': 75.0, 'release_ms': 50.0}}, {'name': 'gain', 'params': {'gain_db': 18.0}}, {'name': 'limiter', 'params': {'threshold_db': -11.0, 'release_ms': 750.0}}, {'name': 'reverb', 'params': {'room_size': 0.6, 'damping': 0.5, 'width': 0.2, 'mix_ratio': 0.1}}, {'name': 'stereo_widener', 'params': {'width': 0.9}}, {'name': 'delay', 'params': {'delay_seconds': 0.4, 'feedback': 0.01, 'mix_ratio': 0.4}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference Rock track with a male singer. Can you help me understand the mixing style and provide the audio effect parameters used in the track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. Based on the reference Rock track and the provided effect chain, the typical post-production processing sequence is: gain -> distortion -> compressor -> delay -> reverb -> stereo_widener -> limiter. The panner is likely used earlier in the mixing phase to center the vocal, so it is not included in the mastering chain.\\nStep 2. For the FX parameter prediction plan: Start with a moderate gain boost to ensure adequate signal level, then apply distortion to add harmonic richness. Use compression to control dynamics with a fast attack and moderate release. Introduce a subtle delay with short feedback for depth. Apply reverb with a medium room size and low mix to add space without overwhelming the vocal. Use stereo widening to enhance the stereo image. Finally, apply a limiter to prevent clipping and ensure consistent loudness with a longer release for smooth transitions.",
+            "tools": [
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 14.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "ratio": 5.0,
+                        "attack_ms": 75.0,
+                        "release_ms": 50.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 18.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -11.0,
+                        "release_ms": 750.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.6,
+                        "damping": 0.5,
+                        "width": 0.2,
+                        "mix_ratio": 0.1
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.9
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.4,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.4
+                    }
+                }
+            ],
+            "content": "The mixing style uses a classic Rock setup. The signal starts with a panner set to center (0.0), followed by a distortion unit with 14 dB of drive to add warmth and grit. A compressor with a threshold of -20 dB and a 5:1 ratio smooths the dynamics with 75 ms attack and 50 ms release. The gain is boosted by 18 dB to level the signal, then a limiter at -11 dB threshold prevents clipping with a 750 ms release. Reverb adds depth (room size 0.6, mix 0.1), stereo widening (width 0.9) for a broader sound, and a subtle delay (0.4 seconds, 0.4 mix) for spatial effect."
+        }
+    ]
+}

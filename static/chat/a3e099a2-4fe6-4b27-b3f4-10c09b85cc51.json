@@ -1,0 +1,92 @@
+{
+    "id": "a3e099a2-4fe6-4b27-b3f4-10c09b85cc51",
+    "filename": "TablaBreakbeatScience_RockSteady_RAW_01_01",
+    "instrument": "drum machine",
+    "genre": "Electronic/Fusion",
+    "fname": "TablaBreakbeatScience_RockSteady",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.6, 'feedback': 0.01, 'mix_ratio': 0.7}}, {'name': 'gain', 'params': {'gain_db': 2.0}}, {'name': 'reverb', 'params': {'room_size': 0.35, 'damping': 0.35, 'width': 0.05, 'mix_ratio': 0.1}}, {'name': 'limiter', 'params': {'threshold_db': -14.0, 'release_ms': 300.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -2.0, 'low_cutoff_freq': 300.0, 'low_q_factor': 5.1, 'mid_gain_db': 10.0, 'mid_cutoff_freq': 2750.0, 'mid_q_factor': 5.6, 'high_gain_db': -2.0, 'high_cutoff_freq': 18000.0, 'high_q_factor': 3.6}}, {'name': 'panner', 'params': {'pan': -0.5}}, {'name': 'compressor', 'params': {'threshold_db': -35.0, 'ratio': 4.0, 'attack_ms': 45.0, 'release_ms': 650.0}}, {'name': 'stereo_widener', 'params': {'width': 1.4}}, {'name': 'distortion', 'params': {'drive_db': 12.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Electronic/Fusion drum machine sounds. Can you tell me what mixing style it might use and the audio effect parameters?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The effect chain likely follows a standard mixing and mastering order: gain, distortion, compressor, equalizer, panner, stereo_widener, delay, reverb, and limiter. Step 2. Create an FX parameter prediction plan. The gain should boost or reduce input level; distortion adds subtle saturation; compressor controls dynamics; equalizer shapes frequencies; panner positions the signal; stereo_widener enhances stereo image; delay adds rhythmic echoes; reverb adds depth; and limiter ensures final output level control. All parameters should be set to achieve clarity, punch, and a wide stereo field without overprocessing.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.6,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.7
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 2.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.35,
+                        "damping": 0.35,
+                        "width": 0.05,
+                        "mix_ratio": 0.1
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -14.0,
+                        "release_ms": 300.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -2.0,
+                        "low_cutoff_freq": 300.0,
+                        "low_q_factor": 5.1,
+                        "mid_gain_db": 10.0,
+                        "mid_cutoff_freq": 2750.0,
+                        "mid_q_factor": 5.6,
+                        "high_gain_db": -2.0,
+                        "high_cutoff_freq": 18000.0,
+                        "high_q_factor": 3.6
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.5
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -35.0,
+                        "ratio": 4.0,
+                        "attack_ms": 45.0,
+                        "release_ms": 650.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 12.0
+                    }
+                }
+            ],
+            "content": "The mixing style likely emphasizes punchy, rhythmic clarity with subtle spatial effects. The chain includes a compressor for dynamic control, an equalizer to carve out a clean frequency range, a limiter for final level control, a distortion for added grit, a delay for rhythmic texture, reverb for subtle depth, a panner for stereo placement, and a stereo widener to enhance the width."
+        }
+    ]
+}

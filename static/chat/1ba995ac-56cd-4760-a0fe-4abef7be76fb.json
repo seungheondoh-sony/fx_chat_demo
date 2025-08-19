@@ -1,0 +1,92 @@
+{
+    "id": "1ba995ac-56cd-4760-a0fe-4abef7be76fb",
+    "filename": "PatternIsMovement_SaveMe_RAW_08_02",
+    "instrument": "electronic organ",
+    "genre": "Electronic/Fusion",
+    "fname": "PatternIsMovement_SaveMe",
+    "fx_chain": "[{'name': 'panner', 'params': {'pan': 0.0}}, {'name': 'limiter', 'params': {'threshold_db': -10.0, 'release_ms': 700.0}}, {'name': 'gain', 'params': {'gain_db': 18.0}}, {'name': 'stereo_widener', 'params': {'width': 0.9}}, {'name': 'distortion', 'params': {'drive_db': 12.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 6.0, 'low_cutoff_freq': 100.0, 'low_q_factor': 5.1, 'mid_gain_db': 12.0, 'mid_cutoff_freq': 5750.0, 'mid_q_factor': 5.6, 'high_gain_db': 18.0, 'high_cutoff_freq': 20000.0, 'high_q_factor': 4.6}}, {'name': 'reverb', 'params': {'room_size': 0.55, 'damping': 0.35, 'width': 0.05, 'mix_ratio': 0.1}}, {'name': 'compressor', 'params': {'threshold_db': -15.0, 'ratio': 4.5, 'attack_ms': 335.0, 'release_ms': 300.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.25, 'feedback': 0.01, 'mix_ratio': 0.6}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with electronic/fusion electronic organ sounds. Can you analyze the mixing style and suggest the audio effect parameters used in the mix?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the audio effects are ordered as follows: gain, distortion, equalizer, panner, reverb, delay, compressor, stereo_widener, and limiter. This ordering ensures tonal shaping and dynamics processing occur before spatial effects, and stereo imaging is handled near the end of the chain. Step 2. The FX parameter prediction plan is as follows: gain is used to increase signal level before processing, distortion adds harmonic content for warmth, equalizer adjusts low, mid, and high frequencies to shape the tone, panner centers the signal for stereo balance, reverb adds subtle depth, delay creates short echoes, compressor controls dynamics, stereo_widener expands the stereo image, and limiter prevents clipping at the final stage.",
+            "tools": [
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "release_ms": 700.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 18.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.9
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 12.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 6.0,
+                        "low_cutoff_freq": 100.0,
+                        "low_q_factor": 5.1,
+                        "mid_gain_db": 12.0,
+                        "mid_cutoff_freq": 5750.0,
+                        "mid_q_factor": 5.6,
+                        "high_gain_db": 18.0,
+                        "high_cutoff_freq": 20000.0,
+                        "high_q_factor": 4.6
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.55,
+                        "damping": 0.35,
+                        "width": 0.05,
+                        "mix_ratio": 0.1
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -15.0,
+                        "ratio": 4.5,
+                        "attack_ms": 335.0,
+                        "release_ms": 300.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.25,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.6
+                    }
+                }
+            ],
+            "content": "The mixing style for the electronic/fusion electronic organ sounds includes a gain boost for clarity, a low shelf EQ to enhance warmth, a mid boost for presence, and a high shelf for air. A subtle distortion adds harmonic richness. Reverb and delay are used lightly to add depth without overwhelming the mix. The signal is then compressed to control dynamics and widened for stereo spread. A limiter ensures the final output is clean and balanced."
+        }
+    ]
+}

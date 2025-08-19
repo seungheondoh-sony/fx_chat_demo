@@ -1,0 +1,59 @@
+{
+    "id": "0030b07d-60a4-471f-97cc-54e9ffe821d5",
+    "filename": "FilthyBird_IdLikeToKnow_RAW_07_01",
+    "instrument": "distorted electric guitar",
+    "genre": "Rock",
+    "fname": "FilthyBird_IdLikeToKnow",
+    "fx_chain": "[{'name': 'panner', 'params': {'pan': -0.9}}, {'name': 'compressor', 'params': {'threshold_db': -25.0, 'ratio': 5.5, 'attack_ms': 45.0, 'release_ms': 300.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.15, 'feedback': 0.01, 'mix_ratio': 0.3}}, {'name': 'reverb', 'params': {'room_size': 0.15, 'damping': 0.35, 'width': 0.5, 'mix_ratio': 0.3}}, {'name': 'distortion', 'params': {'drive_db': 20.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a rock song with distorted electric guitar sounds. I would like to know the mixing style and the audio effect parameters used in the reference. Can you help me with that?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are: panner, compressor, delay, reverb, and distortion. Step 2. The FX parameter prediction plan begins with using the panner to set the stereo position of the guitar, followed by a compressor to reduce dynamic range with a moderate threshold and high ratio for aggressive compression. Next, a delay with a short time and low feedback adds subtle echoes. A reverb with a small room size and low mix ratio provides a sense of space without overwhelming the sound. Finally, a distortion effect with a high drive value is used to add saturation and harmonic content, achieving the characteristic rock guitar tone.",
+            "tools": [
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.9
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -25.0,
+                        "ratio": 5.5,
+                        "attack_ms": 45.0,
+                        "release_ms": 300.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.15,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.15,
+                        "damping": 0.35,
+                        "width": 0.5,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 20.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the rock distorted electric guitar includes a panner to place the sound hard left, a compressor to control dynamics with a threshold of -25 dB and a ratio of 5.5, a short delay with minimal feedback for subtle spatial depth, a small room reverb for a tight sense of space, and a distortion effect to add grit with 20 dB of drive."
+        }
+    ]
+}

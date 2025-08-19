@@ -1,0 +1,83 @@
+{
+    "id": "6cbd19f7-cb39-4d6e-8d2c-999eed1985f1",
+    "filename": "Creepoid_OldTree_RAW_10_03",
+    "instrument": "shaker",
+    "genre": "Rock",
+    "fname": "Creepoid_OldTree",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': -18.0}}, {'name': 'limiter', 'params': {'threshold_db': -9.0, 'release_ms': 1000.0}}, {'name': 'stereo_widener', 'params': {'width': 0.9}}, {'name': 'panner', 'params': {'pan': -0.4}}, {'name': 'reverb', 'params': {'room_size': 0.55, 'damping': 0.85, 'width': 0.8, 'mix_ratio': 0.7}}, {'name': 'distortion', 'params': {'drive_db': 4.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.65, 'feedback': 0.25, 'mix_ratio': 0.2}}, {'name': 'equalizer', 'params': {'low_gain_db': -16.0, 'low_cutoff_freq': 100.0, 'low_q_factor': 4.6, 'mid_gain_db': -2.0, 'mid_cutoff_freq': 5250.0, 'mid_q_factor': 1.6, 'high_gain_db': -18.0, 'high_cutoff_freq': 20000.0, 'high_q_factor': 5.1}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock shaker sounds. Can you help me find out the mixing style and the audio effect parameters used in the reference audio? I'm a beginner in audio production and not sure what to look for."
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are: gain, limiter, stereo_widener, panner, reverb, distortion, delay, and equalizer. Step 2. The FX parameter prediction plan would involve reducing initial volume with gain, controlling dynamics with a limiter, enhancing spatial depth with stereo widening, placing the sound in the stereo field with panning, adding room ambience with reverb, introducing subtle character with light distortion, applying a short and subtle delay, and shaping the frequency response with an equalizer to ensure clarity and balance.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -18.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -9.0,
+                        "release_ms": 1000.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.9
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.4
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.55,
+                        "damping": 0.85,
+                        "width": 0.8,
+                        "mix_ratio": 0.7
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 4.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.65,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -16.0,
+                        "low_cutoff_freq": 100.0,
+                        "low_q_factor": 4.6,
+                        "mid_gain_db": -2.0,
+                        "mid_cutoff_freq": 5250.0,
+                        "mid_q_factor": 1.6,
+                        "high_gain_db": -18.0,
+                        "high_cutoff_freq": 20000.0,
+                        "high_q_factor": 5.1
+                    }
+                }
+            ],
+            "content": "The reference audio uses a Rock shaker sound, and the processing includes the following effects in order: gain reduction for volume control, a limiter for dynamic range control, stereo widening for spatial depth, panning for placement, reverb for room ambience, light distortion for character, a short delay for subtle echo, and an equalizer to shape the frequency balance. These settings help achieve a clean, wide, and textured mix suitable for Rock genres."
+        }
+    ]
+}

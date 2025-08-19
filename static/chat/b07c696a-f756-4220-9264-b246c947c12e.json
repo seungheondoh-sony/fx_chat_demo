@@ -1,0 +1,92 @@
+{
+    "id": "b07c696a-f756-4220-9264-b246c947c12e",
+    "filename": "Creepoid_OldTree_RAW_10_03",
+    "instrument": "shaker",
+    "genre": "Rock",
+    "fname": "Creepoid_OldTree",
+    "fx_chain": "[{'name': 'panner', 'params': {'pan': 0.2}}, {'name': 'delay', 'params': {'delay_seconds': 0.13, 'feedback': 0.25, 'mix_ratio': 0.2}}, {'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.3, 'width': 0.55, 'mix_ratio': 0.9}}, {'name': 'compressor', 'params': {'threshold_db': -16.0, 'ratio': 3.0, 'attack_ms': 24.0, 'release_ms': 300.0}}, {'name': 'gain', 'params': {'gain_db': -3.0}}, {'name': 'stereo_widener', 'params': {'width': 1.1}}, {'name': 'limiter', 'params': {'threshold_db': -3.0, 'release_ms': 225.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 4.0, 'low_cutoff_freq': 110.0, 'low_q_factor': 3.0, 'mid_gain_db': -5.0, 'mid_cutoff_freq': 1000.0, 'mid_q_factor': 2.0, 'high_gain_db': -1.0, 'high_cutoff_freq': 4500.0, 'high_q_factor': 1.5}}, {'name': 'distortion', 'params': {'drive_db': 9.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock shaker sounds, and I want to know the mixing style of it. Can you provide me with the audio effect parameters used in this track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The effects used are in the order: panner, delay, reverb, compressor, gain, stereo_widener, limiter, equalizer, distortion. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Start with a panner for subtle stereo positioning. Add a short delay with moderate feedback for depth. Use a small room reverb with a balanced mix for ambient space. Apply a compressor with a moderate threshold and ratio to control dynamics. Use a gain stage to adjust the overall volume. Apply a stereo widener to enhance the stereo field. Add a limiter to control peaks and ensure a clean output. Use an equalizer to boost low frequencies for body, cut mid frequencies for clarity, and slightly reduce high frequencies for smoothness. Finish with a mild distortion to add warmth and character.",
+            "tools": [
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.2
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.13,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.3,
+                        "width": 0.55,
+                        "mix_ratio": 0.9
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -16.0,
+                        "ratio": 3.0,
+                        "attack_ms": 24.0,
+                        "release_ms": 300.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -3.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -3.0,
+                        "release_ms": 225.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 4.0,
+                        "low_cutoff_freq": 110.0,
+                        "low_q_factor": 3.0,
+                        "mid_gain_db": -5.0,
+                        "mid_cutoff_freq": 1000.0,
+                        "mid_q_factor": 2.0,
+                        "high_gain_db": -1.0,
+                        "high_cutoff_freq": 4500.0,
+                        "high_q_factor": 1.5
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 9.0
+                    }
+                }
+            ],
+            "content": "The mixing style includes a panner for subtle stereo placement, followed by a short delay with low feedback for depth. A small room reverb adds ambient space. A compressor controls dynamics with a gentle ratio. A gain stage slightly lowers the volume. The stereo widener enhances the width. A limiter ensures peak control. The equalizer boosts low-end for body, cuts mid-range for clarity, and slightly attenuates high frequencies for smoothness. A mild distortion adds warmth. This chain is suitable for a Rock shaker sound."
+        }
+    ]
+}

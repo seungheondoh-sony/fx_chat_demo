@@ -1,0 +1,86 @@
+{
+    "id": "6c827980-3274-4c88-aa33-253a9fb13496",
+    "filename": "TheKitchenettes_Alive_RAW_04_01",
+    "instrument": "violin",
+    "genre": "Pop",
+    "fname": "TheKitchenettes_Alive",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': -20.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 20.0, 'low_cutoff_freq': 140.0, 'low_q_factor': 2.1, 'mid_gain_db': 12.0, 'mid_cutoff_freq': 4250.0, 'mid_q_factor': 2.6, 'high_gain_db': 16.0, 'high_cutoff_freq': 17000.0, 'high_q_factor': 5.1}}, {'name': 'distortion', 'params': {'drive_db': 14.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.5, 'feedback': 0.01, 'mix_ratio': 0.4}}, {'name': 'compressor', 'params': {'threshold_db': -25.0, 'ratio': 4.0, 'attack_ms': 430.0, 'release_ms': 800.0}}, {'name': 'limiter', 'params': {'threshold_db': -5.0, 'release_ms': 450.0}}, {'name': 'panner', 'params': {'pan': -0.4}}, {'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.65, 'width': 0.3, 'mix_ratio': 0.5}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Pop violin. Can you help me find the mixing style and the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1: From the reference audio and the provided plugin chain, the audio effects are ordered as: gain, equalizer, distortion, delay, compressor, panner, reverb, limiter. Step 2: For the FX parameter prediction plan, the gain should start with a reduction to balance the input level. The equalizer should focus on boosting low, mid, and high frequencies to enhance clarity and presence. Distortion should be used lightly for harmonic warmth. Delay adds subtle echo with minimal feedback and a moderate mix. Compression should target dynamic control with a moderate threshold and ratio. Panning positions the sound in the stereo field. Reverb adds a sense of space with a small room and moderate mix. Finally, the limiter should prevent clipping with a ceiling just above the desired output level.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -20.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 20.0,
+                        "low_cutoff_freq": 140.0,
+                        "low_q_factor": 2.1,
+                        "mid_gain_db": 12.0,
+                        "mid_cutoff_freq": 4250.0,
+                        "mid_q_factor": 2.6,
+                        "high_gain_db": 16.0,
+                        "high_cutoff_freq": 17000.0,
+                        "high_q_factor": 5.1
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 14.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.5,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -25.0,
+                        "ratio": 4.0,
+                        "attack_ms": 430.0,
+                        "release_ms": 800.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -5.0,
+                        "release_ms": 450.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.4
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.65,
+                        "width": 0.3,
+                        "mix_ratio": 0.5
+                    }
+                }
+            ],
+            "content": "The plugin chain for the Pop violin mix starts with a gain reduction of -20 dB to lower the overall level. An equalizer boosts low frequencies at 140 Hz (20 dB, Q 2.1), mid frequencies at 4.25 kHz (12 dB, Q 2.6), and high frequencies at 17 kHz (16 dB, Q 5.1). A distortion effect with 14 dB drive adds warmth. Delay adds a subtle 0.5-second echo with 1% feedback and 40% mix. A compressor with a -25 dB threshold and 4:1 ratio smooths dynamics. A limiter prevents clipping at -5 dB with a 450 ms release. Panning is set to -0.4 to position the sound slightly left. Reverb adds a small room effect with 30% room size, 65% damping, 30% width, and 50% mix."
+        }
+    ]
+}

@@ -1,0 +1,92 @@
+{
+    "id": "aac650f5-ae3d-4268-a0fd-1278b3d58ea5",
+    "filename": "Creepoid_OldTree_RAW_10_03",
+    "instrument": "shaker",
+    "genre": "Rock",
+    "fname": "Creepoid_OldTree",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 0.1}}, {'name': 'panner', 'params': {'pan': -1.0}}, {'name': 'distortion', 'params': {'drive_db': 6.0}}, {'name': 'compressor', 'params': {'threshold_db': -35.0, 'ratio': 5.5, 'attack_ms': 20.0, 'release_ms': 1000.0}}, {'name': 'gain', 'params': {'gain_db': -16.0}}, {'name': 'reverb', 'params': {'room_size': 0.7, 'damping': 0.7, 'width': 0.65, 'mix_ratio': 0.3}}, {'name': 'limiter', 'params': {'threshold_db': -12.0, 'release_ms': 50.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.25, 'feedback': 0.01, 'mix_ratio': 0.7}}, {'name': 'equalizer', 'params': {'low_gain_db': -14.0, 'low_cutoff_freq': 380.0, 'low_q_factor': 3.1, 'mid_gain_db': -8.0, 'mid_cutoff_freq': 6000.0, 'mid_q_factor': 3.6, 'high_gain_db': -14.0, 'high_cutoff_freq': 19000.0, 'high_q_factor': 2.6}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with Rock shaker sounds, and I want to know the mixing style and the audio effect parameters used in it. Can you help me analyze and provide the plugin chain?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The typical chain for Rock shaker sounds includes: equalizer to shape the tone, gain to set the input level, distortion for character, compressor for dynamic control, delay for time-based effects, reverb for space, limiter to prevent clipping, panner for stereo positioning, and stereo widener for spatial enhancement. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For the equalizer, cut lows and highs to avoid muddiness and enhance clarity. Use a moderate gain to set a balanced level. Apply mild distortion for warmth. Set the compressor to reduce dynamic range with a medium threshold and ratio. Add a short delay with low feedback for subtle depth. Apply reverb with a moderate mix for space. Use a limiter to prevent peaks. Pan the sound to a specific position for stereo imaging. Add a subtle stereo widener to enhance the width.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.1
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -1.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 6.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -35.0,
+                        "ratio": 5.5,
+                        "attack_ms": 20.0,
+                        "release_ms": 1000.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -16.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.7,
+                        "damping": 0.7,
+                        "width": 0.65,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -12.0,
+                        "release_ms": 50.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.25,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.7
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -14.0,
+                        "low_cutoff_freq": 380.0,
+                        "low_q_factor": 3.1,
+                        "mid_gain_db": -8.0,
+                        "mid_cutoff_freq": 6000.0,
+                        "mid_q_factor": 3.6,
+                        "high_gain_db": -14.0,
+                        "high_cutoff_freq": 19000.0,
+                        "high_q_factor": 2.6
+                    }
+                }
+            ],
+            "content": "The mixing style for the Rock shaker sounds is designed to enhance texture and presence. The plugin chain starts with a subtle stereo widener to add spatial depth, followed by a hard left panning to position the sound. A mild distortion adds grit. A compressor with a medium ratio and slow release tames the dynamics. The gain is reduced for balance. Reverb with a moderate room size and mix ratio adds subtle ambience. A limiter prevents clipping. A short delay with low feedback adds subtle spatial movement. The equalizer cuts lows and highs to avoid muddiness and boosts mids slightly for clarity."
+        }
+    ]
+}

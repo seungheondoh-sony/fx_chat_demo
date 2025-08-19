@@ -1,0 +1,39 @@
+{
+    "id": "1ab44143-6081-43b4-91cc-35982fc0f3bc",
+    "filename": "Grants_PunchDrunk_RAW_03_01",
+    "instrument": "male rapper",
+    "genre": "Rap",
+    "fname": "Grants_PunchDrunk",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': -6.0}}, {'name': 'stereo_widener', 'params': {'width': 1.1}}, {'name': 'distortion', 'params': {'drive_db': 2.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with a rap male rapper voice. Can you tell me the mixing style and the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the identified effects in the chain are: gain, stereo_widener, distortion, and likely followed by compression, reverb, and limiter for mastering. The order suggests level adjustment, stereo enhancement, warmth, and dynamic control. Step 2. For the FX parameter prediction plan, start with a moderate gain reduction to set the vocal level, apply a subtle stereo widener to enhance spatiality without overwidening, use a small amount of distortion for harmonic warmth, add compression to control dynamics with a medium threshold and ratio, introduce a light reverb for depth with a small room size and low mix, and finish with a limiter to ensure the final level is consistent and does not clip.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -6.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 2.0
+                    }
+                }
+            ],
+            "content": "The reference audio likely uses a mix of subtle compression, slight distortion for warmth, and stereo widening to enhance the vocal presence. The plugin chain includes a gain reduction of -6 dB for level control, a stereo widener with 1.1 width to add space, and a distortion plugin with 2 dB drive for gentle saturation. This setup helps the rap vocal sit well in the mix while maintaining clarity and character."
+        }
+    ]
+}

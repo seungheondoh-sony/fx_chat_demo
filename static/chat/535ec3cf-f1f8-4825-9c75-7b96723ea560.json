@@ -1,0 +1,28 @@
+{
+    "id": "535ec3cf-f1f8-4825-9c75-7b96723ea560",
+    "filename": "Meaxic_TakeAStep_RAW_05_06",
+    "instrument": "cymbal",
+    "genre": "Rock",
+    "fname": "Meaxic_TakeAStep",
+    "fx_chain": "[{'name': 'limiter', 'params': {'threshold_db': -9.0, 'release_ms': 25.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with Rock cymbal sounds and I want to know the mixing style. Can you tell me the audio effect parameters used in such a mix?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. A typical Rock cymbal mix usually starts with a gain stage to set the input level, followed by an equalizer to shape the frequency response, a compressor to control dynamics, a distortion unit for added character, a reverb for spatial depth, a delay for echo effects, and a limiter for final level control. Panning and stereo widening may also be used for spatial placement.\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Gain should be adjusted to ensure a clean input level without clipping. The equalizer can boost or cut low frequencies to reduce muddiness and enhance high frequencies for brightness. The compressor should have a moderate threshold and ratio to tame dynamics without over-compression. A light distortion can add harmonic richness. Reverb should be set to a medium room size and damping to add depth without overwhelming the cymbals. Delay can add subtle echoes with short delay times and low feedback. The limiter should be set to prevent clipping and ensure consistent output level. Panning and stereo widening can be used to position the cymbals in the stereo field and enhance width.",
+            "tools": [
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -9.0,
+                        "release_ms": 25.0
+                    }
+                }
+            ],
+            "content": "In a typical Rock cymbal mix, a limiter is often used at the end of the chain to control peaks. The limiter is set with a threshold of -9 dB and a release time of 25 ms to maintain loudness while preserving natural dynamics."
+        }
+    ]
+}

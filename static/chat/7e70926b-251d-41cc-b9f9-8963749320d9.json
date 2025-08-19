@@ -1,0 +1,53 @@
+{
+    "id": "7e70926b-251d-41cc-b9f9-8963749320d9",
+    "filename": "TablaBreakbeatScience_Vger_RAW_09_02",
+    "instrument": "tabla",
+    "genre": "Electronic/Fusion",
+    "fname": "TablaBreakbeatScience_Vger",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -17.0, 'ratio': 1.5, 'attack_ms': 18.0, 'release_ms': 25.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -6.0, 'low_cutoff_freq': 70.0, 'low_q_factor': 2.0, 'mid_gain_db': 4.0, 'mid_cutoff_freq': 1000.0, 'mid_q_factor': 2.0, 'high_gain_db': -5.0, 'high_cutoff_freq': 5500.0, 'high_q_factor': 1.5}}, {'name': 'reverb', 'params': {'room_size': 0.4, 'damping': 0.4, 'width': 0.5, 'mix_ratio': 0.7}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio that contains Electronic/Fusion tabla sounds. Can you tell me the mixing style used in it and provide the audio effect parameters?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are compressor, equalizer, and reverb. Step 2. The FX parameter prediction plan is to use the compressor for gentle dynamics control with a low ratio and threshold, the equalizer to carve out low frequencies and enhance mid-range clarity while slightly taming harsh highs, and the reverb to add a subtle sense of space with moderate room size and damping.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -17.0,
+                        "ratio": 1.5,
+                        "attack_ms": 18.0,
+                        "release_ms": 25.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -6.0,
+                        "low_cutoff_freq": 70.0,
+                        "low_q_factor": 2.0,
+                        "mid_gain_db": 4.0,
+                        "mid_cutoff_freq": 1000.0,
+                        "mid_q_factor": 2.0,
+                        "high_gain_db": -5.0,
+                        "high_cutoff_freq": 5500.0,
+                        "high_q_factor": 1.5
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.4,
+                        "damping": 0.4,
+                        "width": 0.5,
+                        "mix_ratio": 0.7
+                    }
+                }
+            ],
+            "content": "The mixing style for the reference audio likely involves subtle dynamics control, tonal shaping, and spatial enhancement to highlight the rhythmic and textural qualities of the Electronic/Fusion tabla. A compressor is used for gentle level control, an equalizer shapes the frequency balance, and a reverb adds a moderate sense of space. The plugin chain order is compressor -> equalizer -> reverb."
+        }
+    ]
+}

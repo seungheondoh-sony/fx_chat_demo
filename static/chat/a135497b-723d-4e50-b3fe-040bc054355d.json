@@ -1,0 +1,86 @@
+{
+    "id": "a135497b-723d-4e50-b3fe-040bc054355d",
+    "filename": "SecretMountains_HighHorse_RAW_07_04",
+    "instrument": "piano",
+    "genre": "Pop",
+    "fname": "SecretMountains_HighHorse",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': 6.0, 'low_cutoff_freq': 240.0, 'low_q_factor': 4.6, 'mid_gain_db': -2.0, 'mid_cutoff_freq': 2250.0, 'mid_q_factor': 0.6, 'high_gain_db': 6.0, 'high_cutoff_freq': 12000.0, 'high_q_factor': 1.1}}, {'name': 'delay', 'params': {'delay_seconds': 0.15, 'feedback': 0.25, 'mix_ratio': 0.2}}, {'name': 'reverb', 'params': {'room_size': 0.75, 'damping': 0.75, 'width': 0.85, 'mix_ratio': 0.5}}, {'name': 'stereo_widener', 'params': {'width': 0.4}}, {'name': 'compressor', 'params': {'threshold_db': -40.0, 'ratio': 6.0, 'attack_ms': 350.0, 'release_ms': 150.0}}, {'name': 'panner', 'params': {'pan': 0.3}}, {'name': 'distortion', 'params': {'drive_db': 2.0}}, {'name': 'limiter', 'params': {'threshold_db': -4.0, 'release_ms': 700.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference Pop piano track and would like to know the mixing and mastering settings used. Can you provide the parameters of the audio effects applied?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1: From the reference audio, the plugin chain consists of an equalizer, delay, reverb, stereo widener, compressor, panner, distortion, and limiter in that order. Step 2: The parameter prediction plan involves boosting low and high frequencies with the equalizer, adding subtle delay and reverb for space, widening the stereo image, compressing for dynamic range, panning for stereo placement, applying minimal distortion for warmth, and using a limiter to control final output levels.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 6.0,
+                        "low_cutoff_freq": 240.0,
+                        "low_q_factor": 4.6,
+                        "mid_gain_db": -2.0,
+                        "mid_cutoff_freq": 2250.0,
+                        "mid_q_factor": 0.6,
+                        "high_gain_db": 6.0,
+                        "high_cutoff_freq": 12000.0,
+                        "high_q_factor": 1.1
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.15,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.75,
+                        "damping": 0.75,
+                        "width": 0.85,
+                        "mix_ratio": 0.5
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.4
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -40.0,
+                        "ratio": 6.0,
+                        "attack_ms": 350.0,
+                        "release_ms": 150.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.3
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 2.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -4.0,
+                        "release_ms": 700.0
+                    }
+                }
+            ],
+            "content": "The plugin chain for the Pop piano track includes an equalizer boosting low and high frequencies while cutting midrange slightly, followed by a delay with moderate feedback and mix, a reverb with a medium room size and width, a stereo widener for spatial enhancement, a compressor for dynamic control, a panner to set the stereo position, light distortion for warmth, and a limiter for final loudness control. The effects are applied in the order: equalizer, delay, reverb, stereo widener, compressor, panner, distortion, limiter."
+        }
+    ]
+}

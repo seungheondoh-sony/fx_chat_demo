@@ -1,0 +1,47 @@
+{
+    "id": "bcd036b6-5246-4988-bf66-93e9da6b8fd0",
+    "filename": "PeterMatthewBauer_YouAlwaysLookForSomeoneLost_RAW_02_04",
+    "instrument": "toms",
+    "genre": "Singer/Songwriter",
+    "fname": "PeterMatthewBauer_YouAlwaysLookForSomeoneLost",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 12.0}}, {'name': 'stereo_widener', 'params': {'width': 1.0}}, {'name': 'gain', 'params': {'gain_db': 6.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.6, 'feedback': 0.01, 'mix_ratio': 0.7}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of Singer/Songwriter toms and want to know the mixing style and the audio effect parameters used."
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio of Singer/Songwriter toms, the effect chain includes distortion for warmth, stereo widener for spatial enhancement, gain for level adjustment, and delay for depth. The order is distortion first, then stereo widener, gain, and finally delay. Step 2. For the distortion, increase drive moderately to add harmonic content. For the stereo widener, set width to a natural stereo image. For the gain, boost to sit the toms in the mix. For the delay, use a long delay time with low feedback for subtle echoing and a moderate mix ratio to maintain clarity.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 12.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 6.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.6,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.7
+                    }
+                }
+            ],
+            "content": "The mixing style includes a distortion plugin for added warmth (12 dB drive), followed by a stereo widener for a full width (1.0 setting), a gain boost of 6 dB for level, and a subtle delay with 0.6 seconds delay time, 1% feedback, and 70% mix ratio for depth."
+        }
+    ]
+}

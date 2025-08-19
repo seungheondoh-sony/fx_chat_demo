@@ -1,0 +1,39 @@
+{
+    "id": "420d7431-9501-45e7-bc17-08c899dc8c6e",
+    "filename": "TablaBreakbeatScience_Vger_RAW_09_02",
+    "instrument": "tabla",
+    "genre": "Electronic/Fusion",
+    "fname": "TablaBreakbeatScience_Vger",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 1.1}}, {'name': 'gain', 'params': {'gain_db': -5.0}}, {'name': 'panner', 'params': {'pan': -0.2}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with electronic/fusion tabla sounds. Can you tell me the mixing style and the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The reference audio uses a stereo widener, gain control, and panner in the chain. The order suggests spatial shaping first, followed by volume adjustment and panning. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For the stereo widener, the width should be slightly increased to enhance the stereo field. The gain should be reduced to lower the volume for balance. The panner should be adjusted to position the sound slightly to the left in the stereo mix.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -5.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.2
+                    }
+                }
+            ],
+            "content": "Based on the reference audio, the mixing style emphasizes a subtle stereo widening and leftward panning to create spatial depth while slightly lowering the volume for balance. The plugin chain includes a stereo widener with a width of 1.1, a gain reduction of -5 dB, and a panner set to -0.2 for leftward placement."
+        }
+    ]
+}

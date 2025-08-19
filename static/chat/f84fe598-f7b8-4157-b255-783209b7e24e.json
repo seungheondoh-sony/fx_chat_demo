@@ -1,0 +1,47 @@
+{
+    "id": "f84fe598-f7b8-4157-b255-783209b7e24e",
+    "filename": "HezekiahJones_BorrowedHeart_RAW_07_01",
+    "instrument": "cymbal",
+    "genre": "Singer/Songwriter",
+    "fname": "HezekiahJones_BorrowedHeart",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.11, 'feedback': 0.01, 'mix_ratio': 0.2}}, {'name': 'compressor', 'params': {'threshold_db': -14.0, 'ratio': 1.5, 'attack_ms': 7.0, 'release_ms': 200.0}}, {'name': 'reverb', 'params': {'room_size': 0.5, 'damping': 0.5, 'width': 0.35, 'mix_ratio': 0.6}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Singer/Songwriter track with cymbal sounds. Can you help me identify the mixing style and suggest the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The typical chain for a cymbal track in a Singer/Songwriter mix would be: gain for level adjustment, equalizer for frequency shaping, panner for stereo positioning, compressor for dynamic control, reverb for spatial depth, and limiter for final level control. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Gain: set to a moderate level to avoid clipping; Equalizer: cut low frequencies to remove rumble, slightly boost mid-highs for clarity; Panner: center or slightly off-center for a natural stereo image; Compressor: set a moderate threshold, soft ratio, fast attack, and medium release for smooth dynamics; Reverb: use a small to medium room size, moderate damping, and a balanced dry/wet mix for depth without muddiness; Limiter: set just below 0 dB to ensure the final output is clean and loud.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.11,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -14.0,
+                        "ratio": 1.5,
+                        "attack_ms": 7.0,
+                        "release_ms": 200.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.5,
+                        "damping": 0.5,
+                        "width": 0.35,
+                        "mix_ratio": 0.6
+                    }
+                }
+            ],
+            "content": "The mixing style for the cymbal sounds in your reference audio likely uses a combination of delay, compression, and reverb. The delay adds a subtle spatial depth with a short time and low feedback. Compression controls the dynamic range with a soft ratio and fast attack. Reverb gives a medium room-like space with moderate mix."
+        }
+    ]
+}

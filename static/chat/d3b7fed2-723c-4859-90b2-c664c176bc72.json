@@ -1,0 +1,29 @@
+{
+    "id": "d3b7fed2-723c-4859-90b2-c664c176bc72",
+    "filename": "DeadMilkmen_PrisonersCinema_RAW_05_01",
+    "instrument": "shaker",
+    "genre": "Rock",
+    "fname": "DeadMilkmen_PrisonersCinema",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.09, 'feedback': 0.01, 'mix_ratio': 1.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock shaker sounds. Can you tell me the mixing style and audio effect parameters used in this audio?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The Rock shaker sound likely uses a delay first to add depth, followed by a reverb for space, an equalizer to shape the tone, a compressor to control dynamics, and a limiter for final level control.\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Delay should have a short time and low feedback for subtle echoes. Reverb should have a small room size and moderate damping to avoid muddiness. The equalizer can slightly boost highs for clarity and cut lows to reduce rumble. The compressor should have a moderate threshold and ratio with fast attack and slow release to tame peaks. The limiter should sit just below 0 dB to prevent clipping.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.09,
+                        "feedback": 0.01,
+                        "mix_ratio": 1.0
+                    }
+                }
+            ],
+            "content": "The Rock shaker sound is processed with a short delay effect to add subtle depth and width. The delay is set to 0.09 seconds with minimal feedback (1%) and a 100% mix ratio, creating a natural stereo expansion without blurring the rhythmic clarity of the shaker."
+        }
+    ]
+}

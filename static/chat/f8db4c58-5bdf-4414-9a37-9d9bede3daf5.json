@@ -1,0 +1,52 @@
+{
+    "id": "f8db4c58-5bdf-4414-9a37-9d9bede3daf5",
+    "filename": "TheKitchenettes_Alive_RAW_04_01",
+    "instrument": "violin",
+    "genre": "Pop",
+    "fname": "TheKitchenettes_Alive",
+    "fx_chain": "[{'name': 'panner', 'params': {'pan': -1.0}}, {'name': 'gain', 'params': {'gain_db': -12.0}}, {'name': 'limiter', 'params': {'threshold_db': -16.0, 'release_ms': 150.0}}, {'name': 'stereo_widener', 'params': {'width': 0.2}}, {'name': 'distortion', 'params': {'drive_db': 6.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Pop violin sounds. Can you tell me what audio effects and parameters were likely used to achieve this sound?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are: panner, gain, limiter, stereo_widener, and distortion. Step 2. The FX parameter prediction plan is as follows: panner is used to position the violin in the stereo field (pan value near -1.0). Gain is applied to balance the volume (gain_db around -10 to -15 dB). A limiter controls the dynamic range (threshold_db between -20 to -10 dB and release_ms between 100 to 300 ms). A stereo widener is used to enhance the stereo image (width between 0.1 to 0.5). Distortion adds mild harmonic content (drive_db between 2 to 10 dB).",
+            "tools": [
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -1.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -12.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -16.0,
+                        "release_ms": 150.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.2
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 6.0
+                    }
+                }
+            ],
+            "content": "The audio processing chain starts with panning the violin to the left (-1.0). Then, the gain is reduced by -12 dB for level balancing. A limiter with a threshold of -16 dB and 150 ms release ensures dynamic control. A stereo widener slightly increases the width (0.2) for a more spacious sound. Finally, a subtle distortion of 6 dB adds mild character."
+        }
+    ]
+}

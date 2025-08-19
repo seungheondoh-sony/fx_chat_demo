@@ -1,0 +1,77 @@
+{
+    "id": "51732b0b-c7e6-43b1-bb12-2c7e5676053b",
+    "filename": "TablaBreakbeatScience_RockSteady_RAW_01_01",
+    "instrument": "drum machine",
+    "genre": "Electronic/Fusion",
+    "fname": "TablaBreakbeatScience_RockSteady",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -19.0, 'ratio': 2.0, 'attack_ms': 29.0, 'release_ms': 200.0}}, {'name': 'stereo_widener', 'params': {'width': 1.4}}, {'name': 'gain', 'params': {'gain_db': 4.0}}, {'name': 'limiter', 'params': {'threshold_db': -3.0, 'release_ms': 25.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 4.0, 'low_cutoff_freq': 90.0, 'low_q_factor': 2.0, 'mid_gain_db': -6.0, 'mid_cutoff_freq': 1000.0, 'mid_q_factor': 3.0, 'high_gain_db': 2.0, 'high_cutoff_freq': 6000.0, 'high_q_factor': 2.5}}, {'name': 'panner', 'params': {'pan': -0.1}}, {'name': 'delay', 'params': {'delay_seconds': 0.08, 'feedback': 0.01, 'mix_ratio': 1.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track with Electronic/Fusion drum machine sounds. Can you tell me the mixing style and the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The chain includes a compressor to control dynamics, an equalizer to shape the frequency balance, a stereo widener for spatial depth, a panner for stereo positioning, a gain booster for volume, a limiter to prevent clipping, and a subtle delay for depth. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For the compressor, set a low threshold to catch transients, a moderate ratio for dynamic control, a fast attack to tame peaks, and a medium release for natural decay. The equalizer should boost low frequencies for body, cut mids to avoid boxiness, and slightly boost highs for clarity. The stereo widener should be set to enhance the stereo field without causing phase issues. The panner should be slightly off-center for spatial interest. The gain should be adjusted to bring the track to a suitable level before the limiter. The limiter should be set with a ceiling just below 0 dB to prevent clipping and a medium release time to avoid pumping. The delay should use a short delay time, low feedback, and a high wet mix to create a subtle sense of space.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -19.0,
+                        "ratio": 2.0,
+                        "attack_ms": 29.0,
+                        "release_ms": 200.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 4.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -3.0,
+                        "release_ms": 25.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 4.0,
+                        "low_cutoff_freq": 90.0,
+                        "low_q_factor": 2.0,
+                        "mid_gain_db": -6.0,
+                        "mid_cutoff_freq": 1000.0,
+                        "mid_q_factor": 3.0,
+                        "high_gain_db": 2.0,
+                        "high_cutoff_freq": 6000.0,
+                        "high_q_factor": 2.5
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.1
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.08,
+                        "feedback": 0.01,
+                        "mix_ratio": 1.0
+                    }
+                }
+            ],
+            "content": "The mixing style involves a clear and punchy electronic sound. The plugin chain includes a compressor to control dynamics, a stereo widener for spatial depth, a gain booster for volume, a limiter to prevent clipping, an equalizer to shape frequency balance, a panner for stereo placement, and a subtle delay for depth. These settings help enhance the clarity and energy typical of electronic/fusion drum machine tracks."
+        }
+    ]
+}

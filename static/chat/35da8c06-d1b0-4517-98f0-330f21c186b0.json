@@ -1,0 +1,50 @@
+{
+    "id": "35da8c06-d1b0-4517-98f0-330f21c186b0",
+    "filename": "MusicDelta_FusionJazz_RAW_06_01",
+    "instrument": "trumpet",
+    "genre": "Jazz",
+    "fname": "MusicDelta_FusionJazz",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': -10.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.2, 'feedback': 0.25, 'mix_ratio': 0.2}}, {'name': 'reverb', 'params': {'room_size': 0.8, 'damping': 0.35, 'width': 0.6, 'mix_ratio': 0.6}}, {'name': 'stereo_widener', 'params': {'width': 0.4}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Jazz trumpet sounds and I want to know the mixing style of the reference. Can you tell me what audio effect parameters should be used?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the typical effect chain for Jazz trumpet includes gain, delay, reverb, and stereo widener. Step 2. The parameter prediction plan involves adjusting gain to control level, setting delay with short time and low feedback for natural echo, applying reverb with medium room size and damping for depth, and using stereo widener to enhance the spatial image.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -10.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.2,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.8,
+                        "damping": 0.35,
+                        "width": 0.6,
+                        "mix_ratio": 0.6
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.4
+                    }
+                }
+            ],
+            "content": "The mixing style for Jazz trumpet typically includes a gain reduction of 10 dB to avoid clipping, a short delay with 0.2 seconds and 25% feedback for subtle echo, a reverb with a medium room size of 0.8, 35% damping, and 60% mix for natural spatial depth, and a stereo widener of 40% to enhance the stereo image."
+        }
+    ]
+}

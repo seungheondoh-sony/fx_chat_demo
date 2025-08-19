@@ -1,0 +1,92 @@
+{
+    "id": "2ecb7734-0f73-4e2c-8401-68b850495ee6",
+    "filename": "CatMartino_IPromise_RAW_10_04",
+    "instrument": "electronic organ",
+    "genre": "Electronic/Fusion",
+    "fname": "CatMartino_IPromise",
+    "fx_chain": "[{'name': 'panner', 'params': {'pan': 0.5}}, {'name': 'distortion', 'params': {'drive_db': 8.0}}, {'name': 'reverb', 'params': {'room_size': 0.4, 'damping': 0.35, 'width': 0.3, 'mix_ratio': 1.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 5.0, 'low_cutoff_freq': 100.0, 'low_q_factor': 2.0, 'mid_gain_db': 2.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 1.0, 'high_gain_db': -6.0, 'high_cutoff_freq': 3500.0, 'high_q_factor': 0.5}}, {'name': 'compressor', 'params': {'threshold_db': -15.0, 'ratio': 1.5, 'attack_ms': 15.0, 'release_ms': 275.0}}, {'name': 'stereo_widener', 'params': {'width': 1.2}}, {'name': 'delay', 'params': {'delay_seconds': 0.12, 'feedback': 0.25, 'mix_ratio': 0.4}}, {'name': 'limiter', 'params': {'threshold_db': -4.0, 'release_ms': 125.0}}, {'name': 'gain', 'params': {'gain_db': 5.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track with electronic/fusion electronic organ sounds and I want to understand the mixing style used. Can you help me identify the audio effect parameters used in the track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are identified as: gain, distortion, equalizer, panner, compressor, stereo widener, reverb, delay, limiter. This order ensures level control first, followed by tonal shaping, spatial positioning, dynamic control, stereo manipulation, ambient depth, rhythmic echoes, and final limiting. Step 2. The FX parameter prediction plan includes: gain to adjust input level; distortion to add harmonic warmth; equalizer to boost lows and mids while cutting harsh highs; panner to center the organ in the stereo field; compressor to tame dynamics with a gentle ratio; stereo widener to enhance the stereo image; reverb to add depth with a small room size; delay to create subtle echoes; limiter to ensure the output does not exceed the desired ceiling.",
+            "tools": [
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.5
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 8.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.4,
+                        "damping": 0.35,
+                        "width": 0.3,
+                        "mix_ratio": 1.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 5.0,
+                        "low_cutoff_freq": 100.0,
+                        "low_q_factor": 2.0,
+                        "mid_gain_db": 2.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 1.0,
+                        "high_gain_db": -6.0,
+                        "high_cutoff_freq": 3500.0,
+                        "high_q_factor": 0.5
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -15.0,
+                        "ratio": 1.5,
+                        "attack_ms": 15.0,
+                        "release_ms": 275.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.12,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -4.0,
+                        "release_ms": 125.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 5.0
+                    }
+                }
+            ],
+            "content": "Based on the reference audio with electronic/fusion electronic organ sounds, the suggested plugin chain includes a panner for center placement, a distortion for warmth, reverb for depth, an equalizer to shape the tone, a compressor for dynamic control, a stereo widener for spatiality, a delay for rhythmic interest, a limiter for final level control, and a gain for output level. Parameters are optimized to enhance clarity and cohesion."
+        }
+    ]
+}

@@ -1,0 +1,42 @@
+{
+    "id": "751eb65f-e30d-4bad-99bb-43e86cb19104",
+    "filename": "TablaBreakbeatScience_MiloVsMongo_RAW_09_02",
+    "instrument": "tabla",
+    "genre": "Electronic/Fusion",
+    "fname": "TablaBreakbeatScience_MiloVsMongo",
+    "fx_chain": "[{'name': 'panner', 'params': {'pan': 0.3}}, {'name': 'distortion', 'params': {'drive_db': 3.0}}, {'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.55, 'width': 0.5, 'mix_ratio': 0.6}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with Electronic/Fusion tabla sounds. Can you help me understand the mixing style and suggest the audio effect parameters used in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category of audio effects appears to be Panning, Distortion, and Reverb, in that order, to place the tabla in the stereo field, add character, and create spatial depth. Step 2. The FX parameter prediction plan involves setting a moderate pan position to avoid centering the tabla, a subtle drive for warmth without over-saturation, and a reverb with small room characteristics and a balanced mix ratio to maintain clarity while enhancing depth.",
+            "tools": [
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.3
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 3.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.55,
+                        "width": 0.5,
+                        "mix_ratio": 0.6
+                    }
+                }
+            ],
+            "content": "The mixing style for the Electronic/Fusion tabla sounds typically involves panning, subtle distortion, and reverb. The panner is set to 0.3 for a slight leftward placement. A mild 3 dB distortion adds warmth and character. The reverb adds space with a small room size, moderate damping, and a 60% mix ratio for a natural blend."
+        }
+    ]
+}

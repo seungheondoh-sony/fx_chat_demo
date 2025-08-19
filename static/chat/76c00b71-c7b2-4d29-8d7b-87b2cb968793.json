@@ -1,0 +1,92 @@
+{
+    "id": "76c00b71-c7b2-4d29-8d7b-87b2cb968793",
+    "filename": "DeadMilkmen_PrisonersCinema_RAW_05_01",
+    "instrument": "shaker",
+    "genre": "Rock",
+    "fname": "DeadMilkmen_PrisonersCinema",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 1.0}}, {'name': 'panner', 'params': {'pan': -0.1}}, {'name': 'equalizer', 'params': {'low_gain_db': 2.0, 'low_cutoff_freq': 100.0, 'low_q_factor': 1.0, 'mid_gain_db': -3.0, 'mid_cutoff_freq': 500.0, 'mid_q_factor': 1.5, 'high_gain_db': 2.0, 'high_cutoff_freq': 6000.0, 'high_q_factor': 3.0}}, {'name': 'stereo_widener', 'params': {'width': 1.2}}, {'name': 'limiter', 'params': {'threshold_db': -8.0, 'release_ms': 100.0}}, {'name': 'reverb', 'params': {'room_size': 0.4, 'damping': 0.4, 'width': 0.3, 'mix_ratio': 0.5}}, {'name': 'delay', 'params': {'delay_seconds': 0.17, 'feedback': 0.01, 'mix_ratio': 0.1}}, {'name': 'gain', 'params': {'gain_db': -4.0}}, {'name': 'compressor', 'params': {'threshold_db': -18.0, 'ratio': 1.0, 'attack_ms': 28.0, 'release_ms': 175.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio that contains Rock shaker sounds. Can you tell me the mixing style and the audio effect parameters used in this track? I'm a beginner and don't have a specific timbre style in mind."
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The plugin chain for Rock shaker sounds includes: distortion for warmth, panner for stereo positioning, equalizer for frequency shaping, stereo widener for spatial enhancement, limiter for peak control, reverb for space, delay for depth, gain for volume, and compressor for dynamic control. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Distortion should be subtle with low drive. Panner should place the sound slightly left. The equalizer should boost lows and highs while cutting mids for clarity. The stereo widener should enhance the width slightly. The limiter should prevent clipping with a moderate release. Reverb should add a small room-like space with low mix and width. Delay should be short with minimal feedback for subtle depth. Gain should adjust the overall level. The compressor should have a low ratio and threshold to gently control dynamics without squashing the sound.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 1.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.1
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 2.0,
+                        "low_cutoff_freq": 100.0,
+                        "low_q_factor": 1.0,
+                        "mid_gain_db": -3.0,
+                        "mid_cutoff_freq": 500.0,
+                        "mid_q_factor": 1.5,
+                        "high_gain_db": 2.0,
+                        "high_cutoff_freq": 6000.0,
+                        "high_q_factor": 3.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -8.0,
+                        "release_ms": 100.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.4,
+                        "damping": 0.4,
+                        "width": 0.3,
+                        "mix_ratio": 0.5
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.17,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.1
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -4.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -18.0,
+                        "ratio": 1.0,
+                        "attack_ms": 28.0,
+                        "release_ms": 175.0
+                    }
+                }
+            ],
+            "content": "The plugin chain is designed for a clean, balanced Rock shaker sound. It starts with a subtle distortion for warmth, followed by a panner to position the sound slightly to the left. An equalizer boosts low and high frequencies while cutting mids for clarity. A stereo widener increases the spatial width, and a limiter prevents clipping. Reverb adds a small sense of space, and a short delay enhances depth. A gain stage adjusts the volume, and a compressor gently controls dynamics. This setup maintains clarity and punch in a Rock context."
+        }
+    ]
+}

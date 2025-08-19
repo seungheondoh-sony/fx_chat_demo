@@ -1,0 +1,80 @@
+{
+    "id": "e9787657-1d31-4203-89d8-0061f3a58374",
+    "filename": "Torres_NewSkin_RAW_01_02",
+    "instrument": "distorted electric guitar",
+    "genre": "Rock",
+    "fname": "Torres_NewSkin",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.2, 'feedback': 0.25, 'mix_ratio': 0.2}}, {'name': 'equalizer', 'params': {'low_gain_db': 1.0, 'low_cutoff_freq': 120.0, 'low_q_factor': 1.0, 'mid_gain_db': -3.0, 'mid_cutoff_freq': 500.0, 'mid_q_factor': 3.0, 'high_gain_db': 3.0, 'high_cutoff_freq': 4500.0, 'high_q_factor': 1.5}}, {'name': 'compressor', 'params': {'threshold_db': -10.0, 'ratio': 3.0, 'attack_ms': 10.0, 'release_ms': 75.0}}, {'name': 'reverb', 'params': {'room_size': 0.45, 'damping': 0.55, 'width': 0.45, 'mix_ratio': 0.5}}, {'name': 'distortion', 'params': {'drive_db': 8.0}}, {'name': 'stereo_widener', 'params': {'width': 1.2}}, {'name': 'limiter', 'params': {'threshold_db': -3.0, 'release_ms': 275.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with distorted electric guitar sounds. I want to understand the mixing style and the audio effects used in the track. Can you provide the audio effect parameters and explain them in a simple way?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1: From the reference audio, identify the category and order of audio effects in the chain. The chain includes distortion, equalizer, compressor, delay, reverb, stereo_widener, and limiter. Step 2: Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Distortion should be set to a moderate drive level to add harmonic content. The equalizer should boost lows and highs while cutting mids to maintain clarity. The compressor should be set with a medium threshold and ratio to control dynamics. The delay should have a short time and low feedback for subtle echoes. Reverb should have a small room size and moderate mix to add depth. The stereo widener should slightly increase the stereo field. Finally, the limiter should be set to a ceiling just below 0 dB to prevent clipping.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.2,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 1.0,
+                        "low_cutoff_freq": 120.0,
+                        "low_q_factor": 1.0,
+                        "mid_gain_db": -3.0,
+                        "mid_cutoff_freq": 500.0,
+                        "mid_q_factor": 3.0,
+                        "high_gain_db": 3.0,
+                        "high_cutoff_freq": 4500.0,
+                        "high_q_factor": 1.5
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "ratio": 3.0,
+                        "attack_ms": 10.0,
+                        "release_ms": 75.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.45,
+                        "damping": 0.55,
+                        "width": 0.45,
+                        "mix_ratio": 0.5
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 8.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -3.0,
+                        "release_ms": 275.0
+                    }
+                }
+            ],
+            "content": "The chain starts with a subtle delay to add depth, followed by an equalizer to boost low and high frequencies while cutting mids for clarity. A compressor controls the dynamics, and reverb adds a small sense of space. Distortion increases the grit for the rock tone. A stereo widener enhances the soundstage, and a limiter ensures the final output doesn\u2019t clip."
+        }
+    ]
+}

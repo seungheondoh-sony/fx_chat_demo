@@ -1,0 +1,27 @@
+{
+    "id": "d5341fa0-e199-4a9e-b6e6-0f7fb9cd1f94",
+    "filename": "MusicDelta_Vivaldi_RAW_03_01",
+    "instrument": "cello",
+    "genre": "Classical",
+    "fname": "MusicDelta_Vivaldi",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 1.1}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with classical cello sounds, and I want to match the mixing style of the reference. What audio effects and parameters should I use?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Based on typical classical cello mixing, the likely effect chain is: gain, equalizer, compressor, distortion, reverb, delay, stereo_widener, limiter. Step 2. Create an FX parameter prediction plan. Gain: increase or decrease volume to match desired loudness. Equalizer: boost or cut low frequencies for warmth, adjust mid frequencies for clarity, and high frequencies for brightness. Compressor: reduce dynamic range by setting a threshold to catch louder peaks, with a moderate ratio, fast attack, and a moderate release. Distortion: apply a subtle saturation with low drive to add harmonic richness. Reverb: add depth and space with a moderate room size, damping, and mix ratio. Delay: create subtle echoes with a short delay time and low feedback for a natural effect. Stereo_widener: enhance stereo width to give a sense of spaciousness. Limiter: prevent clipping by setting a threshold slightly below 0 dB and a moderate release time.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                }
+            ],
+            "content": "For classical cello, a stereo widener can enhance the spatial feel. Apply a stereo widener with a width of 1.1 to create a natural sense of space and depth, typical in classical recordings."
+        }
+    ]
+}

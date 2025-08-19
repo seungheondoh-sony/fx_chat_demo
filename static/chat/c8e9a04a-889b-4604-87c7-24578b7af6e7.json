@@ -1,0 +1,44 @@
+{
+    "id": "c8e9a04a-889b-4604-87c7-24578b7af6e7",
+    "filename": "Meaxic_YouListen_RAW_07_02",
+    "instrument": "kick drum",
+    "genre": "Rock",
+    "fname": "Meaxic_YouListen",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.14, 'feedback': 0.01, 'mix_ratio': 0.7}}, {'name': 'reverb', 'params': {'room_size': 0.45, 'damping': 0.35, 'width': 0.3, 'mix_ratio': 0.1}}, {'name': 'distortion', 'params': {'drive_db': 1.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock kick drum sounds. Can you help me identify the mixing style and provide the audio effect parameters used in the reference audio?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1: From the reference audio, the effects are applied in the order of distortion, delay, and reverb, suggesting a typical processing chain for enhancing rock kick drum sounds. Step 2: For parameter prediction, the distortion should be set to a low drive for subtle saturation, the delay should have a short time with minimal feedback for tight echoes, and the reverb should have a small room size with low mix to maintain clarity and punch.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.14,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.7
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.45,
+                        "damping": 0.35,
+                        "width": 0.3,
+                        "mix_ratio": 0.1
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 1.0
+                    }
+                }
+            ],
+            "content": "The reference audio uses a distortion effect first to add subtle grit with 1.0 dB of drive, followed by a short delay with 0.14 seconds delay time and 70% mix ratio to add depth, and a small reverb with 45% room size and 10% mix ratio to create a tight sense of space."
+        }
+    ]
+}

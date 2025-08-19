@@ -1,0 +1,67 @@
+{
+    "id": "d43f0084-1f0a-471c-b708-2bb7cd5ead06",
+    "filename": "FruitCathedral_KeepMeRunnin_RAW_04_01",
+    "instrument": "vocalists",
+    "genre": "Singer/Songwriter",
+    "fname": "FruitCathedral_KeepMeRunnin",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.12, 'feedback': 0.25, 'mix_ratio': 1.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -1.0, 'low_cutoff_freq': 60.0, 'low_q_factor': 3.0, 'mid_gain_db': -4.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 2.0, 'high_gain_db': -1.0, 'high_cutoff_freq': 7500.0, 'high_q_factor': 3.0}}, {'name': 'gain', 'params': {'gain_db': 5.0}}, {'name': 'reverb', 'params': {'room_size': 0.35, 'damping': 0.35, 'width': 0.55, 'mix_ratio': 0.4}}, {'name': 'compressor', 'params': {'threshold_db': -20.0, 'ratio': 2.0, 'attack_ms': 17.0, 'release_ms': 200.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Singer/Songwriter track, and I want to know the mixing style used. Can you provide the audio effect parameters used in this kind of mix?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The effect order is: equalizer, compressor, gain, reverb, delay. This sequence is typical for vocal processing, where EQ is applied first to shape the tone, compression to control dynamics, gain to adjust level, reverb to add space, and delay to add depth.\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For the equalizer, reduce low frequencies to clean up muddiness and slightly reduce mid frequencies for clarity, with a subtle high-frequency cut or boost depending on the vocal's brightness. For the compressor, set a moderate threshold and ratio with a fast attack and a medium release to smooth out dynamics. Apply a small gain boost to balance the vocal in the mix. For the reverb, use a small to medium room size with low damping and a moderate mix ratio to add a natural sense of space without overwhelming the vocal. Finally, use a short delay with low feedback and a high mix ratio to subtly add depth and width to the vocal.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.12,
+                        "feedback": 0.25,
+                        "mix_ratio": 1.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -1.0,
+                        "low_cutoff_freq": 60.0,
+                        "low_q_factor": 3.0,
+                        "mid_gain_db": -4.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 2.0,
+                        "high_gain_db": -1.0,
+                        "high_cutoff_freq": 7500.0,
+                        "high_q_factor": 3.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 5.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.35,
+                        "damping": 0.35,
+                        "width": 0.55,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "ratio": 2.0,
+                        "attack_ms": 17.0,
+                        "release_ms": 200.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the Singer/Songwriter track includes a chain of effects: first, a subtle low-cut and mid-range roll-off using an equalizer to clean up the low frequencies and reduce muddiness. Next, a compressor gently tames the dynamic range to maintain a consistent vocal level. A small amount of gain is applied to balance the volume. A reverb with a modest room size and damping is added for a natural sense of space. Finally, a short delay with low feedback is used to add depth and width to the vocal. The parameters are set to provide clarity, warmth, and a natural feel, typical for intimate vocal performances."
+        }
+    ]
+}

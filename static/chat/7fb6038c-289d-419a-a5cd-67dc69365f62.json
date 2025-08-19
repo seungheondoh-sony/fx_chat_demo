@@ -1,0 +1,35 @@
+{
+    "id": "7fb6038c-289d-419a-a5cd-67dc69365f62",
+    "filename": "TablaBreakbeatScience_Vger_RAW_09_02",
+    "instrument": "tabla",
+    "genre": "Electronic/Fusion",
+    "fname": "TablaBreakbeatScience_Vger",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': -2.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.03, 'feedback': 0.25, 'mix_ratio': 0.4}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track with electronic/fusion tabla sounds. Can you help me understand the mixing style and provide the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. The reference audio suggests a chain starting with gain for level control, followed by dynamics processing (compressor), harmonic enhancement (distortion), and spatial effects (reverb and delay). The order is likely: gain, compressor, distortion, reverb, delay, and limiter at the end for final level control. Step 2. The gain stage should reduce the input level to allow for more headroom during processing. The compressor should gently reduce dynamic range with a medium threshold and ratio, fast attack, and medium release. The distortion adds warmth with a low to moderate drive setting. Reverb will add space and depth with a small room size and low damping. Delay adds subtle echoes with a short delay time and low feedback. Finally, the limiter should ensure the output does not exceed a safe level without over-compression.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -2.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.03,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.4
+                    }
+                }
+            ],
+            "content": "The mixing style for the electronic/fusion tabla sounds likely involves subtle dynamics control and spatial enhancement. A gain stage is used first to lower the volume slightly (-2.0 dB) for headroom. A short delay (30 ms) with 25% feedback and 40% mix adds depth and width without overwhelming the original sound."
+        }
+    ]
+}

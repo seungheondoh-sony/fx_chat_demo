@@ -1,0 +1,74 @@
+{
+    "id": "fdeb135a-749c-4cf0-bfbf-99a6b1b43c08",
+    "filename": "Meaxic_YouListen_RAW_07_02",
+    "instrument": "kick drum",
+    "genre": "Rock",
+    "fname": "Meaxic_YouListen",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': -16.0}}, {'name': 'limiter', 'params': {'threshold_db': -1.0, 'release_ms': 750.0}}, {'name': 'reverb', 'params': {'room_size': 0.7, 'damping': 0.15, 'width': 0.55, 'mix_ratio': 0.4}}, {'name': 'compressor', 'params': {'threshold_db': -20.0, 'ratio': 4.0, 'attack_ms': 110.0, 'release_ms': 800.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -10.0, 'low_cutoff_freq': 400.0, 'low_q_factor': 1.1, 'mid_gain_db': 6.0, 'mid_cutoff_freq': 5750.0, 'mid_q_factor': 4.6, 'high_gain_db': 18.0, 'high_cutoff_freq': 19000.0, 'high_q_factor': 0.6}}, {'name': 'delay', 'params': {'delay_seconds': 0.3, 'feedback': 0.25, 'mix_ratio': 0.7}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Rock kick drum, and I want to know the mixing style and the audio effect parameters used in it. Can you help me analyze it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The Rock kick drum mixing chain consists of Gain, Compressor, Equalizer, Reverb, Delay, and Limiter, in that order. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Gain: Adjust to a moderate level to prevent clipping without overloading the signal. Compressor: Set a relatively low threshold to catch dynamics, with a moderate ratio for control, and a slow attack and release to maintain punch and natural decay. Equalizer: Cut low-mid frequencies to reduce muddiness, boost mid-range for presence, and high frequencies for clarity. Reverb: Use a small to medium room size with low damping to add subtle depth, and a moderate dry/wet mix to avoid over-saturation. Delay: Set a short to medium delay time with low feedback for a clean echo effect, and a balanced mix ratio to complement the reverb. Limiter: Set a high threshold to catch only the loudest peaks with a moderate release to avoid pumping.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -16.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -1.0,
+                        "release_ms": 750.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.7,
+                        "damping": 0.15,
+                        "width": 0.55,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "ratio": 4.0,
+                        "attack_ms": 110.0,
+                        "release_ms": 800.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -10.0,
+                        "low_cutoff_freq": 400.0,
+                        "low_q_factor": 1.1,
+                        "mid_gain_db": 6.0,
+                        "mid_cutoff_freq": 5750.0,
+                        "mid_q_factor": 4.6,
+                        "high_gain_db": 18.0,
+                        "high_cutoff_freq": 19000.0,
+                        "high_q_factor": 0.6
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.3,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.7
+                    }
+                }
+            ],
+            "content": "The mixing style for the Rock kick drum uses a chain of audio effects: 1. Gain (reduces input by -16 dB to avoid clipping). 2. Compressor (controls dynamics with a -20 dB threshold, 4:1 ratio, and slow release). 3. Equalizer (cuts low mids at 400 Hz, boosts mids at 5.75 kHz, and high frequencies at 19 kHz). 4. Reverb (adds depth with a 0.7 room size and 40% mix ratio). 5. Delay (adds 0.3-second delay with 25% feedback and 70% mix ratio). 6. Limiter (prevents peaks above -1 dB with a 750 ms release)."
+        }
+    ]
+}

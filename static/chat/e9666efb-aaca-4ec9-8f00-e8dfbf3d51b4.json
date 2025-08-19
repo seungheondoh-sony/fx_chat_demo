@@ -1,0 +1,68 @@
+{
+    "id": "e9666efb-aaca-4ec9-8f00-e8dfbf3d51b4",
+    "filename": "EthanHein_GirlOnABridge_RAW_04_01",
+    "instrument": "string section",
+    "genre": "Electronic/Fusion",
+    "fname": "EthanHein_GirlOnABridge",
+    "fx_chain": "[{'name': 'panner', 'params': {'pan': -0.3}}, {'name': 'gain', 'params': {'gain_db': -6.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -20.0, 'low_cutoff_freq': 160.0, 'low_q_factor': 4.6, 'mid_gain_db': -18.0, 'mid_cutoff_freq': 4750.0, 'mid_q_factor': 2.1, 'high_gain_db': 8.0, 'high_cutoff_freq': 8000.0, 'high_q_factor': 2.6}}, {'name': 'limiter', 'params': {'threshold_db': -1.0, 'release_ms': 900.0}}, {'name': 'distortion', 'params': {'drive_db': 8.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.45, 'feedback': 0.25, 'mix_ratio': 0.6}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio that features an electronic/fusion string section. I would like to know the mixing style used and the audio effect parameters. Can you help me?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are: panner, gain, equalizer, distortion, delay, and limiter. Step 2. The FX parameter prediction plan involves using the panner to position the string section in the stereo field, the gain to set the overall level, the equalizer to shape the tonal balance, the distortion to add harmonic richness, the delay to create spatial depth, and the limiter to control the final output level.",
+            "tools": [
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.3
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -6.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -20.0,
+                        "low_cutoff_freq": 160.0,
+                        "low_q_factor": 4.6,
+                        "mid_gain_db": -18.0,
+                        "mid_cutoff_freq": 4750.0,
+                        "mid_q_factor": 2.1,
+                        "high_gain_db": 8.0,
+                        "high_cutoff_freq": 8000.0,
+                        "high_q_factor": 2.6
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -1.0,
+                        "release_ms": 900.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 8.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.45,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.6
+                    }
+                }
+            ],
+            "content": "The mixing style involves a panner to sit the strings slightly left, a gain reduction for balance, an equalizer to cut low muddiness, tame harsh mids, and boost airiness. Distortion adds subtle grit, while a delay creates a spaced-out effect. A limiter ensures consistent loudness."
+        }
+    ]
+}

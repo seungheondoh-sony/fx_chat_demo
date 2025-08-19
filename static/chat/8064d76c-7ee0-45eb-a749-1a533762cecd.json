@@ -1,0 +1,36 @@
+{
+    "id": "8064d76c-7ee0-45eb-a749-1a533762cecd",
+    "filename": "InvisibleFamiliars_DisturbingWildlife_RAW_03_03",
+    "instrument": "trumpet",
+    "genre": "Singer/Songwriter",
+    "fname": "InvisibleFamiliars_DisturbingWildlife",
+    "fx_chain": "[{'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.4, 'width': 0.35, 'mix_ratio': 0.1}}, {'name': 'stereo_widener', 'params': {'width': 1.1}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track with a Singer/Songwriter style trumpet sound. Can you help me understand the mixing style and suggest the audio effect parameters used in the track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. The reference audio effect chain for a Singer/Songwriter style trumpet includes reverb to add space and stereo_widener to enhance the stereo field. Step 2. The reverb should use a small to medium room size with moderate damping and a low dry/wet mix to maintain clarity. The stereo widener should be set to a slight enhancement of the stereo width without overprocessing.",
+            "tools": [
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.4,
+                        "width": 0.35,
+                        "mix_ratio": 0.1
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                }
+            ],
+            "content": "The mixing style for the trumpet sound uses a small room reverb to add a natural sense of space, with light damping to keep the high frequencies from getting too muddy. A stereo widener is then applied to slightly enhance the stereo image, making the sound more present and full in the mix."
+        }
+    ]
+}

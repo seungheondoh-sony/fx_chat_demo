@@ -1,0 +1,92 @@
+{
+    "id": "f87d5d18-6b36-4a47-a2e0-9e12fa29c976",
+    "filename": "InvisibleFamiliars_DisturbingWildlife_RAW_03_03",
+    "instrument": "trumpet",
+    "genre": "Singer/Songwriter",
+    "fname": "InvisibleFamiliars_DisturbingWildlife",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 1.4}}, {'name': 'delay', 'params': {'delay_seconds': 0.2, 'feedback': 0.25, 'mix_ratio': 0.9}}, {'name': 'reverb', 'params': {'room_size': 0.35, 'damping': 0.5, 'width': 0.4, 'mix_ratio': 0.7}}, {'name': 'compressor', 'params': {'threshold_db': -20.0, 'ratio': 1.5, 'attack_ms': 28.0, 'release_ms': 125.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -2.0, 'low_cutoff_freq': 70.0, 'low_q_factor': 2.5, 'mid_gain_db': 5.0, 'mid_cutoff_freq': 500.0, 'mid_q_factor': 2.0, 'high_gain_db': -6.0, 'high_cutoff_freq': 2000.0, 'high_q_factor': 2.0}}, {'name': 'gain', 'params': {'gain_db': 5.0}}, {'name': 'limiter', 'params': {'threshold_db': -3.0, 'release_ms': 275.0}}, {'name': 'panner', 'params': {'pan': -0.1}}, {'name': 'distortion', 'params': {'drive_db': 10.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Singer/Songwriter style trumpet sound, and I want to know the mixing style used. Can you tell me what effects and parameters were likely used to achieve that sound?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the typical mixing chain for a Singer/Songwriter style trumpet sound likely includes a gain stage for level setting, followed by a panner for stereo positioning, an equalizer for tonal shaping, a compressor for dynamic control, a distortion unit for subtle character, a reverb for spatial depth, a delay for added texture, a stereo widener for enhanced stereo imaging, and a limiter for final level control. Step 2. The FX parameter prediction plan will begin with a moderate gain boost to bring the trumpet to a suitable level. The panner will be set slightly to the left for stereo placement. The equalizer will likely cut low frequencies to reduce muddiness, boost mids for warmth, and cut highs to tame brightness. The compressor will have a low ratio and a threshold set to gently tame peaks. The distortion will be set to a low drive to add subtle harmonic content. The reverb will use a small room size with moderate damping and a dry/wet mix for natural ambience. The delay will have a short time with low feedback for a subtle echo effect. The stereo widener will be set to a moderate width to enhance stereo presence. Finally, the limiter will be set to a threshold just above the peak levels to prevent clipping and ensure a clean output.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.2,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.9
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.35,
+                        "damping": 0.5,
+                        "width": 0.4,
+                        "mix_ratio": 0.7
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "ratio": 1.5,
+                        "attack_ms": 28.0,
+                        "release_ms": 125.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -2.0,
+                        "low_cutoff_freq": 70.0,
+                        "low_q_factor": 2.5,
+                        "mid_gain_db": 5.0,
+                        "mid_cutoff_freq": 500.0,
+                        "mid_q_factor": 2.0,
+                        "high_gain_db": -6.0,
+                        "high_cutoff_freq": 2000.0,
+                        "high_q_factor": 2.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 5.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -3.0,
+                        "release_ms": 275.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.1
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 10.0
+                    }
+                }
+            ],
+            "content": "The mixing chain includes a stereo widener to enhance the trumpet's stereo presence, a delay for subtle spatial depth, and a small room reverb for a natural acoustic feel. A compressor smooths the dynamics, while the equalizer cuts low frequencies, boosts mids for warmth, and reduces high frequencies to prevent harshness. A slight gain boost and limiter ensure a polished, clean output. The trumpet is panned slightly left, with a subtle distortion for added character."
+        }
+    ]
+}

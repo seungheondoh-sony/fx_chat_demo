@@ -1,0 +1,48 @@
+{
+    "id": "8ef15d0d-631f-4df6-8f28-917aa486a4b7",
+    "filename": "TheDistricts_Vermont_RAW_03_03",
+    "instrument": "drum set",
+    "genre": "Rock",
+    "fname": "TheDistricts_Vermont",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 9.0}}, {'name': 'reverb', 'params': {'room_size': 0.45, 'damping': 0.35, 'width': 0.45, 'mix_ratio': 0.3}}, {'name': 'stereo_widener', 'params': {'width': 1.4}}, {'name': 'panner', 'params': {'pan': -0.2}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Rock drum set, and I want to know the mixing style and the audio effect parameters used. Can you help me understand it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain: Gain, Distortion, Reverb, Stereo Widener, Panner, and Limiter. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters: Use a slight gain boost to match the track's level, moderate distortion drive for added character, a reverb with a medium room size and damping for depth, a stereo widener to enhance the width, a panner to place the signal in the stereo field, and a limiter to prevent clipping and ensure consistent loudness.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 9.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.45,
+                        "damping": 0.35,
+                        "width": 0.45,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.2
+                    }
+                }
+            ],
+            "content": "The mixing style uses a distortion effect to add subtle grit with 9 dB of drive, followed by a reverb with a medium room size (0.45) and a 30% mix ratio for natural depth. A stereo widener increases the width to 1.4 for a broader sound, and a panner slightly shifts the signal to the left (-0.2) for spatial placement."
+        }
+    ]
+}

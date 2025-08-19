@@ -1,0 +1,78 @@
+{
+    "id": "63471804-cca5-44a8-a755-5aa37b827837",
+    "filename": "MatthewEntwistle_DontYouEver_RAW_07_01",
+    "instrument": "male singer",
+    "genre": "Jazz",
+    "fname": "MatthewEntwistle_DontYouEver",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 0.5}}, {'name': 'gain', 'params': {'gain_db': 12.0}}, {'name': 'limiter', 'params': {'threshold_db': -9.0, 'release_ms': 800.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -16.0, 'low_cutoff_freq': 320.0, 'low_q_factor': 1.1, 'mid_gain_db': -18.0, 'mid_cutoff_freq': 3250.0, 'mid_q_factor': 4.1, 'high_gain_db': 14.0, 'high_cutoff_freq': 4000.0, 'high_q_factor': 5.1}}, {'name': 'distortion', 'params': {'drive_db': 16.0}}, {'name': 'compressor', 'params': {'threshold_db': -40.0, 'ratio': 5.5, 'attack_ms': 135.0, 'release_ms': 700.0}}, {'name': 'reverb', 'params': {'room_size': 0.25, 'damping': 0.85, 'width': 0.4, 'mix_ratio': 0.7}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference Jazz male singer audio. Can you tell me the mixing style and the audio effect parameters used in it? I'm new to audio production and not sure what to look for."
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1: From the reference audio, the identified category and order of audio effects in the chain are: gain, equalizer, distortion, compressor, reverb, stereo_widener, and limiter. Step 2: For the FX parameter prediction plan, the general approach would be to start with a moderate gain boost to bring the vocal to a suitable level. The equalizer would be used to cut low frequencies for clarity, slightly reduce mids for a cleaner tone, and boost highs for presence. Distortion would add subtle saturation for warmth. Compression would tame dynamics with a medium ratio and fast attack. Reverb would add a small room ambience with a balanced dry/wet mix. The stereo widener would widen the stereo image slightly. Finally, a limiter would prevent clipping while preserving loudness.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.5
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 12.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -9.0,
+                        "release_ms": 800.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -16.0,
+                        "low_cutoff_freq": 320.0,
+                        "low_q_factor": 1.1,
+                        "mid_gain_db": -18.0,
+                        "mid_cutoff_freq": 3250.0,
+                        "mid_q_factor": 4.1,
+                        "high_gain_db": 14.0,
+                        "high_cutoff_freq": 4000.0,
+                        "high_q_factor": 5.1
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 16.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -40.0,
+                        "ratio": 5.5,
+                        "attack_ms": 135.0,
+                        "release_ms": 700.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.25,
+                        "damping": 0.85,
+                        "width": 0.4,
+                        "mix_ratio": 0.7
+                    }
+                }
+            ],
+            "content": "The mixing style uses a standard signal chain for a Jazz male singer. The order includes: gain, equalizer, distortion, compressor, reverb, stereo widener, and limiter. The low frequencies are reduced to avoid muddiness, midrange is slightly cut for clarity, and high frequencies are boosted for presence. Distortion adds subtle warmth, while compression controls dynamics. Reverb is used for a small room ambience. The stereo widener adds width without overdoing it, and a limiter ensures the audio doesn't clip."
+        }
+    ]
+}

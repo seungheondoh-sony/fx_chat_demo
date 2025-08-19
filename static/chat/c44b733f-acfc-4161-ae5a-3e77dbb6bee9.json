@@ -1,0 +1,47 @@
+{
+    "id": "c44b733f-acfc-4161-ae5a-3e77dbb6bee9",
+    "filename": "AimeeNorwich_Flying_RAW_01_05",
+    "instrument": "toms",
+    "genre": "World/Folk",
+    "fname": "AimeeNorwich_Flying",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 2.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 6.0, 'low_cutoff_freq': 110.0, 'low_q_factor': 3.0, 'mid_gain_db': 5.0, 'mid_cutoff_freq': 500.0, 'mid_q_factor': 2.0, 'high_gain_db': 6.0, 'high_cutoff_freq': 4500.0, 'high_q_factor': 2.0}}, {'name': 'gain', 'params': {'gain_db': 2.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with World/Folk toms, and I want to know the mixing style of it. Can you tell me what audio effects and parameters were used?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The audio processing likely follows a typical mixing order: first, a distortion plugin to add warmth and character, followed by an equalizer to shape the tonal balance, and finally a gain plugin to adjust the overall level. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For the distortion, use a moderate drive setting to add subtle saturation without overloading the signal. The equalizer should focus on boosting low frequencies to emphasize the body of the toms, mid frequencies to enhance punch, and high frequencies to add clarity and presence. The gain stage should be used to bring the overall level up to a suitable volume in the mix.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 2.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 6.0,
+                        "low_cutoff_freq": 110.0,
+                        "low_q_factor": 3.0,
+                        "mid_gain_db": 5.0,
+                        "mid_cutoff_freq": 500.0,
+                        "mid_q_factor": 2.0,
+                        "high_gain_db": 6.0,
+                        "high_cutoff_freq": 4500.0,
+                        "high_q_factor": 2.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 2.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the World/Folk toms involves a distortion effect with 2 dB of drive to add subtle grit, followed by an equalizer boosting low frequencies at 110 Hz (+6 dB), mid at 500 Hz (+5 dB), and high at 4500 Hz (+6 dB) to enhance presence and clarity. Finally, a gain stage increases the overall level by 2 dB."
+        }
+    ]
+}

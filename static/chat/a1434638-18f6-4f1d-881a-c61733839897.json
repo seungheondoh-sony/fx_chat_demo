@@ -1,0 +1,80 @@
+{
+    "id": "a1434638-18f6-4f1d-881a-c61733839897",
+    "filename": "TablaBreakbeatScience_Vger_RAW_09_02",
+    "instrument": "tabla",
+    "genre": "Electronic/Fusion",
+    "fname": "TablaBreakbeatScience_Vger",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.15, 'feedback': 0.01, 'mix_ratio': 0.5}}, {'name': 'equalizer', 'params': {'low_gain_db': 2.0, 'low_cutoff_freq': 180.0, 'low_q_factor': 3.6, 'mid_gain_db': -20.0, 'mid_cutoff_freq': 3750.0, 'mid_q_factor': 4.1, 'high_gain_db': -2.0, 'high_cutoff_freq': 7000.0, 'high_q_factor': 5.6}}, {'name': 'reverb', 'params': {'room_size': 0.25, 'damping': 0.7, 'width': 0.8, 'mix_ratio': 0.1}}, {'name': 'limiter', 'params': {'threshold_db': -15.0, 'release_ms': 700.0}}, {'name': 'panner', 'params': {'pan': -0.3}}, {'name': 'compressor', 'params': {'threshold_db': -20.0, 'ratio': 4.5, 'attack_ms': 15.0, 'release_ms': 850.0}}, {'name': 'stereo_widener', 'params': {'width': 0.1}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Electronic/Fusion tabla sounds. Can you help me identify the mixing style and provide the audio effect parameters used in the track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. The reference audio uses the following effect chain in order: compressor, equalizer, panner, stereo_widener, reverb, delay, limiter. Step 2. The compressor is used to manage dynamic range with a high ratio and moderate attack/release. The equalizer is used to boost lows and cut mids and highs for clarity. The panner places the sound slightly left in the stereo field, while the stereo widener subtly increases the stereo image. The reverb adds a small amount of space, the delay adds short echoes, and the limiter ensures the final output does not exceed a set threshold.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.15,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.5
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 2.0,
+                        "low_cutoff_freq": 180.0,
+                        "low_q_factor": 3.6,
+                        "mid_gain_db": -20.0,
+                        "mid_cutoff_freq": 3750.0,
+                        "mid_q_factor": 4.1,
+                        "high_gain_db": -2.0,
+                        "high_cutoff_freq": 7000.0,
+                        "high_q_factor": 5.6
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.25,
+                        "damping": 0.7,
+                        "width": 0.8,
+                        "mix_ratio": 0.1
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -15.0,
+                        "release_ms": 700.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.3
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "ratio": 4.5,
+                        "attack_ms": 15.0,
+                        "release_ms": 850.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.1
+                    }
+                }
+            ],
+            "content": "The mixing style for the Electronic/Fusion tabla sounds includes a compressor to control dynamics, followed by an equalizer to shape the frequency balance. A subtle reverb and delay are added for spatial depth. The signal is panned slightly left, widened slightly for stereo imaging, and finally limited to ensure consistent loudness."
+        }
+    ]
+}

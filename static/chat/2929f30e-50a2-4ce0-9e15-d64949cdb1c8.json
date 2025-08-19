@@ -1,0 +1,55 @@
+{
+    "id": "2929f30e-50a2-4ce0-9e15-d64949cdb1c8",
+    "filename": "PeterMatthewBauer_YouAlwaysLookForSomeoneLost_RAW_02_04",
+    "instrument": "toms",
+    "genre": "Singer/Songwriter",
+    "fname": "PeterMatthewBauer_YouAlwaysLookForSomeoneLost",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': -3.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 2.0, 'low_cutoff_freq': 110.0, 'low_q_factor': 2.5, 'mid_gain_db': 4.0, 'mid_cutoff_freq': 500.0, 'mid_q_factor': 1.5, 'high_gain_db': 1.0, 'high_cutoff_freq': 7500.0, 'high_q_factor': 2.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.15, 'feedback': 0.25, 'mix_ratio': 0.8}}, {'name': 'panner', 'params': {'pan': -0.4}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track with Singer/Songwriter-style toms, and I'd like to know the mixing style and effects used. Can you provide the audio effect parameters and explain them briefly?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the effects used in the chain for the toms are Gain, Equalizer, Delay, and Panner. Step 2. The parameter prediction plan starts with Gain to adjust the overall level, followed by Equalizer to shape the frequency response, then Delay to add depth, and Panner to place the toms in the stereo field.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -3.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 2.0,
+                        "low_cutoff_freq": 110.0,
+                        "low_q_factor": 2.5,
+                        "mid_gain_db": 4.0,
+                        "mid_cutoff_freq": 500.0,
+                        "mid_q_factor": 1.5,
+                        "high_gain_db": 1.0,
+                        "high_cutoff_freq": 7500.0,
+                        "high_q_factor": 2.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.15,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.8
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.4
+                    }
+                }
+            ],
+            "content": "The toms were processed with a gain reduction of -3 dB to lower the volume slightly. An equalizer boosts low frequencies at 110 Hz (2 dB) for warmth, mid frequencies at 500 Hz (4 dB) for body, and high frequencies at 7.5 kHz (1 dB) for clarity. A delay with 0.15 seconds delay time, 25% feedback, and 80% mix adds subtle spatial depth. Finally, the panner places the toms slightly to the left (-0.4 pan)."
+        }
+    ]
+}

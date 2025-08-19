@@ -1,0 +1,70 @@
+{
+    "id": "65e4d5c9-eebb-40fe-b12d-200ff0a54e80",
+    "filename": "EthanHein_GirlOnABridge_RAW_04_01",
+    "instrument": "string section",
+    "genre": "Electronic/Fusion",
+    "fname": "EthanHein_GirlOnABridge",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 8.0}}, {'name': 'gain', 'params': {'gain_db': 2.0}}, {'name': 'panner', 'params': {'pan': -0.3}}, {'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.5, 'width': 0.35, 'mix_ratio': 0.3}}, {'name': 'limiter', 'params': {'threshold_db': -3.0, 'release_ms': 75.0}}, {'name': 'compressor', 'params': {'threshold_db': -15.0, 'ratio': 3.0, 'attack_ms': 2.0, 'release_ms': 125.0}}, {'name': 'stereo_widener', 'params': {'width': 1.1}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Electronic/Fusion string section sounds. Can you tell me the mixing style and suggest the audio effect parameters used in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain: Distortion, Gain, Panner, Reverb, Compressor, Limiter, Stereo Widener. Step 2. Create an FX parameter prediction plan: Apply a moderate amount of distortion for warmth, a slight gain boost to raise the level, pan slightly left for stereo placement, use a short reverb with a small room size and low mix for subtle depth, use a compressor with a moderate threshold and ratio to control dynamics, apply a limiter with a ceiling just above 0dB to prevent clipping, and widen the stereo image slightly for a broader sound.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 8.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 2.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.3
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.5,
+                        "width": 0.35,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -3.0,
+                        "release_ms": 75.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -15.0,
+                        "ratio": 3.0,
+                        "attack_ms": 2.0,
+                        "release_ms": 125.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                }
+            ],
+            "content": "The mixing style for the Electronic/Fusion string section involves a chain of effects starting with a light distortion to add warmth, followed by a small gain boost. The sound is panned slightly left to create stereo space. A short reverb with a small room size adds depth without muddying the mix. A compressor controls dynamics with a moderate ratio and fast attack. A limiter ensures the track stays within safe levels. Finally, a stereo widener slightly increases the width for a more immersive sound."
+        }
+    ]
+}

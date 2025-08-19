@@ -1,0 +1,27 @@
+{
+    "id": "3d31f23a-36f9-4610-99a9-e71d6f1e129a",
+    "filename": "TrevorAndTheSoundwaves_AloneAndSad_RAW_03_04",
+    "instrument": "clean electric guitar",
+    "genre": "Rock",
+    "fname": "TrevorAndTheSoundwaves_AloneAndSad",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 1.4}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock clean electric guitar sounds. Can you help me determine the mixing style and suggest the audio effects and their parameters used in the track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The typical chain for a clean electric guitar in a rock mix is: gain, equalizer, compressor, delay, reverb, stereo_widener. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For gain, slightly increase the volume to sit well in the mix. For equalizer, boost the low-mid frequencies for warmth and cut any unnecessary low frequencies, while boosting the high frequencies for clarity. For compressor, set a moderate threshold and ratio to even out the dynamics, with fast attack and slower release. For delay, use a short delay time with moderate feedback and a low wet mix to add subtle depth. For reverb, use a small room size with low damping and a subtle mix ratio to add a hint of space without overwhelming the sound. Finally, apply a stereo_widener to enhance the stereo image for a more expansive sound.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                }
+            ],
+            "content": "For a clean electric guitar in a rock mix, a typical effect chain includes EQ to enhance clarity, compression for dynamic control, and a stereo widener to create a sense of space. In this case, a stereo widener with a width of 1.4 is applied to increase the stereo image, making the guitar sound more present and full in the mix."
+        }
+    ]
+}

@@ -1,0 +1,67 @@
+{
+    "id": "0c84305e-fd99-4111-b7d1-246584cb6566",
+    "filename": "BigTroubles_Phantom_RAW_06_01",
+    "instrument": "male singer",
+    "genre": "Rock",
+    "fname": "BigTroubles_Phantom",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 12.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -12.0, 'low_cutoff_freq': 200.0, 'low_q_factor': 0.6, 'mid_gain_db': -6.0, 'mid_cutoff_freq': 4250.0, 'mid_q_factor': 2.1, 'high_gain_db': 6.0, 'high_cutoff_freq': 8000.0, 'high_q_factor': 0.6}}, {'name': 'compressor', 'params': {'threshold_db': -40.0, 'ratio': 2.0, 'attack_ms': 185.0, 'release_ms': 400.0}}, {'name': 'reverb', 'params': {'room_size': 0.9, 'damping': 0.35, 'width': 0.7, 'mix_ratio': 0.2}}, {'name': 'delay', 'params': {'delay_seconds': 0.4, 'feedback': 0.25, 'mix_ratio': 0.5}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Rock male singer and I want to know the mixing style. Can you provide the audio effect parameters used in this track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The typical chain for a Rock male singer would start with gain to set the input level, followed by distortion for warmth, then equalizer to shape the tone, a compressor to control dynamics, reverb to add depth, delay for spatiality, and a limiter at the end to prevent clipping. Step 2. Create an FX parameter prediction plan. Gain should be adjusted to a suitable input level. Distortion should use a moderate drive to add warmth. The equalizer will likely cut low frequencies to reduce rumble, slightly reduce mids to avoid harshness, and boost highs for clarity. The compressor should have a low threshold and moderate ratio for dynamic control. Reverb will have a large room size and low mix for subtle depth. Delay will use a short time and moderate feedback for natural echoes. A limiter should be placed at the end with a high threshold to prevent peaks.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 12.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -12.0,
+                        "low_cutoff_freq": 200.0,
+                        "low_q_factor": 0.6,
+                        "mid_gain_db": -6.0,
+                        "mid_cutoff_freq": 4250.0,
+                        "mid_q_factor": 2.1,
+                        "high_gain_db": 6.0,
+                        "high_cutoff_freq": 8000.0,
+                        "high_q_factor": 0.6
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -40.0,
+                        "ratio": 2.0,
+                        "attack_ms": 185.0,
+                        "release_ms": 400.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.9,
+                        "damping": 0.35,
+                        "width": 0.7,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.4,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.5
+                    }
+                }
+            ],
+            "content": "The mixing style for the Rock male singer uses a distortion effect to add warmth with 12 dB of drive. An equalizer cuts low frequencies below 200 Hz (-12 dB), slightly reduces mids at 4.25 kHz (-6 dB), and boosts highs at 8 kHz (+6 dB). A compressor with a threshold of -40 dB and a 2:1 ratio smooths dynamics. Reverb adds depth with a medium room size and 20% mix. A short delay of 0.4 seconds with 25% feedback and 50% mix creates subtle spatiality."
+        }
+    ]
+}

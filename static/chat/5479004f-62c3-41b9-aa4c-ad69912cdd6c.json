@@ -1,0 +1,65 @@
+{
+    "id": "5479004f-62c3-41b9-aa4c-ad69912cdd6c",
+    "filename": "PatternIsMovement_SaveMe_RAW_08_02",
+    "instrument": "electronic organ",
+    "genre": "Electronic/Fusion",
+    "fname": "PatternIsMovement_SaveMe",
+    "fx_chain": "[{'name': 'panner', 'params': {'pan': 0.8}}, {'name': 'reverb', 'params': {'room_size': 0.55, 'damping': 0.6, 'width': 0.75, 'mix_ratio': 0.3}}, {'name': 'distortion', 'params': {'drive_db': 18.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.25, 'feedback': 0.25, 'mix_ratio': 0.9}}, {'name': 'compressor', 'params': {'threshold_db': -5.0, 'ratio': 1.0, 'attack_ms': 460.0, 'release_ms': 750.0}}, {'name': 'gain', 'params': {'gain_db': 4.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with electronic and fusion electronic organ sounds. Can you help me identify the mixing style and the audio effect parameters used in the track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the identified effect chain includes panning, reverb, distortion, delay, compression, and gain. The order suggests spatial placement (panner), depth (reverb), tonal shaping (distortion), rhythmic texture (delay), dynamic control (compressor), and level adjustment (gain). Step 2. The FX parameter prediction plan involves setting panning for stereo positioning, applying reverb with medium room size and low mix for depth, using light distortion for warmth, configuring delay with a short time and moderate feedback for rhythm, setting a compressor with a gentle threshold and slow attack/release for smooth dynamics, and finally a gain boost to raise the signal level.",
+            "tools": [
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.8
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.55,
+                        "damping": 0.6,
+                        "width": 0.75,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 18.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.25,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.9
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -5.0,
+                        "ratio": 1.0,
+                        "attack_ms": 460.0,
+                        "release_ms": 750.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 4.0
+                    }
+                }
+            ],
+            "content": "Based on the reference, the organ sound is processed with a panning of 80% to the right, followed by a subtle reverb with a medium room size and damping. A light distortion adds warmth, while a delay with moderate feedback creates a rhythmic echo. A gentle compressor evens out the dynamics, and a gain boost lifts the overall level."
+        }
+    ]
+}

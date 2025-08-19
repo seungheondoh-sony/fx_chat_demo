@@ -1,0 +1,59 @@
+{
+    "id": "15c0e159-d15a-42ec-8e66-2261bf6f9bd7",
+    "filename": "AimeeNorwich_Child_RAW_01_07",
+    "instrument": "toms",
+    "genre": "Singer/Songwriter",
+    "fname": "AimeeNorwich_Child",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -13.0, 'ratio': 1.0, 'attack_ms': 30.0, 'release_ms': 275.0}}, {'name': 'panner', 'params': {'pan': 0.0}}, {'name': 'reverb', 'params': {'room_size': 0.4, 'damping': 0.35, 'width': 0.35, 'mix_ratio': 0.3}}, {'name': 'equalizer', 'params': {'low_gain_db': -2.0, 'low_cutoff_freq': 80.0, 'low_q_factor': 2.0, 'mid_gain_db': 5.0, 'mid_cutoff_freq': 250.0, 'mid_q_factor': 2.0, 'high_gain_db': -5.0, 'high_cutoff_freq': 2000.0, 'high_q_factor': 0.5}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Singer/Songwriter toms sounds, and I want to understand the mixing style used. Can you provide the audio effect parameters similar to the reference audio?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The compressor is used first to control the dynamic range, followed by the panner to center the toms, the equalizer to shape the frequency content, and the reverb to add spatial depth. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The compressor should have a moderate threshold and a low ratio to maintain natural dynamics, a fast attack, and a medium release. The panner should be centered for toms. The equalizer should cut low frequencies slightly to reduce muddiness, boost mid frequencies for clarity, and cut high frequencies to reduce harshness. The reverb should have a small room size, moderate damping, a low mix ratio, and a moderate width to add subtle depth without overwhelming the mix.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -13.0,
+                        "ratio": 1.0,
+                        "attack_ms": 30.0,
+                        "release_ms": 275.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.4,
+                        "damping": 0.35,
+                        "width": 0.35,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -2.0,
+                        "low_cutoff_freq": 80.0,
+                        "low_q_factor": 2.0,
+                        "mid_gain_db": 5.0,
+                        "mid_cutoff_freq": 250.0,
+                        "mid_q_factor": 2.0,
+                        "high_gain_db": -5.0,
+                        "high_cutoff_freq": 2000.0,
+                        "high_q_factor": 0.5
+                    }
+                }
+            ],
+            "content": "The suggested plugin chain starts with a compressor to gently control dynamics, followed by a panner to center the toms, then an equalizer to shape the tonal balance, and finally a reverb to add subtle spatial depth."
+        }
+    ]
+}

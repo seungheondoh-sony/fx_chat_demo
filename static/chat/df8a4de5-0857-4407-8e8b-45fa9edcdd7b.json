@@ -1,0 +1,43 @@
+{
+    "id": "df8a4de5-0857-4407-8e8b-45fa9edcdd7b",
+    "filename": "TablaBreakbeatScience_RockSteady_RAW_01_01",
+    "instrument": "drum machine",
+    "genre": "Electronic/Fusion",
+    "fname": "TablaBreakbeatScience_RockSteady",
+    "fx_chain": "[{'name': 'limiter', 'params': {'threshold_db': -6.0, 'release_ms': 300.0}}, {'name': 'panner', 'params': {'pan': -0.1}}, {'name': 'reverb', 'params': {'room_size': 0.55, 'damping': 0.45, 'width': 0.55, 'mix_ratio': 0.9}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Electronic/Fusion drum machine sounds and I want to know the mixing style of the reference audio. Could you provide the audio effect parameters used in the mix?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are limiter, panner, and reverb. Step 2. The FX parameter prediction plan starts with a limiter to manage overall loudness with a moderate threshold and a medium release. A panner is used to position the sound slightly in the stereo field, and reverb is applied to add depth with a small to medium room size, moderate damping, and a dry/wet mix that keeps the original sound dominant.",
+            "tools": [
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -6.0,
+                        "release_ms": 300.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.1
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.55,
+                        "damping": 0.45,
+                        "width": 0.55,
+                        "mix_ratio": 0.9
+                    }
+                }
+            ],
+            "content": "The reference audio uses a limiter to control dynamic range with a threshold of -6 dB and a 300 ms release. A panner slightly shifts the sound to the left with a pan value of -0.1. Reverb adds depth with a small room size (0.55), moderate damping (0.45), and a 0.9 mix ratio for a subtle but present effect."
+        }
+    ]
+}

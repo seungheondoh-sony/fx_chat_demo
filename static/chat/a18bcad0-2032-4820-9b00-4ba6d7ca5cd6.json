@@ -1,0 +1,68 @@
+{
+    "id": "a18bcad0-2032-4820-9b00-4ba6d7ca5cd6",
+    "filename": "TheSoSoGlos_Emergency_RAW_02_01",
+    "instrument": "vocalists",
+    "genre": "Rock",
+    "fname": "TheSoSoGlos_Emergency",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 12.0}}, {'name': 'stereo_widener', 'params': {'width': 0.1}}, {'name': 'gain', 'params': {'gain_db': 14.0}}, {'name': 'panner', 'params': {'pan': 1.0}}, {'name': 'reverb', 'params': {'room_size': 0.65, 'damping': 0.8, 'width': 0.15, 'mix_ratio': 0.4}}, {'name': 'equalizer', 'params': {'low_gain_db': -4.0, 'low_cutoff_freq': 360.0, 'low_q_factor': 5.6, 'mid_gain_db': -6.0, 'mid_cutoff_freq': 1000.0, 'mid_q_factor': 1.1, 'high_gain_db': 10.0, 'high_cutoff_freq': 9000.0, 'high_q_factor': 2.6}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file of a Rock vocalist, and I want to know the mixing style used. Can you provide the audio effect parameters used in the mix?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The effects used are distortion, stereo_widener, gain, panner, reverb, and equalizer. The order suggests that the signal is first distorted, then widened, then gain is adjusted, panned, reverb is added, and finally equalization is applied.\\n\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The distortion should be set to a moderate drive level to add harmonic content. The stereo widener should be set to a subtle width to enhance the stereo image slightly. The gain should be adjusted to achieve a balanced level. The panner should be set to hard pan right for a specific stereo placement. The reverb should use a medium room size with moderate damping and a low stereo width for a natural sense of space. The equalizer should focus on reducing low and mid frequencies to clean up the mix and boosting high frequencies for clarity and presence.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 12.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.1
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 14.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 1.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.65,
+                        "damping": 0.8,
+                        "width": 0.15,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -4.0,
+                        "low_cutoff_freq": 360.0,
+                        "low_q_factor": 5.6,
+                        "mid_gain_db": -6.0,
+                        "mid_cutoff_freq": 1000.0,
+                        "mid_q_factor": 1.1,
+                        "high_gain_db": 10.0,
+                        "high_cutoff_freq": 9000.0,
+                        "high_q_factor": 2.6
+                    }
+                }
+            ],
+            "content": "The mixing style starts with a distortion plugin to add drive (12 dB), followed by a subtle stereo widener (10% width). A gain boost of 14 dB is applied, and the vocal is panned hard right (100% pan). Reverb adds a medium room size (65%) with a damping of 80% and 15% width, at 40% mix ratio. An equalizer cuts low frequencies at 360 Hz (-4 dB, Q 5.6), reduces mids at 1000 Hz (-6 dB, Q 1.1), and boosts highs at 9000 Hz (10 dB, Q 2.6)."
+        }
+    ]
+}

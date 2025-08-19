@@ -1,0 +1,35 @@
+{
+    "id": "df73f358-f280-46ff-a460-80d69721c592",
+    "filename": "TheDistricts_Vermont_RAW_03_03",
+    "instrument": "drum set",
+    "genre": "Rock",
+    "fname": "TheDistricts_Vermont",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': 3.0, 'low_cutoff_freq': 120.0, 'low_q_factor': 2.0, 'mid_gain_db': 3.0, 'mid_cutoff_freq': 250.0, 'mid_q_factor': 2.5, 'high_gain_db': -6.0, 'high_cutoff_freq': 7000.0, 'high_q_factor': 1.5}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with a Rock drum set. Can you tell me the mixing style of this audio and provide the audio effect parameters used?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. The reference audio is a Rock drum set, which typically requires an effect chain that includes gain for level control, equalization for tonal shaping, compression for dynamic control, distortion for warmth, reverb for depth, delay for spatial interest, and a limiter for final level management. Step 2. The FX parameter prediction plan begins with gain to set a suitable input level, followed by an equalizer to shape the drum's frequency response, a compressor to even out the dynamics, a distortion unit for subtle saturation, reverb for a natural room feel, delay for added space, and a limiter to ensure the final mix is loud and clean without clipping.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 3.0,
+                        "low_cutoff_freq": 120.0,
+                        "low_q_factor": 2.0,
+                        "mid_gain_db": 3.0,
+                        "mid_cutoff_freq": 250.0,
+                        "mid_q_factor": 2.5,
+                        "high_gain_db": -6.0,
+                        "high_cutoff_freq": 7000.0,
+                        "high_q_factor": 1.5
+                    }
+                }
+            ],
+            "content": "This is a simple equalizer chain designed for a Rock drum mix. It boosts low frequencies around 120Hz to enhance the kick drum, adds warmth with a mid-range boost at 250Hz, and reduces harsh high frequencies above 7000Hz for a balanced sound."
+        }
+    ]
+}

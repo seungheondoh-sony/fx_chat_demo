@@ -1,0 +1,47 @@
+{
+    "id": "bc1e697c-b5ad-4c3e-ab96-9d3758985279",
+    "filename": "EthanHein_GirlOnABridge_RAW_04_01",
+    "instrument": "string section",
+    "genre": "Electronic/Fusion",
+    "fname": "EthanHein_GirlOnABridge",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': -6.0, 'low_cutoff_freq': 160.0, 'low_q_factor': 5.6, 'mid_gain_db': -12.0, 'mid_cutoff_freq': 2250.0, 'mid_q_factor': 4.6, 'high_gain_db': -2.0, 'high_cutoff_freq': 18000.0, 'high_q_factor': 5.6}}, {'name': 'stereo_widener', 'params': {'width': 0.9}}, {'name': 'panner', 'params': {'pan': 1.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with an Electronic/Fusion string section. Can you tell me what audio effect parameters were used to achieve that sound?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are: Equalizer -> Stereo Widener -> Panner. Step 2. The FX parameter prediction plan would involve using the Equalizer to shape the frequency balance by reducing lows and mids for clarity, the Stereo Widener to enhance the spatial characteristics for a wider soundstage, and the Panner to position the sound in the stereo field, likely fully right for a specific placement in the mix.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -6.0,
+                        "low_cutoff_freq": 160.0,
+                        "low_q_factor": 5.6,
+                        "mid_gain_db": -12.0,
+                        "mid_cutoff_freq": 2250.0,
+                        "mid_q_factor": 4.6,
+                        "high_gain_db": -2.0,
+                        "high_cutoff_freq": 18000.0,
+                        "high_q_factor": 5.6
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.9
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 1.0
+                    }
+                }
+            ],
+            "content": "The reference audio likely uses an equalizer to reduce low and mid frequencies slightly for clarity, a stereo widener to enhance the spatial width, and a panner to place the sound fully on the right. This setup helps create a clean and spacious string section typical in Electronic/Fusion music."
+        }
+    ]
+}

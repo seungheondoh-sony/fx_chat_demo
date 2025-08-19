@@ -1,0 +1,50 @@
+{
+    "id": "e0871cc0-3c9a-4af4-93ef-39366891323f",
+    "filename": "TrevorAndTheSoundwaves_AloneAndSad_RAW_03_04",
+    "instrument": "clean electric guitar",
+    "genre": "Rock",
+    "fname": "TrevorAndTheSoundwaves_AloneAndSad",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -20.0, 'ratio': 6.0, 'attack_ms': 415.0, 'release_ms': 900.0}}, {'name': 'distortion', 'params': {'drive_db': 16.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -10.0, 'low_cutoff_freq': 100.0, 'low_q_factor': 1.1, 'mid_gain_db': 6.0, 'mid_cutoff_freq': 4750.0, 'mid_q_factor': 4.1, 'high_gain_db': 6.0, 'high_cutoff_freq': 8000.0, 'high_q_factor': 5.6}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a clean electric guitar in a rock track. Can you help me understand the mixing style by giving me the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1: From the reference audio, the category and order of audio effects in the chain are: compressor, distortion, and equalizer. Step 2: The FX parameter prediction plan involves adjusting the compressor's threshold and ratio for dynamic control, reducing low frequencies with the equalizer to enhance clarity, and adding harmonic content with distortion for a rock tone.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "ratio": 6.0,
+                        "attack_ms": 415.0,
+                        "release_ms": 900.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 16.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -10.0,
+                        "low_cutoff_freq": 100.0,
+                        "low_q_factor": 1.1,
+                        "mid_gain_db": 6.0,
+                        "mid_cutoff_freq": 4750.0,
+                        "mid_q_factor": 4.1,
+                        "high_gain_db": 6.0,
+                        "high_cutoff_freq": 8000.0,
+                        "high_q_factor": 5.6
+                    }
+                }
+            ],
+            "content": "The reference audio uses a compressor to control dynamics with a threshold of -20 dB and a 6:1 ratio. A distortion plugin adds subtle drive with 16 dB of gain. The equalizer cuts low frequencies below 100 Hz to reduce muddiness, boosts mid-range around 4.75 kHz for clarity, and enhances high frequencies above 8 kHz for brightness."
+        }
+    ]
+}

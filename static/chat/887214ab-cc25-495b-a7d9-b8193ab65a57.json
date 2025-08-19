@@ -1,0 +1,70 @@
+{
+    "id": "887214ab-cc25-495b-a7d9-b8193ab65a57",
+    "filename": "CatMartino_IPromise_RAW_10_04",
+    "instrument": "electronic organ",
+    "genre": "Electronic/Fusion",
+    "fname": "CatMartino_IPromise",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': -12.0, 'low_cutoff_freq': 260.0, 'low_q_factor': 1.1, 'mid_gain_db': -18.0, 'mid_cutoff_freq': 4750.0, 'mid_q_factor': 4.1, 'high_gain_db': 4.0, 'high_cutoff_freq': 9000.0, 'high_q_factor': 1.6}}, {'name': 'reverb', 'params': {'room_size': 0.35, 'damping': 0.6, 'width': 0.75, 'mix_ratio': 0.8}}, {'name': 'delay', 'params': {'delay_seconds': 0.1, 'feedback': 0.01, 'mix_ratio': 0.4}}, {'name': 'distortion', 'params': {'drive_db': 10.0}}, {'name': 'stereo_widener', 'params': {'width': 0.9}}, {'name': 'panner', 'params': {'pan': -0.7}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with Electronic/Fusion electronic organ sounds, and I want to know the mixing style used. Can you provide me with the audio effect parameters that might be used in the mix?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1: From the reference audio, identify the category and order of audio effects in the chain. The plugin chain includes an equalizer, reverb, delay, distortion, stereo widener, and panner. The order is: equalizer, distortion, reverb, delay, stereo widener, and panner. Step 2: Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The equalizer will cut low frequencies for clarity, slightly reduce mids for presence, and boost highs for brightness. Distortion will add subtle warmth and saturation. Reverb will add a sense of depth and space with a small room size and moderate damping. Delay will add a short, subtle echo with minimal feedback. The stereo widener will enhance the stereo image without overwidening. Finally, the panner will place the organ slightly to the left in the stereo field.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -12.0,
+                        "low_cutoff_freq": 260.0,
+                        "low_q_factor": 1.1,
+                        "mid_gain_db": -18.0,
+                        "mid_cutoff_freq": 4750.0,
+                        "mid_q_factor": 4.1,
+                        "high_gain_db": 4.0,
+                        "high_cutoff_freq": 9000.0,
+                        "high_q_factor": 1.6
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.35,
+                        "damping": 0.6,
+                        "width": 0.75,
+                        "mix_ratio": 0.8
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.1,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 10.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.9
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.7
+                    }
+                }
+            ],
+            "content": "The plugin chain for the mixing style of the Electronic/Fusion electronic organ reference audio includes: an equalizer to shape the low, mid, and high frequencies; reverb to add depth and space; delay for subtle time-based effects; distortion to add warmth; stereo widener to enhance the spatial image; and a panner to position the sound in the stereo field. The parameters are set to balance clarity, depth, and spatiality while preserving the character of the organ sounds."
+        }
+    ]
+}

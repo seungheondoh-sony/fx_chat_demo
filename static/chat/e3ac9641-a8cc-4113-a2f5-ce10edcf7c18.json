@@ -1,0 +1,63 @@
+{
+    "id": "e3ac9641-a8cc-4113-a2f5-ce10edcf7c18",
+    "filename": "TheKitchenettes_Alive_RAW_04_01",
+    "instrument": "violin",
+    "genre": "Pop",
+    "fname": "TheKitchenettes_Alive",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 0.8}}, {'name': 'reverb', 'params': {'room_size': 0.1, 'damping': 0.2, 'width': 0.3, 'mix_ratio': 0.8}}, {'name': 'delay', 'params': {'delay_seconds': 0.15, 'feedback': 0.01, 'mix_ratio': 0.2}}, {'name': 'limiter', 'params': {'threshold_db': -20.0, 'release_ms': 350.0}}, {'name': 'gain', 'params': {'gain_db': -4.0}}, {'name': 'panner', 'params': {'pan': -0.6}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference Pop violin track and want to know the mixing style and the audio effects used in it. Can you provide some example effect parameters and explain how they are applied?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1: From the reference Pop violin track, the identified audio effects in the chain are: gain, panner, stereo_widener, reverb, delay, and limiter. This sequence ensures proper level management, spatial positioning, stereo expansion, ambient space, rhythmic depth, and final dynamic control. Step 2: For the FX parameter prediction plan, start with a slight gain reduction for headroom, pan the violin to the left for stereo separation, widen the stereo image subtly, add a small room reverb with low mix to avoid muddiness, use a short delay with minimal feedback for depth, and apply a limiter to maintain consistent loudness without harsh distortion.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.8
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.1,
+                        "damping": 0.2,
+                        "width": 0.3,
+                        "mix_ratio": 0.8
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.15,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "release_ms": 350.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -4.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.6
+                    }
+                }
+            ],
+            "content": "The plugin chain begins with a gain stage to lower the input level slightly for better headroom. The signal is panned left to create spatial separation. A stereo widener increases the stereo image for a more expansive sound. Reverb adds subtle space with a small room and controlled mix. A short, low feedback delay creates a slight echo effect. Finally, a limiter prevents clipping while preserving dynamic range."
+        }
+    ]
+}

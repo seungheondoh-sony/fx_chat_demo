@@ -1,0 +1,84 @@
+{
+    "id": "20ddea1d-72d0-41c9-8868-bda21250edca",
+    "filename": "Snowmine_Curfews_RAW_08_01",
+    "instrument": "clean electric guitar",
+    "genre": "Pop",
+    "fname": "Snowmine_Curfews",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 2.0}}, {'name': 'limiter', 'params': {'threshold_db': -12.0, 'release_ms': 600.0}}, {'name': 'stereo_widener', 'params': {'width': 0.2}}, {'name': 'panner', 'params': {'pan': -1.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 10.0, 'low_cutoff_freq': 140.0, 'low_q_factor': 0.1, 'mid_gain_db': 6.0, 'mid_cutoff_freq': 1500.0, 'mid_q_factor': 0.6, 'high_gain_db': 12.0, 'high_cutoff_freq': 4000.0, 'high_q_factor': 4.1}}, {'name': 'gain', 'params': {'gain_db': 10.0}}, {'name': 'reverb', 'params': {'room_size': 0.1, 'damping': 0.9, 'width': 0.05, 'mix_ratio': 0.3}}, {'name': 'compressor', 'params': {'threshold_db': -20.0, 'ratio': 4.5, 'attack_ms': 420.0, 'release_ms': 450.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Pop clean electric guitar sounds. Can you tell me the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1: Based on the reference audio and the typical chain for a Pop clean electric guitar, the order of effects is likely: gain, distortion, compressor, equalizer, reverb, stereo_widener, panner, and limiter. Step 2: For the gain, increase the overall volume to set the signal at a suitable level. The distortion should be set to a low drive to maintain a clean tone. The compressor should reduce dynamic range with a moderate threshold and ratio, allowing the signal to be more consistent. The equalizer should boost lows, mids, and highs to shape the tone. Reverb should add a subtle sense of space with a small room size and low mix. The stereo widener should slightly enhance the stereo field. The panner should place the guitar in a specific position, such as left. Finally, the limiter should prevent clipping with a threshold set to allow some headroom.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 2.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -12.0,
+                        "release_ms": 600.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.2
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -1.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 10.0,
+                        "low_cutoff_freq": 140.0,
+                        "low_q_factor": 0.1,
+                        "mid_gain_db": 6.0,
+                        "mid_cutoff_freq": 1500.0,
+                        "mid_q_factor": 0.6,
+                        "high_gain_db": 12.0,
+                        "high_cutoff_freq": 4000.0,
+                        "high_q_factor": 4.1
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 10.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.1,
+                        "damping": 0.9,
+                        "width": 0.05,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "ratio": 4.5,
+                        "attack_ms": 420.0,
+                        "release_ms": 450.0
+                    }
+                }
+            ],
+            "content": "The reference audio uses a typical Pop clean electric guitar chain: distortion with low drive (2 dB), followed by compression (threshold -20 dB, ratio 4.5), equalization boosting lows (140 Hz, +10 dB), mids (1.5 kHz, +6 dB), and highs (4 kHz, +12 dB), stereo widening (0.2 width), panning left (-1.0), reverb with small room size (0.1), and a limiter (threshold -12 dB, 600 ms release). The signal is also boosted with +10 dB gain."
+        }
+    ]
+}

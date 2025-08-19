@@ -1,0 +1,62 @@
+{
+    "id": "dc6570b0-2316-43d4-9ec2-a6b8f6c295ef",
+    "filename": "DreamersOfTheGhetto_HeavyLove_RAW_04_02",
+    "instrument": "tambourine",
+    "genre": "Pop",
+    "fname": "DreamersOfTheGhetto_HeavyLove",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 0.2}}, {'name': 'limiter', 'params': {'threshold_db': -19.0, 'release_ms': 700.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.05, 'feedback': 0.01, 'mix_ratio': 0.2}}, {'name': 'equalizer', 'params': {'low_gain_db': -16.0, 'low_cutoff_freq': 80.0, 'low_q_factor': 0.1, 'mid_gain_db': 20.0, 'mid_cutoff_freq': 2250.0, 'mid_q_factor': 5.6, 'high_gain_db': 12.0, 'high_cutoff_freq': 15000.0, 'high_q_factor': 2.6}}, {'name': 'panner', 'params': {'pan': -0.2}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Pop tambourine sounds. Can you tell me the mixing style and the audio effect parameters used in it? I'm a beginner and don't know specific timbre styles."
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The effects appear to be in the following order: gain, equalizer, distortion, compressor, panner, stereo_widener, delay, reverb, limiter. This order ensures proper signal flow and processing.\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For gain, start with a neutral boost to set a consistent level. For equalizer, cut low frequencies and boost mid and high frequencies for clarity and presence. For distortion, apply a subtle drive to add warmth and character. For compressor, use a moderate threshold and ratio with fast attack and slow release to tame dynamics. For panner, set a slight pan to position the tambourine in the stereo field. For stereo_widener, increase width to enhance the stereo image. For delay, use short delay time with low feedback and mix for subtle depth. For reverb, add a small amount of space and decay. For limiter, set a ceiling just below 0 dB to prevent clipping and control output.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.2
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -19.0,
+                        "release_ms": 700.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.05,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -16.0,
+                        "low_cutoff_freq": 80.0,
+                        "low_q_factor": 0.1,
+                        "mid_gain_db": 20.0,
+                        "mid_cutoff_freq": 2250.0,
+                        "mid_q_factor": 5.6,
+                        "high_gain_db": 12.0,
+                        "high_cutoff_freq": 15000.0,
+                        "high_q_factor": 2.6
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.2
+                    }
+                }
+            ],
+            "content": "The mixing style for the Pop tambourine includes EQ to enhance clarity and brightness, a stereo widener to create a wide soundstage, a subtle delay for depth, a limiter for dynamic control, and a slight pan to the left. The EQ boosts mid and high frequencies for presence and cuts low frequencies to reduce muddiness."
+        }
+    ]
+}

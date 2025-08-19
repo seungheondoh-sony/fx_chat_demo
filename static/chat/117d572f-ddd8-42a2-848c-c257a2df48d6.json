@@ -1,0 +1,71 @@
+{
+    "id": "117d572f-ddd8-42a2-848c-c257a2df48d6",
+    "filename": "Creepoid_OldTree_RAW_10_03",
+    "instrument": "shaker",
+    "genre": "Rock",
+    "fname": "Creepoid_OldTree",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': 2.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.55, 'feedback': 0.25, 'mix_ratio': 0.5}}, {'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.5, 'width': 0.7, 'mix_ratio': 1.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 12.0, 'low_cutoff_freq': 240.0, 'low_q_factor': 3.1, 'mid_gain_db': 12.0, 'mid_cutoff_freq': 3500.0, 'mid_q_factor': 4.6, 'high_gain_db': -10.0, 'high_cutoff_freq': 16000.0, 'high_q_factor': 1.1}}, {'name': 'limiter', 'params': {'threshold_db': -4.0, 'release_ms': 300.0}}, {'name': 'stereo_widener', 'params': {'width': 0.4}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock shaker sounds, and I want to know the mixing style of it. Can you provide the audio effect parameters used in the reference audio?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the effect chain appears to be: gain, delay, reverb, equalizer, limiter, stereo widener. Step 2. The parameter prediction plan involves boosting the overall volume with a moderate gain, setting a moderate delay time with low feedback for subtle echoes, applying reverb with a small room size to add depth without overwhelming, boosting lows and mids while cutting highs for a warm and clear tone, using a limiter to control peak levels for loudness, and subtly widening the stereo image to enhance spatial presence.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 2.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.55,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.5
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.5,
+                        "width": 0.7,
+                        "mix_ratio": 1.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 12.0,
+                        "low_cutoff_freq": 240.0,
+                        "low_q_factor": 3.1,
+                        "mid_gain_db": 12.0,
+                        "mid_cutoff_freq": 3500.0,
+                        "mid_q_factor": 4.6,
+                        "high_gain_db": -10.0,
+                        "high_cutoff_freq": 16000.0,
+                        "high_q_factor": 1.1
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -4.0,
+                        "release_ms": 300.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.4
+                    }
+                }
+            ],
+            "content": "The Rock shaker sounds in the reference audio are processed with a gain boost of 2 dB to enhance level, followed by a delay with 0.55 seconds delay time and 25% feedback. A reverb with small room size and 100% mix ratio adds depth. An equalizer boosts low and mid frequencies while slightly cutting highs for clarity. A limiter with a threshold of -4 dB ensures loudness, and a stereo widener with 40% width enhances the stereo image."
+        }
+    ]
+}

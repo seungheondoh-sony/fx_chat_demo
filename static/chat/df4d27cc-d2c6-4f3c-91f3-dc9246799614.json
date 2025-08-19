@@ -1,0 +1,30 @@
+{
+    "id": "df4d27cc-d2c6-4f3c-91f3-dc9246799614",
+    "filename": "PortStWillow_StayEven_RAW_03_06",
+    "instrument": "kick drum",
+    "genre": "Singer/Songwriter",
+    "fname": "PortStWillow_StayEven",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -20.0, 'ratio': 3.0, 'attack_ms': 250.0, 'release_ms': 300.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Singer/Songwriter kick drum sounds and I want to understand the mixing style. Can you help me find the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The likely effect chain for a Singer/Songwriter kick drum includes: Gain for initial level adjustment, Compression for dynamic control, Distortion for added character, EQ for tonal shaping, Reverb for depth, and Limiter for final level control.\\n\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Gain should be used to set an optimal input level, Compression should have a moderate threshold and ratio to control dynamics, Distortion can be applied subtly with a low drive setting, EQ should enhance or cut specific frequencies for clarity, Reverb should add a sense of space with a small room size and low mix, and Limiter should be used to prevent clipping with a moderate threshold and release time.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "ratio": 3.0,
+                        "attack_ms": 250.0,
+                        "release_ms": 300.0
+                    }
+                }
+            ],
+            "content": "A compressor is commonly used in mixing kick drums to control dynamics. The suggested settings include a threshold of -20 dB, a ratio of 3:1, an attack time of 250 ms, and a release time of 300 ms. This setup helps shape the kick's presence while maintaining its natural punch."
+        }
+    ]
+}

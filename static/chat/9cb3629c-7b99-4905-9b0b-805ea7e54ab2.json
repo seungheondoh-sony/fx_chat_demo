@@ -1,0 +1,92 @@
+{
+    "id": "9cb3629c-7b99-4905-9b0b-805ea7e54ab2",
+    "filename": "PortStWillow_StayEven_RAW_03_06",
+    "instrument": "kick drum",
+    "genre": "Singer/Songwriter",
+    "fname": "PortStWillow_StayEven",
+    "fx_chain": "[{'name': 'limiter', 'params': {'threshold_db': -2.0, 'release_ms': 225.0}}, {'name': 'compressor', 'params': {'threshold_db': -19.0, 'ratio': 3.0, 'attack_ms': 29.0, 'release_ms': 225.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -6.0, 'low_cutoff_freq': 120.0, 'low_q_factor': 3.0, 'mid_gain_db': 3.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 1.0, 'high_gain_db': -3.0, 'high_cutoff_freq': 5500.0, 'high_q_factor': 1.0}}, {'name': 'reverb', 'params': {'room_size': 0.5, 'damping': 0.3, 'width': 0.5, 'mix_ratio': 1.0}}, {'name': 'stereo_widener', 'params': {'width': 1.1}}, {'name': 'delay', 'params': {'delay_seconds': 0.15, 'feedback': 0.25, 'mix_ratio': 0.7}}, {'name': 'panner', 'params': {'pan': -0.6}}, {'name': 'gain', 'params': {'gain_db': 5.0}}, {'name': 'distortion', 'params': {'drive_db': 10.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Singer/Songwriter track with kick drum sounds. Can you tell me the mixing style of this track and suggest the audio effect parameters used?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The typical chain for a Singer/Songwriter kick drum includes gain to set the input level, EQ to sculpt the tone, compression for dynamic control, distortion for subtle warmth, reverb and delay for space, stereo widening for imaging, panning for placement, and a limiter for final level control.\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The gain should increase the input slightly, the EQ should cut lows for clarity, boost mids for presence, and cut highs for smoothness. The compressor should have a low threshold and moderate ratio with fast attack and medium release for tight dynamics. The distortion should apply gentle saturation. The reverb should add a small room feel with moderate mix, the delay should create short echoes with low feedback, the stereo widener should enhance width slightly, the panner should place the kick off-center, and the limiter should prevent clipping with a moderate release time.",
+            "tools": [
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -2.0,
+                        "release_ms": 225.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -19.0,
+                        "ratio": 3.0,
+                        "attack_ms": 29.0,
+                        "release_ms": 225.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -6.0,
+                        "low_cutoff_freq": 120.0,
+                        "low_q_factor": 3.0,
+                        "mid_gain_db": 3.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 1.0,
+                        "high_gain_db": -3.0,
+                        "high_cutoff_freq": 5500.0,
+                        "high_q_factor": 1.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.5,
+                        "damping": 0.3,
+                        "width": 0.5,
+                        "mix_ratio": 1.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.15,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.7
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.6
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 5.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 10.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the Singer/Songwriter kick drum includes a clean and balanced sound with subtle warmth and spatial depth. The signal chain starts with a gain boost, followed by EQ to shape the tone, compression for dynamic control, and light distortion for character. Reverb and delay add subtle spatial effects, while stereo widening and panning enhance the stereo image. Finally, a limiter ensures the track remains within the desired loudness range."
+        }
+    ]
+}

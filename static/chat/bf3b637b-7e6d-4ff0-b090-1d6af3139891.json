@@ -1,0 +1,27 @@
+{
+    "id": "bf3b637b-7e6d-4ff0-b090-1d6af3139891",
+    "filename": "TrevorAndTheSoundwaves_AloneAndSad_RAW_03_04",
+    "instrument": "clean electric guitar",
+    "genre": "Rock",
+    "fname": "TrevorAndTheSoundwaves_AloneAndSad",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 1.2}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track with Rock clean electric guitar sounds. Can you help me identify the mixing style and the audio effects used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. Clean electric guitar in rock mixing typically follows a chain order of gain adjustment, equalization (EQ) to carve out the tone, compression for dynamic control, reverb or delay for spatial depth, and a limiter or stereo widener for final polish.\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Gain should be set to balance the signal level. EQ should boost or cut frequencies to enhance clarity and presence. Compression should tame peaks and add sustain. Reverb should add subtle space, and delay can add depth. A stereo widener can enhance the stereo image, and a limiter can ensure the track doesn't clip.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                }
+            ],
+            "content": "For clean electric guitar in rock mixing, common effects include a stereo widener to enhance the spatial width. A typical chain starts with EQ to shape the tone, followed by compression for dynamic control, and then a stereo widener with a width of around 1.2 to add space without phase issues."
+        }
+    ]
+}

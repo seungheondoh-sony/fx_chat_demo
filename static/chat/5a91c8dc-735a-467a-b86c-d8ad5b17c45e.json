@@ -1,0 +1,92 @@
+{
+    "id": "5a91c8dc-735a-467a-b86c-d8ad5b17c45e",
+    "filename": "FilthyBird_IdLikeToKnow_RAW_07_01",
+    "instrument": "distorted electric guitar",
+    "genre": "Rock",
+    "fname": "FilthyBird_IdLikeToKnow",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': 6.0, 'low_cutoff_freq': 20.0, 'low_q_factor': 0.6, 'mid_gain_db': -16.0, 'mid_cutoff_freq': 4250.0, 'mid_q_factor': 0.6, 'high_gain_db': 16.0, 'high_cutoff_freq': 7000.0, 'high_q_factor': 3.6}}, {'name': 'compressor', 'params': {'threshold_db': -10.0, 'ratio': 4.5, 'attack_ms': 105.0, 'release_ms': 950.0}}, {'name': 'distortion', 'params': {'drive_db': 20.0}}, {'name': 'gain', 'params': {'gain_db': 6.0}}, {'name': 'stereo_widener', 'params': {'width': 0.7}}, {'name': 'delay', 'params': {'delay_seconds': 0.65, 'feedback': 0.25, 'mix_ratio': 0.3}}, {'name': 'panner', 'params': {'pan': -0.2}}, {'name': 'reverb', 'params': {'room_size': 0.4, 'damping': 0.25, 'width': 0.75, 'mix_ratio': 0.8}}, {'name': 'limiter', 'params': {'threshold_db': -18.0, 'release_ms': 50.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with Rock distorted electric guitar sounds. Can you help me determine the mixing style by providing the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. Based on the reference audio, the effects are ordered as: gain to adjust initial volume, equalizer to shape the tone, distortion to add saturation, compressor to manage dynamics, panner for stereo placement, stereo_widener to enhance the stereo image, delay for rhythmic echoes, reverb for depth, and limiter for final level control. Step 2. The parameter prediction plan will aim to boost low frequencies for body, cut mids for clarity, add distortion for grit, apply moderate compression for dynamic control, set panning for stereo balance, widen the stereo field, add subtle delay and reverb for depth, and use a limiter to control peak levels.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 6.0,
+                        "low_cutoff_freq": 20.0,
+                        "low_q_factor": 0.6,
+                        "mid_gain_db": -16.0,
+                        "mid_cutoff_freq": 4250.0,
+                        "mid_q_factor": 0.6,
+                        "high_gain_db": 16.0,
+                        "high_cutoff_freq": 7000.0,
+                        "high_q_factor": 3.6
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "ratio": 4.5,
+                        "attack_ms": 105.0,
+                        "release_ms": 950.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 20.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 6.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.7
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.65,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.2
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.4,
+                        "damping": 0.25,
+                        "width": 0.75,
+                        "mix_ratio": 0.8
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -18.0,
+                        "release_ms": 50.0
+                    }
+                }
+            ],
+            "content": "The mixing style includes boosting low frequencies for body, cutting mid-range to reduce harshness, and increasing high frequencies for clarity. Distortion adds grit, while compression controls dynamics. Stereo widening and delay enhance spatial depth. Reverb adds subtle space, and a limiter ensures the track stays within loudness limits."
+        }
+    ]
+}

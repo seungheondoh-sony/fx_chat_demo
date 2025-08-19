@@ -1,0 +1,51 @@
+{
+    "id": "2af134b9-f7f5-47dd-8ced-3e05cf4e86ba",
+    "filename": "MatthewEntwistle_DontYouEver_RAW_07_01",
+    "instrument": "male singer",
+    "genre": "Jazz",
+    "fname": "MatthewEntwistle_DontYouEver",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 0.1}}, {'name': 'gain', 'params': {'gain_db': -8.0}}, {'name': 'distortion', 'params': {'drive_db': 10.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.45, 'feedback': 0.01, 'mix_ratio': 0.3}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": [
+                "I have a reference audio of a Jazz male singer, and I want to understand the mixing style. Could you provide the audio effect parameters that might be used for such a track?"
+            ]
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio of a Jazz male singer, identify the likely category and order of audio effects in the chain. Based on typical Jazz vocal mixing styles, the chain likely includes a gain stage for level adjustment, an equalizer for tonal shaping, a compressor for dynamic control, a distortion for warmth, a reverb for ambient depth, a delay for spatial character, a limiter for final level control, and a panner or stereo widener for spatial placement. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The gain should be set to a modest reduction to prevent clipping; the equalizer should gently boost or cut specific frequency ranges to enhance vocal clarity and warmth; the compressor should use a moderate threshold and ratio with fast attack and slow release to smooth dynamics; the distortion should apply a small amount of drive to add harmonic richness; the reverb should use a medium room size and damping for a natural ambience; the delay should use a short time and low feedback for subtle echoes; the limiter should be set to a ceiling just above the peak to ensure a clean final output; and the panner or stereo widener should be used subtly to keep the vocal centered or slightly wide.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.1
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -8.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 10.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.45,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.3
+                    }
+                }
+            ],
+            "content": [
+                "The suggested plugin chain includes a stereo widener for subtle spatial enhancement, a gain stage to reduce overall volume, a distortion plugin for slight warmth, and a short delay to add depth. This setup is typical for a Jazz vocal mix, aiming for a clean and warm sound with subtle effects."
+            ]
+        }
+    ]
+}

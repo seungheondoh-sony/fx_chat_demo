@@ -1,0 +1,46 @@
+{
+    "id": "15d1a0cd-015b-41ba-bae3-a19ccbf7cd6e",
+    "filename": "FilthyBird_IdLikeToKnow_RAW_07_01",
+    "instrument": "distorted electric guitar",
+    "genre": "Rock",
+    "fname": "FilthyBird_IdLikeToKnow",
+    "fx_chain": "[{'name': 'limiter', 'params': {'threshold_db': -14.0, 'release_ms': 700.0}}, {'name': 'stereo_widener', 'params': {'width': 1.4}}, {'name': 'panner', 'params': {'pan': -0.1}}, {'name': 'gain', 'params': {'gain_db': -8.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock distorted electric guitar sounds. I would like to know the mixing style of this audio and the audio effect parameters used."
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain is likely: gain -> distortion -> equalizer -> compressor -> delay -> reverb -> stereo_widener -> panner -> limiter. This order is based on typical rock guitar mixing practices, where gain and distortion are applied early for tone shaping, followed by EQ, compression, and time-based effects like delay and reverb, before spatial and final level control. Step 2. The FX parameter prediction plan is as follows: 1. Gain: Reduce input to avoid clipping. 2. Distortion: Apply moderate to high drive for a saturated rock tone. 3. Equalizer: Scoop mids to reduce harshness, boost low-mids for warmth, and slightly roll off highs for clarity. 4. Compressor: Set a medium threshold and ratio to tame dynamics, with fast attack and slow release for natural sustain. 5. Delay: Use a short to medium delay time with moderate feedback and a balanced mix ratio for rhythm and space. 6. Reverb: Apply a small to medium room size with low damping and a subtle mix ratio to add depth without overwhelming the signal. 7. Stereo Widener: Increase width slightly to enhance the stereo field. 8. Panner: Set a central or slightly off-center position for stereo balance. 9. Limiter: Set a high threshold to gently control peaks with a medium release for smooth dynamics.",
+            "tools": [
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -14.0,
+                        "release_ms": 700.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.1
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -8.0
+                    }
+                }
+            ],
+            "content": "The mixing style uses a standard post-processing chain: first a gain reduction of -8 dB to balance levels, followed by a stereo widener to enhance the spatial width. The sound is slightly panned to the left for stereo placement, and a limiter is applied to control peaks with a threshold of -14 dB and a 700 ms release."
+        }
+    ]
+}

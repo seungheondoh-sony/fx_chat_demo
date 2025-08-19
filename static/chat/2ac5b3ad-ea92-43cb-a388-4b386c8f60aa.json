@@ -1,0 +1,48 @@
+{
+    "id": "2ac5b3ad-ea92-43cb-a388-4b386c8f60aa",
+    "filename": "AimeeNorwich_Flying_RAW_01_05",
+    "instrument": "toms",
+    "genre": "World/Folk",
+    "fname": "AimeeNorwich_Flying",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 18.0}}, {'name': 'stereo_widener', 'params': {'width': 0.1}}, {'name': 'reverb', 'params': {'room_size': 0.7, 'damping': 0.5, 'width': 0.9, 'mix_ratio': 0.4}}, {'name': 'panner', 'params': {'pan': 0.8}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with World/Folk toms. Can you help me understand the mixing style and the audio effect parameters used?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The previous tool response suggests the following order: distortion, stereo_widener, reverb, panner. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For distortion, use a moderate drive to add warmth without harshness. For stereo_widener, use a subtle width setting to enhance spatial presence without overwidening. For reverb, use a medium room size with moderate damping and a balanced dry/wet mix to add depth. For panner, set a rightward position to place the toms in a stereo mix.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 18.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.1
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.7,
+                        "damping": 0.5,
+                        "width": 0.9,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.8
+                    }
+                }
+            ],
+            "content": "The mixing style adds subtle distortion for warmth, a mild stereo widening effect, reverb to add depth with a medium room size, and a panned position to the right. This setup enhances the natural timbre of the World/Folk toms while keeping them spatially present."
+        }
+    ]
+}

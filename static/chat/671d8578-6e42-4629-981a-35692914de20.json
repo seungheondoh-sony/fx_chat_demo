@@ -1,0 +1,60 @@
+{
+    "id": "671d8578-6e42-4629-981a-35692914de20",
+    "filename": "Snowmine_Curfews_RAW_08_01",
+    "instrument": "clean electric guitar",
+    "genre": "Pop",
+    "fname": "Snowmine_Curfews",
+    "fx_chain": "[{'name': 'limiter', 'params': {'threshold_db': -16.0, 'release_ms': 400.0}}, {'name': 'distortion', 'params': {'drive_db': 6.0}}, {'name': 'panner', 'params': {'pan': -0.1}}, {'name': 'equalizer', 'params': {'low_gain_db': -2.0, 'low_cutoff_freq': 400.0, 'low_q_factor': 4.1, 'mid_gain_db': 12.0, 'mid_cutoff_freq': 1000.0, 'mid_q_factor': 2.1, 'high_gain_db': 12.0, 'high_cutoff_freq': 17000.0, 'high_q_factor': 1.6}}, {'name': 'gain', 'params': {'gain_db': 14.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with Pop clean electric guitar sounds. I want to know the mixing style and audio effect parameters used in the reference. Can you help me analyze it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are: gain, equalizer, distortion, panner, limiter. Step 2. The FX parameter prediction plan will focus on boosting the initial level with gain, sculpting the tone with EQ (cutting lows, boosting mids and highs), adding subtle saturation with distortion, positioning in the stereo field with panning, and controlling peak levels with a limiter.",
+            "tools": [
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -16.0,
+                        "release_ms": 400.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 6.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.1
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -2.0,
+                        "low_cutoff_freq": 400.0,
+                        "low_q_factor": 4.1,
+                        "mid_gain_db": 12.0,
+                        "mid_cutoff_freq": 1000.0,
+                        "mid_q_factor": 2.1,
+                        "high_gain_db": 12.0,
+                        "high_cutoff_freq": 17000.0,
+                        "high_q_factor": 1.6
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 14.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the Pop clean electric guitar is designed to enhance clarity and presence. The signal is first boosted by a gain stage of 14 dB to increase overall level. An equalizer then cuts low frequencies below 400 Hz slightly to reduce muddiness, boosts midrange around 1 kHz for warmth, and enhances high frequencies near 17 kHz for brightness. A light distortion adds subtle harmonic content, while a panner slightly shifts the signal left to create stereo width. Finally, a limiter prevents clipping with a -16 dB threshold and a 400 ms release time."
+        }
+    ]
+}

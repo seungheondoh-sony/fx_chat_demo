@@ -1,0 +1,38 @@
+{
+    "id": "fa946335-1769-4f7b-8fab-d9720b007008",
+    "filename": "AimeeNorwich_Child_RAW_01_07",
+    "instrument": "toms",
+    "genre": "Singer/Songwriter",
+    "fname": "AimeeNorwich_Child",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.1, 'feedback': 0.01, 'mix_ratio': 0.6}}, {'name': 'compressor', 'params': {'threshold_db': -20.0, 'ratio': 1.0, 'attack_ms': 10.0, 'release_ms': 75.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Singer/Songwriter toms. Can you tell me the mixing style used in it, like the audio effect parameters?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The audio effects likely follow a standard mixing order: gain to set the input level, equalizer to shape the tonal balance, panner to position the toms in the stereo field, distortion for subtle saturation, compressor to control dynamics, reverb to add spatial depth, delay to enhance spatial character, stereo widener for stereo expansion, and limiter for final output level control. Step 2. Create an FX parameter prediction plan. Gain should be adjusted to ensure a clean and loud input signal. Equalizer parameters should target low frequencies for warmth, mid frequencies for presence, and high frequencies for clarity. Panner settings should center the toms or adjust to fit the stereo image. Distortion should use low drive for subtle harmonic enhancement. Compressor settings should focus on a moderate threshold and ratio to tame peaks without squashing dynamics. Reverb should use a small to medium room size, low damping, and a balanced mix ratio. Delay should have a short to medium delay time, low feedback, and a mix ratio to blend with the dry signal. Stereo widener should slightly widen the image without over-processing. Limiter should be set with a threshold just below 0 dBFS and a medium release time to prevent distortion.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.1,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.6
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "ratio": 1.0,
+                        "attack_ms": 10.0,
+                        "release_ms": 75.0
+                    }
+                }
+            ],
+            "content": "The mixing style uses a delay with a short delay time (0.1 seconds), low feedback (0.01), and a 60% mix ratio to create subtle spatial depth. A light compressor with a threshold of -20 dB, a 1:1 ratio, 10 ms attack, and 75 ms release is used to maintain dynamic consistency without heavy compression."
+        }
+    ]
+}

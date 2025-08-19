@@ -1,0 +1,56 @@
+{
+    "id": "dc492b60-9273-4e55-9725-3648200bf767",
+    "filename": "HopAlong_SisterCities_RAW_04_11",
+    "instrument": "toms",
+    "genre": "Rock",
+    "fname": "HopAlong_SisterCities",
+    "fx_chain": "[{'name': 'reverb', 'params': {'room_size': 0.5, 'damping': 0.45, 'width': 0.9, 'mix_ratio': 0.5}}, {'name': 'panner', 'params': {'pan': 0.1}}, {'name': 'equalizer', 'params': {'low_gain_db': 4.0, 'low_cutoff_freq': 360.0, 'low_q_factor': 4.1, 'mid_gain_db': -10.0, 'mid_cutoff_freq': 2750.0, 'mid_q_factor': 4.6, 'high_gain_db': 8.0, 'high_cutoff_freq': 12000.0, 'high_q_factor': 4.1}}, {'name': 'distortion', 'params': {'drive_db': 8.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track with Rock toms, and I want to understand the mixing style used. Can you provide the audio effect parameters that might be used in this track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The chain includes an equalizer for tonal shaping, followed by a distortion for warmth, a panner for stereo placement, and a reverb for space and depth.\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The equalizer should boost low and high frequencies while cutting mid-range to shape the toms' body and clarity. The distortion should add mild saturation to enhance harmonics. The panner should slightly shift the sound for stereo positioning. The reverb should add a moderate sense of space and depth without overwhelming the track.",
+            "tools": [
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.5,
+                        "damping": 0.45,
+                        "width": 0.9,
+                        "mix_ratio": 0.5
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.1
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 4.0,
+                        "low_cutoff_freq": 360.0,
+                        "low_q_factor": 4.1,
+                        "mid_gain_db": -10.0,
+                        "mid_cutoff_freq": 2750.0,
+                        "mid_q_factor": 4.6,
+                        "high_gain_db": 8.0,
+                        "high_cutoff_freq": 12000.0,
+                        "high_q_factor": 4.1
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 8.0
+                    }
+                }
+            ],
+            "content": "The plugin chain includes an equalizer for tonal shaping, followed by a distortion to add warmth, then a panner for stereo placement, and finally a reverb for space and depth. The equalizer boosts low and high frequencies while cutting mid-range. The distortion adds mild saturation, the panner slightly shifts the sound to the right, and the reverb creates a moderate room-like ambience."
+        }
+    ]
+}

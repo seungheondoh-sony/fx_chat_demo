@@ -1,0 +1,84 @@
+{
+    "id": "3ceaaa12-96a0-4a5c-8bc9-673d48ed0210",
+    "filename": "FilthyBird_IdLikeToKnow_RAW_07_01",
+    "instrument": "distorted electric guitar",
+    "genre": "Rock",
+    "fname": "FilthyBird_IdLikeToKnow",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -5.0, 'ratio': 1.0, 'attack_ms': 335.0, 'release_ms': 250.0}}, {'name': 'reverb', 'params': {'room_size': 0.6, 'damping': 0.3, 'width': 0.05, 'mix_ratio': 0.6}}, {'name': 'gain', 'params': {'gain_db': -8.0}}, {'name': 'distortion', 'params': {'drive_db': 10.0}}, {'name': 'stereo_widener', 'params': {'width': 0.9}}, {'name': 'equalizer', 'params': {'low_gain_db': 8.0, 'low_cutoff_freq': 60.0, 'low_q_factor': 3.6, 'mid_gain_db': 16.0, 'mid_cutoff_freq': 2750.0, 'mid_q_factor': 0.1, 'high_gain_db': 10.0, 'high_cutoff_freq': 8000.0, 'high_q_factor': 2.1}}, {'name': 'limiter', 'params': {'threshold_db': -13.0, 'release_ms': 950.0}}, {'name': 'panner', 'params': {'pan': -0.4}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Rock song with distorted electric guitar sounds. Can you help me identify the mixing style and suggest the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The typical chain for a distorted electric guitar in a rock mix is: gain, equalizer, distortion, compressor, panner, reverb, stereo widener, and limiter. This order ensures that the signal is level-matched, EQ\u2019d, saturated, dynamically controlled, positioned in stereo, spatially enhanced, and finally limited for consistent output.\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For the gain, set a moderate reduction to prevent clipping. The equalizer should boost low and mid frequencies for warmth and body, and high frequencies for clarity. The distortion should have a moderate drive to add grit without overwhelming the tone. The compressor should have a moderate threshold and fast attack for dynamic control. The panner should be set to a leftward position for stereo spread. The reverb should have a medium room size and low mix for subtle depth. The stereo widener should be set to a moderate width to enhance the stereo field. The limiter should be set to a moderate threshold to prevent clipping while maintaining dynamic range.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -5.0,
+                        "ratio": 1.0,
+                        "attack_ms": 335.0,
+                        "release_ms": 250.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.6,
+                        "damping": 0.3,
+                        "width": 0.05,
+                        "mix_ratio": 0.6
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -8.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 10.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.9
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 8.0,
+                        "low_cutoff_freq": 60.0,
+                        "low_q_factor": 3.6,
+                        "mid_gain_db": 16.0,
+                        "mid_cutoff_freq": 2750.0,
+                        "mid_q_factor": 0.1,
+                        "high_gain_db": 10.0,
+                        "high_cutoff_freq": 8000.0,
+                        "high_q_factor": 2.1
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -13.0,
+                        "release_ms": 950.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.4
+                    }
+                }
+            ],
+            "content": "The mixing style emphasizes punchy, gritty rock tones. The signal chain includes a gain stage to set level, followed by a compressor for dynamic control. A distortion plugin adds grit and saturation, while an equalizer boosts low, mid, and high frequencies for clarity and presence. A stereo widener increases the spatial width, reverb adds depth, a panner adjusts stereo placement, and a limiter ensures consistent output levels."
+        }
+    ]
+}

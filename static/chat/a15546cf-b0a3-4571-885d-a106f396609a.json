@@ -1,0 +1,80 @@
+{
+    "id": "a15546cf-b0a3-4571-885d-a106f396609a",
+    "filename": "CatMartino_IPromise_RAW_10_04",
+    "instrument": "electronic organ",
+    "genre": "Electronic/Fusion",
+    "fname": "CatMartino_IPromise",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 1.2}}, {'name': 'equalizer', 'params': {'low_gain_db': 6.0, 'low_cutoff_freq': 70.0, 'low_q_factor': 1.5, 'mid_gain_db': 1.0, 'mid_cutoff_freq': 1000.0, 'mid_q_factor': 1.5, 'high_gain_db': 2.0, 'high_cutoff_freq': 5000.0, 'high_q_factor': 3.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.13, 'feedback': 0.01, 'mix_ratio': 0.2}}, {'name': 'panner', 'params': {'pan': -0.2}}, {'name': 'limiter', 'params': {'threshold_db': -9.0, 'release_ms': 25.0}}, {'name': 'compressor', 'params': {'threshold_db': -14.0, 'ratio': 1.5, 'attack_ms': 12.0, 'release_ms': 125.0}}, {'name': 'reverb', 'params': {'room_size': 0.5, 'damping': 0.3, 'width': 0.55, 'mix_ratio': 0.4}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with electronic and fusion electronic organ sounds. Can you analyze the mixing style and suggest the audio effect parameters used in the reference audio?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are: panning, EQ, compression, delay, reverb, stereo widening, and limiting. Step 2. The FX parameter prediction plan will generally follow these directions: use a slight left pan for spatial positioning; apply EQ to enhance low-end warmth and high-end clarity with minimal mid-range; use compression with a low ratio and moderate threshold to control dynamics; apply a subtle delay with minimal feedback for rhythmic depth; use reverb with a small room size and moderate mix for a natural sense of space; widen the stereo image slightly; and apply a limiter with a moderate threshold to ensure loudness consistency.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 6.0,
+                        "low_cutoff_freq": 70.0,
+                        "low_q_factor": 1.5,
+                        "mid_gain_db": 1.0,
+                        "mid_cutoff_freq": 1000.0,
+                        "mid_q_factor": 1.5,
+                        "high_gain_db": 2.0,
+                        "high_cutoff_freq": 5000.0,
+                        "high_q_factor": 3.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.13,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.2
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -9.0,
+                        "release_ms": 25.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -14.0,
+                        "ratio": 1.5,
+                        "attack_ms": 12.0,
+                        "release_ms": 125.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.5,
+                        "damping": 0.3,
+                        "width": 0.55,
+                        "mix_ratio": 0.4
+                    }
+                }
+            ],
+            "content": "The mixing style includes stereo widening for spatial depth, EQ boosting low and high frequencies for clarity and warmth, a subtle delay for rhythmic depth, panning to create left-side placement, compression for dynamic control, and reverb for a moderate sense of space. The limiter ensures consistent loudness."
+        }
+    ]
+}

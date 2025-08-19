@@ -1,0 +1,72 @@
+{
+    "id": "8e9fcb1d-bd23-4cb9-9c9d-aea8c22d3ef0",
+    "filename": "HopAlong_SisterCities_RAW_04_11",
+    "instrument": "toms",
+    "genre": "Rock",
+    "fname": "HopAlong_SisterCities",
+    "fx_chain": "[{'name': 'limiter', 'params': {'threshold_db': -4.0, 'release_ms': 500.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.65, 'feedback': 0.01, 'mix_ratio': 0.2}}, {'name': 'distortion', 'params': {'drive_db': 12.0}}, {'name': 'panner', 'params': {'pan': 0.2}}, {'name': 'stereo_widener', 'params': {'width': 0.6}}, {'name': 'compressor', 'params': {'threshold_db': -15.0, 'ratio': 2.5, 'attack_ms': 90.0, 'release_ms': 500.0}}, {'name': 'reverb', 'params': {'room_size': 0.05, 'damping': 0.4, 'width': 0.3, 'mix_ratio': 0.4}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio that features Rock toms. Can you help me understand the mixing style used and provide the audio effect parameters similar to the reference audio?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. Analyze the reference audio mixing style for Rock toms. The effects chain appears to follow this order: compressor, distortion, panner, stereo_widener, reverb, delay, limiter. Step 2. For the FX parameter prediction plan: Start with the compressor to manage the dynamic range by adjusting threshold and ratio for a controlled attack and release. Apply subtle distortion to add warmth without over-saturation. Use the panner to position the toms in the stereo field. Adjust the stereo widener to enhance the spatial width. Add reverb to simulate room characteristics with moderate mix and damping. Apply a short delay with minimal feedback for subtle depth. Finally, use the limiter to control peak levels and ensure loudness consistency.",
+            "tools": [
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -4.0,
+                        "release_ms": 500.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.65,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 12.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.2
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.6
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -15.0,
+                        "ratio": 2.5,
+                        "attack_ms": 90.0,
+                        "release_ms": 500.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.05,
+                        "damping": 0.4,
+                        "width": 0.3,
+                        "mix_ratio": 0.4
+                    }
+                }
+            ],
+            "content": "The mixing chain begins with a compressor to control dynamics, followed by a subtle distortion for warmth. A panner slightly shifts the toms in stereo, then a stereo widener adds width. A short reverb simulates a small room space, while a delay adds a subtle tail. The chain ends with a limiter to ensure consistent loudness. Parameters are set for a punchy yet natural Rock tom sound."
+        }
+    ]
+}

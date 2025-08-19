@@ -1,0 +1,64 @@
+{
+    "id": "165a5304-beb6-4901-857c-76f680475656",
+    "filename": "TablaBreakbeatScience_MiloVsMongo_RAW_09_02",
+    "instrument": "tabla",
+    "genre": "Electronic/Fusion",
+    "fname": "TablaBreakbeatScience_MiloVsMongo",
+    "fx_chain": "[{'name': 'panner', 'params': {'pan': 1.0}}, {'name': 'reverb', 'params': {'room_size': 0.25, 'damping': 0.45, 'width': 0.25, 'mix_ratio': 0.2}}, {'name': 'gain', 'params': {'gain_db': -20.0}}, {'name': 'limiter', 'params': {'threshold_db': -18.0, 'release_ms': 50.0}}, {'name': 'compressor', 'params': {'threshold_db': -25.0, 'ratio': 5.0, 'attack_ms': 410.0, 'release_ms': 800.0}}, {'name': 'stereo_widener', 'params': {'width': 0.2}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Electronic/Fusion tabla sounds and want to know the mixing style. Can you provide a VST plugin chain that matches this style?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The chain includes panning, reverb, gain, limiting, compression, and stereo widening. Step 2. Create an FX parameter prediction plan. The panner should position the tabla to the right. Reverb should add subtle depth with low room size and damping. Gain should reduce the level to avoid clipping. The limiter should control peak levels with a moderate release. The compressor should smooth dynamics with a slow attack and release. The stereo widener should slightly enhance the width without overwidening.",
+            "tools": [
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 1.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.25,
+                        "damping": 0.45,
+                        "width": 0.25,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -20.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -18.0,
+                        "release_ms": 50.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -25.0,
+                        "ratio": 5.0,
+                        "attack_ms": 410.0,
+                        "release_ms": 800.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.2
+                    }
+                }
+            ],
+            "content": "The suggested plugin chain starts with a panner to position the tabla sound fully to the right. A small reverb adds subtle depth with low room size and damping. A gain stage reduces the level to prevent clipping. A limiter ensures the signal stays within safe levels. A compressor gently tames dynamics with a slow attack and release. Finally, a stereo widener slightly enhances the stereo image without overwidening."
+        }
+    ]
+}

@@ -1,0 +1,92 @@
+{
+    "id": "e0881eb6-5cba-4aab-8e3f-6324ed326afd",
+    "filename": "MatthewEntwistle_DontYouEver_RAW_07_01",
+    "instrument": "male singer",
+    "genre": "Jazz",
+    "fname": "MatthewEntwistle_DontYouEver",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.02, 'feedback': 0.01, 'mix_ratio': 0.2}}, {'name': 'compressor', 'params': {'threshold_db': -14.0, 'ratio': 3.0, 'attack_ms': 28.0, 'release_ms': 75.0}}, {'name': 'gain', 'params': {'gain_db': -1.0}}, {'name': 'panner', 'params': {'pan': 0.0}}, {'name': 'stereo_widener', 'params': {'width': 1.3}}, {'name': 'equalizer', 'params': {'low_gain_db': 5.0, 'low_cutoff_freq': 90.0, 'low_q_factor': 2.0, 'mid_gain_db': 6.0, 'mid_cutoff_freq': 500.0, 'mid_q_factor': 2.5, 'high_gain_db': 1.0, 'high_cutoff_freq': 7000.0, 'high_q_factor': 1.0}}, {'name': 'reverb', 'params': {'room_size': 0.4, 'damping': 0.45, 'width': 0.35, 'mix_ratio': 0.7}}, {'name': 'limiter', 'params': {'threshold_db': -6.0, 'release_ms': 200.0}}, {'name': 'distortion', 'params': {'drive_db': 1.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file of a Jazz male singer and want to understand the mixing style used. Can you help me by providing the audio effect parameters similar to the ones in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The chain appears to start with gain for level adjustment, followed by equalizer for tonal shaping, then a compressor for dynamic control, panner for stereo placement, stereo widener for spatial enhancement, delay for subtle time-based effects, reverb for ambient depth, limiter for final loudness control, and distortion for harmonic warmth. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The gain should be set to a moderate level for input balancing. The equalizer will boost low and mid frequencies for warmth and clarity while leaving highs untouched or slightly adjusted. The compressor should have a moderate threshold, a medium ratio, and fast attack with a medium release to control dynamics without being overly aggressive. The panner will be centered for the lead vocal. The stereo widener will be set to a moderate width to enhance the stereo field. The delay will have a short time and low feedback for subtle texture. The reverb will have a small room size and moderate mix to add a natural sense of space. The limiter will be set to prevent clipping with a medium release time. The distortion will have a low drive to add subtle harmonic content.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.02,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -14.0,
+                        "ratio": 3.0,
+                        "attack_ms": 28.0,
+                        "release_ms": 75.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -1.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.3
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 5.0,
+                        "low_cutoff_freq": 90.0,
+                        "low_q_factor": 2.0,
+                        "mid_gain_db": 6.0,
+                        "mid_cutoff_freq": 500.0,
+                        "mid_q_factor": 2.5,
+                        "high_gain_db": 1.0,
+                        "high_cutoff_freq": 7000.0,
+                        "high_q_factor": 1.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.4,
+                        "damping": 0.45,
+                        "width": 0.35,
+                        "mix_ratio": 0.7
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -6.0,
+                        "release_ms": 200.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 1.0
+                    }
+                }
+            ],
+            "content": "The suggested VST plugin chain includes a gain stage to balance the input level, followed by an equalizer to enhance low and mid frequencies for warmth and clarity, a compressor to control dynamics, a panner for stereo placement, a stereo widener to add spatial depth, a subtle delay for time-based texture, a reverb for ambient space, a limiter for final level control, and a mild distortion for harmonic enhancement. This setup is typical for a Jazz male vocal mix, aiming to preserve clarity while adding depth and character."
+        }
+    ]
+}

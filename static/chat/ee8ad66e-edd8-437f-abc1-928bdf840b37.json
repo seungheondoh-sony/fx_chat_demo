@@ -1,0 +1,36 @@
+{
+    "id": "ee8ad66e-edd8-437f-abc1-928bdf840b37",
+    "filename": "Lushlife_ToynbeeSuite_RAW_26_01",
+    "instrument": "male rapper",
+    "genre": "Rap",
+    "fname": "Lushlife_ToynbeeSuite",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -20.0, 'ratio': 3.0, 'attack_ms': 14.0, 'release_ms': 275.0}}, {'name': 'gain', 'params': {'gain_db': 3.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with a Rap male rapper. I want to know the mixing style and the audio effect parameters used in the reference audio."
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The typical chain for a rap vocal mix would include a gain stage for leveling, a compressor for dynamic control, an equalizer for tonal shaping, a distortion for harmonic warmth (if needed), a reverb for spatial depth, a delay for rhythmic interest, a limiter for final level control, and a panner or stereo widener for stereo placement.\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The gain stage will likely boost or cut to a balanced level. The compressor will use a moderate threshold and ratio with a fast attack and medium release. The equalizer will focus on boosting clarity in the mid-range and reducing muddiness in the low-end. Distortion, if present, will add subtle warmth. Reverb will have a small room size and low mix for depth. Delay will use short time settings and low feedback for rhythmic echoes. The limiter will set a ceiling just below 0 dBFS for final loudness. Panning or stereo widening may be used to add width without overdoing it.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "ratio": 3.0,
+                        "attack_ms": 14.0,
+                        "release_ms": 275.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 3.0
+                    }
+                }
+            ],
+            "content": "The mixing style uses a compressor to control dynamic range with a threshold of -20 dB and a ratio of 3:1. It has a fast attack (14 ms) and medium release (275 ms) to preserve the punchiness of the rap vocals. A gain stage of +3 dB is applied to balance the level."
+        }
+    ]
+}

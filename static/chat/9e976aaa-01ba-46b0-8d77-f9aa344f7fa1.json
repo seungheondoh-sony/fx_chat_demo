@@ -1,0 +1,92 @@
+{
+    "id": "9e976aaa-01ba-46b0-8d77-f9aa344f7fa1",
+    "filename": "SweetLights_YouLetMeDown_RAW_06_14",
+    "instrument": "snare drum",
+    "genre": "Pop",
+    "fname": "SweetLights_YouLetMeDown",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': -18.0}}, {'name': 'stereo_widener', 'params': {'width': 0.2}}, {'name': 'reverb', 'params': {'room_size': 0.25, 'damping': 0.75, 'width': 0.1, 'mix_ratio': 0.3}}, {'name': 'compressor', 'params': {'threshold_db': -15.0, 'ratio': 6.0, 'attack_ms': 410.0, 'release_ms': 700.0}}, {'name': 'panner', 'params': {'pan': 0.0}}, {'name': 'limiter', 'params': {'threshold_db': -7.0, 'release_ms': 700.0}}, {'name': 'distortion', 'params': {'drive_db': 14.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -2.0, 'low_cutoff_freq': 200.0, 'low_q_factor': 0.1, 'mid_gain_db': 4.0, 'mid_cutoff_freq': 4250.0, 'mid_q_factor': 1.6, 'high_gain_db': -16.0, 'high_cutoff_freq': 6000.0, 'high_q_factor': 3.1}}, {'name': 'delay', 'params': {'delay_seconds': 0.2, 'feedback': 0.01, 'mix_ratio': 1.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with a Pop snare drum sound, and I want to know the mixing style and the audio effect parameters used in it. Can you help me figure out the plugin chain and settings?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The plugin chain for a Pop snare drum includes Gain, Stereo Widener, Reverb, Compressor, Panner, Limiter, Distortion, Equalizer, and Delay. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Begin with Gain to set the input level, then use Stereo Widener to subtly adjust the stereo field. Apply Reverb for a sense of space with a small room size and low mix. Compress to control dynamics with a moderate threshold and fast attack/release. Panner centers the snare in the mix. A Limiter prevents clipping at the output. Distortion adds subtle saturation, while an EQ sculpts the frequency response with low-cut, mid-boost, and high-roll-off. Finally, a short Delay adds depth with minimal feedback.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -18.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.2
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.25,
+                        "damping": 0.75,
+                        "width": 0.1,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -15.0,
+                        "ratio": 6.0,
+                        "attack_ms": 410.0,
+                        "release_ms": 700.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -7.0,
+                        "release_ms": 700.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 14.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -2.0,
+                        "low_cutoff_freq": 200.0,
+                        "low_q_factor": 0.1,
+                        "mid_gain_db": 4.0,
+                        "mid_cutoff_freq": 4250.0,
+                        "mid_q_factor": 1.6,
+                        "high_gain_db": -16.0,
+                        "high_cutoff_freq": 6000.0,
+                        "high_q_factor": 3.1
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.2,
+                        "feedback": 0.01,
+                        "mix_ratio": 1.0
+                    }
+                }
+            ],
+            "content": "Here is a plugin chain for a Pop snare drum mix: Start with a gain stage to set the level (-18 dB), followed by a stereo widener (20% width) for spatiality. Add a small reverb with a tight room size (0.25), moderate damping (0.75), and 30% mix. Apply a compressor with a threshold of -15 dB, 6:1 ratio, and slow attack/release for natural dynamics. Center the sound with a panner (0.0 pan). A limiter at -7 dB threshold ensures peak control. Add subtle distortion (14 dB drive) for grit. Use an EQ to cut lows (-2 dB at 200 Hz), boost mids (4 dB at 4.25 kHz), and roll off highs (-16 dB at 6 kHz). Finally, a short delay (0.2 seconds, 1% feedback) gives a sense of space."
+        }
+    ]
+}

@@ -1,0 +1,77 @@
+{
+    "id": "d6bb87c1-0741-4986-a7df-f46a21f071ca",
+    "filename": "PatternIsMovement_SaveMe_RAW_08_02",
+    "instrument": "electronic organ",
+    "genre": "Electronic/Fusion",
+    "fname": "PatternIsMovement_SaveMe",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 1.3}}, {'name': 'limiter', 'params': {'threshold_db': -10.0, 'release_ms': 200.0}}, {'name': 'gain', 'params': {'gain_db': 1.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 1.0, 'low_cutoff_freq': 70.0, 'low_q_factor': 2.0, 'mid_gain_db': 1.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 1.5, 'high_gain_db': -3.0, 'high_cutoff_freq': 7000.0, 'high_q_factor': 2.5}}, {'name': 'distortion', 'params': {'drive_db': 8.0}}, {'name': 'reverb', 'params': {'room_size': 0.5, 'damping': 0.5, 'width': 0.35, 'mix_ratio': 0.1}}, {'name': 'delay', 'params': {'delay_seconds': 0.12, 'feedback': 0.01, 'mix_ratio': 0.5}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Electronic/Fusion electronic organ sounds. I want to know the mixing style of the audio and the audio effect parameters used. I'm a beginner in audio production and I don't know specific timbre styles."
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The audio effects used in the chain are: gain, equalizer, distortion, stereo_widener, reverb, delay, and limiter. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Start with a gain stage for volume adjustment. Use the equalizer to enhance the low and mid frequencies while slightly reducing the high frequencies for clarity. Apply distortion to add warmth and harmonic content. The stereo widener should enhance the stereo image to make the organ sound more expansive. Reverb should add a subtle sense of space with a small room size and low mix ratio. A short delay with minimal feedback can add depth. Finally, use a limiter to control the dynamic range and ensure the signal doesn't clip.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.3
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "release_ms": 200.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 1.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 1.0,
+                        "low_cutoff_freq": 70.0,
+                        "low_q_factor": 2.0,
+                        "mid_gain_db": 1.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 1.5,
+                        "high_gain_db": -3.0,
+                        "high_cutoff_freq": 7000.0,
+                        "high_q_factor": 2.5
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 8.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.5,
+                        "damping": 0.5,
+                        "width": 0.35,
+                        "mix_ratio": 0.1
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.12,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.5
+                    }
+                }
+            ],
+            "content": "The plugin chain is designed for mixing electronic/fusion electronic organ sounds. The signal starts with a slight gain boost, followed by an equalizer that boosts low and mid frequencies while gently cutting highs for clarity. A subtle distortion adds warmth, and a stereo widener increases spatial depth. A reverb with a small room size adds a sense of space, and a short delay with minimal feedback adds depth without overwhelming the mix. The chain ends with a limiter to control peaks and ensure consistent loudness."
+        }
+    ]
+}

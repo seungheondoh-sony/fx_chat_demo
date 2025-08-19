@@ -1,0 +1,74 @@
+{
+    "id": "f19876ae-efe2-42ed-a68f-e5094c0e2506",
+    "filename": "TablaBreakbeatScience_Vger_RAW_09_02",
+    "instrument": "tabla",
+    "genre": "Electronic/Fusion",
+    "fname": "TablaBreakbeatScience_Vger",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 1.1}}, {'name': 'gain', 'params': {'gain_db': 20.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -16.0, 'low_cutoff_freq': 380.0, 'low_q_factor': 5.6, 'mid_gain_db': 16.0, 'mid_cutoff_freq': 5750.0, 'mid_q_factor': 5.1, 'high_gain_db': 16.0, 'high_cutoff_freq': 15000.0, 'high_q_factor': 1.1}}, {'name': 'limiter', 'params': {'threshold_db': -5.0, 'release_ms': 450.0}}, {'name': 'distortion', 'params': {'drive_db': 12.0}}, {'name': 'panner', 'params': {'pan': -0.2}}, {'name': 'delay', 'params': {'delay_seconds': 0.15, 'feedback': 0.25, 'mix_ratio': 0.9}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file that includes Electronic/Fusion tabla sounds. Can you tell me the mixing style and the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the identified category and order of audio effects in the chain are: stereo_widener, gain, equalizer, limiter, distortion, panner, delay. Step 2. The FX parameter prediction plan involves: widening the stereo image with a moderate width, boosting the overall volume with a gain stage, using the equalizer to cut low-mid frequencies and boost mid and high frequencies for clarity, applying a limiter to control peak levels, adding a subtle distortion for warmth and harmonic content, panning the sound slightly to the left for spatial placement, and using a short delay with low feedback for depth and texture.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 20.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -16.0,
+                        "low_cutoff_freq": 380.0,
+                        "low_q_factor": 5.6,
+                        "mid_gain_db": 16.0,
+                        "mid_cutoff_freq": 5750.0,
+                        "mid_q_factor": 5.1,
+                        "high_gain_db": 16.0,
+                        "high_cutoff_freq": 15000.0,
+                        "high_q_factor": 1.1
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -5.0,
+                        "release_ms": 450.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 12.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.2
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.15,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.9
+                    }
+                }
+            ],
+            "content": "The mixing style emphasizes clarity and spatial presence for Electronic/Fusion tabla sounds. The chain includes a stereo widener for a wider image, a gain stage to boost overall level, an equalizer to carve out space (cutting low mids, boosting mids and highs), a limiter for dynamic control, a subtle distortion for harmonic richness, a panner for left-side placement, and a short delay for added depth."
+        }
+    ]
+}

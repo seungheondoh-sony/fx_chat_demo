@@ -1,0 +1,34 @@
+{
+    "id": "483f8c37-459e-49a2-9f16-e79fbf88a4fb",
+    "filename": "NightPanther_Fire_RAW_06_05",
+    "instrument": "brass section",
+    "genre": "Pop",
+    "fname": "NightPanther_Fire",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 1.3}}, {'name': 'limiter', 'params': {'threshold_db': -3.0, 'release_ms': 200.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with a Pop brass section. Can you tell me the mixing style and suggest audio effect parameters similar to it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The typical chain for a Pop brass mix may include: gain, equalizer, compressor, distortion, reverb, delay, stereo_widener, panner, and limiter.\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For gain, increase slightly for clarity. For equalizer, boost lows and highs, cut mids if muddy. For compressor, moderate threshold and ratio for dynamic control. For distortion, apply subtle drive for warmth. For reverb, use medium room size and damping for depth. For delay, set short delay time and moderate feedback for texture. For stereo_widener, increase width for a wide image. For panner, keep centered or slightly off-center. For limiter, set ceiling just below 0 dB for final polish.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.3
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -3.0,
+                        "release_ms": 200.0
+                    }
+                }
+            ],
+            "content": "The mixing style for Pop brass often includes a wide stereo image and polished dynamics. A stereo widener (width: 1.3) enhances spatiality, while a limiter (threshold: -3 dB, release: 200 ms) ensures clean loudness without distortion."
+        }
+    ]
+}

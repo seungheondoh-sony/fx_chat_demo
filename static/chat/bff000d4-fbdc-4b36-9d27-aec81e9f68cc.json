@@ -1,0 +1,69 @@
+{
+    "id": "bff000d4-fbdc-4b36-9d27-aec81e9f68cc",
+    "filename": "AimeeNorwich_Child_RAW_01_07",
+    "instrument": "toms",
+    "genre": "Singer/Songwriter",
+    "fname": "AimeeNorwich_Child",
+    "fx_chain": "[{'name': 'limiter', 'params': {'threshold_db': -10.0, 'release_ms': 500.0}}, {'name': 'panner', 'params': {'pan': 0.4}}, {'name': 'equalizer', 'params': {'low_gain_db': -8.0, 'low_cutoff_freq': 100.0, 'low_q_factor': 3.1, 'mid_gain_db': 6.0, 'mid_cutoff_freq': 2750.0, 'mid_q_factor': 1.6, 'high_gain_db': -20.0, 'high_cutoff_freq': 20000.0, 'high_q_factor': 5.1}}, {'name': 'reverb', 'params': {'room_size': 0.15, 'damping': 0.4, 'width': 0.25, 'mix_ratio': 0.1}}, {'name': 'stereo_widener', 'params': {'width': 0.5}}, {'name': 'distortion', 'params': {'drive_db': 6.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track with toms from a Singer/Songwriter style. Can you tell me the mixing style and the audio effect parameters used in the track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The effect chain appears to follow a typical mixing order: equalizer, distortion, stereo_widener, panner, reverb, limiter. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The EQ should focus on enhancing the natural tom tone with a high-pass filter and mid-range boost while taming harsh highs. The distortion should add a subtle amount of saturation to give the toms a bit of warmth. The stereo widener should widen the toms slightly to enhance spatial presence. The panner should position the toms in the stereo field. The reverb should add a sense of depth and space without overwhelming the original sound. The limiter should control the peak levels to ensure the toms sit well in the mix.",
+            "tools": [
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "release_ms": 500.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.4
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -8.0,
+                        "low_cutoff_freq": 100.0,
+                        "low_q_factor": 3.1,
+                        "mid_gain_db": 6.0,
+                        "mid_cutoff_freq": 2750.0,
+                        "mid_q_factor": 1.6,
+                        "high_gain_db": -20.0,
+                        "high_cutoff_freq": 20000.0,
+                        "high_q_factor": 5.1
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.15,
+                        "damping": 0.4,
+                        "width": 0.25,
+                        "mix_ratio": 0.1
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.5
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 6.0
+                    }
+                }
+            ],
+            "content": "The mixing style emphasizes a clean, natural tom sound with subtle enhancements. A high-pass filter at 100Hz with a -8dB cut reduces low-end rumble, while a mid-range boost at 2.75kHz adds presence. High frequencies are gently rolled off at 20kHz for a smoother top end. A stereo widener increases width slightly, and a light reverb with a small room size adds depth. The signal is panned slightly to the right and limited to prevent clipping. A light distortion at 6dB adds subtle grit."
+        }
+    ]
+}

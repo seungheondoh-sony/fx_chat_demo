@@ -1,0 +1,72 @@
+{
+    "id": "352dab8d-13a4-4753-a6a2-bca49b055fbc",
+    "filename": "EthanHein_GirlOnABridge_RAW_04_01",
+    "instrument": "string section",
+    "genre": "Electronic/Fusion",
+    "fname": "EthanHein_GirlOnABridge",
+    "fx_chain": "[{'name': 'panner', 'params': {'pan': 0.0}}, {'name': 'compressor', 'params': {'threshold_db': -17.0, 'ratio': 3.0, 'attack_ms': 9.0, 'release_ms': 250.0}}, {'name': 'limiter', 'params': {'threshold_db': -7.0, 'release_ms': 50.0}}, {'name': 'distortion', 'params': {'drive_db': 10.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.04, 'feedback': 0.25, 'mix_ratio': 0.8}}, {'name': 'reverb', 'params': {'room_size': 0.4, 'damping': 0.45, 'width': 0.35, 'mix_ratio': 0.7}}, {'name': 'stereo_widener', 'params': {'width': 1.1}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with an Electronic/Fusion string section sound, and I want to know the mixing style and the audio effect parameters used to achieve a similar sound."
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the effects are ordered as: panner, compressor, limiter, distortion, delay, reverb, and stereo widener. This sequence ensures balance, dynamics control, peak limiting, saturation, spatial depth, ambient space, and stereo enhancement. Step 2. The FX parameter prediction plan should follow these general directions: the panner should remain centered to maintain mono compatibility; the compressor should be set to a moderate threshold and ratio to tame dynamics without over-compression; the limiter should be set to a ceiling just below 0 dB to prevent clipping; the distortion should apply a mild amount of drive for harmonic richness; the delay should use a short time and low feedback for subtle echoes; the reverb should create a small-to-mid-sized room with a balanced wet/dry mix; and the stereo widener should slightly enhance the stereo field without overwidening.",
+            "tools": [
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -17.0,
+                        "ratio": 3.0,
+                        "attack_ms": 9.0,
+                        "release_ms": 250.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -7.0,
+                        "release_ms": 50.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 10.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.04,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.8
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.4,
+                        "damping": 0.45,
+                        "width": 0.35,
+                        "mix_ratio": 0.7
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                }
+            ],
+            "content": "The plugin chain starts with a panner set to center, followed by a compressor with a threshold of -17 dB and a 3:1 ratio. A limiter with a -7 dB threshold and 50 ms release follows to control peaks. Distortion adds 10 dB of drive for warmth. Delay with 40 ms time, 25% feedback, and 80% mix creates depth. Reverb with a small room size, moderate damping, and 70% mix adds space. Finally, a stereo widener slightly expands the width for a full sound."
+        }
+    ]
+}

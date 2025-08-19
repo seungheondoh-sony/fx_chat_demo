@@ -1,0 +1,92 @@
+{
+    "id": "5148ab63-4f81-4a01-a5de-129c0bbdc2fe",
+    "filename": "Snowmine_Curfews_RAW_08_01",
+    "instrument": "clean electric guitar",
+    "genre": "Pop",
+    "fname": "Snowmine_Curfews",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 3.0}}, {'name': 'reverb', 'params': {'room_size': 0.55, 'damping': 0.45, 'width': 0.55, 'mix_ratio': 0.2}}, {'name': 'gain', 'params': {'gain_db': -2.0}}, {'name': 'limiter', 'params': {'threshold_db': -8.0, 'release_ms': 25.0}}, {'name': 'stereo_widener', 'params': {'width': 1.2}}, {'name': 'panner', 'params': {'pan': 0.4}}, {'name': 'compressor', 'params': {'threshold_db': -13.0, 'ratio': 1.5, 'attack_ms': 16.0, 'release_ms': 100.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.12, 'feedback': 0.01, 'mix_ratio': 0.3}}, {'name': 'equalizer', 'params': {'low_gain_db': -2.0, 'low_cutoff_freq': 60.0, 'low_q_factor': 0.5, 'mid_gain_db': 1.0, 'mid_cutoff_freq': 250.0, 'mid_q_factor': 3.0, 'high_gain_db': 1.0, 'high_cutoff_freq': 3500.0, 'high_q_factor': 1.5}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track with clean electric guitar sounds in a Pop style. Can you tell me the mixing style and the audio effect parameters used in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the effects are ordered as follows: distortion, reverb, gain, limiter, stereo_widener, panner, compressor, delay, and equalizer. This ensures the signal is shaped dynamically and spatially before final level control. Step 2. For parameter prediction, the distortion should add subtle saturation with a low drive. Reverb should provide a medium sense of space with moderate damping and dry/wet mix. Gain should adjust the overall level slightly downward. The limiter should prevent clipping with a reasonable ceiling and fast release. The stereo widener should enhance the stereo image slightly. The panner should place the guitar in a specific stereo position. The compressor should tame dynamics with a low ratio and moderate attack/release. The delay should add a short, subtle echo with minimal feedback. The equalizer should cut low frequencies and boost mid and high frequencies for clarity and presence.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 3.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.55,
+                        "damping": 0.45,
+                        "width": 0.55,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -2.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -8.0,
+                        "release_ms": 25.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.4
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -13.0,
+                        "ratio": 1.5,
+                        "attack_ms": 16.0,
+                        "release_ms": 100.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.12,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -2.0,
+                        "low_cutoff_freq": 60.0,
+                        "low_q_factor": 0.5,
+                        "mid_gain_db": 1.0,
+                        "mid_cutoff_freq": 250.0,
+                        "mid_q_factor": 3.0,
+                        "high_gain_db": 1.0,
+                        "high_cutoff_freq": 3500.0,
+                        "high_q_factor": 1.5
+                    }
+                }
+            ],
+            "content": "The mixing style for the clean electric guitar in a Pop context involves a light distortion drive of 3 dB to add subtle grit. Reverb is applied with a medium room size and damping to enhance depth without muddiness. The signal is balanced with a -2 dB gain adjustment, followed by a limiter to control peaks. A stereo widener slightly enhances the width, while a panner places the guitar slightly to the right. A compressor gently tames dynamics with a 1.5:1 ratio. A short delay adds subtle spatial character, and an equalizer boosts mid and high frequencies while cutting low frequencies to keep the mix clear."
+        }
+    ]
+}

@@ -1,0 +1,86 @@
+{
+    "id": "a228dedf-aa2b-4fb6-8719-297be830c8b2",
+    "filename": "HopAlong_SisterCities_RAW_04_11",
+    "instrument": "toms",
+    "genre": "Rock",
+    "fname": "HopAlong_SisterCities",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': 5.0, 'low_cutoff_freq': 70.0, 'low_q_factor': 0.5, 'mid_gain_db': -2.0, 'mid_cutoff_freq': 500.0, 'mid_q_factor': 3.0, 'high_gain_db': -4.0, 'high_cutoff_freq': 2500.0, 'high_q_factor': 0.5}}, {'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.35, 'width': 0.4, 'mix_ratio': 0.2}}, {'name': 'limiter', 'params': {'threshold_db': -9.0, 'release_ms': 175.0}}, {'name': 'stereo_widener', 'params': {'width': 1.4}}, {'name': 'compressor', 'params': {'threshold_db': -11.0, 'ratio': 1.0, 'attack_ms': 4.0, 'release_ms': 75.0}}, {'name': 'distortion', 'params': {'drive_db': 3.0}}, {'name': 'panner', 'params': {'pan': -0.4}}, {'name': 'delay', 'params': {'delay_seconds': 0.2, 'feedback': 0.25, 'mix_ratio': 0.3}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with Rock toms, and I want to understand the mixing style and effect parameters used in it. Can you help me with the audio processing settings that might be involved?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are: equalizer, reverb, limiter, stereo_widener, compressor, distortion, panner, delay. Step 2. The FX parameter prediction plan will focus on enhancing low frequencies, adding subtle reverb for depth, controlling dynamics with a limiter, widening the stereo image, gentle compression for consistency, light distortion for character, panning for spatial placement, and a short delay for rhythmic texture.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 5.0,
+                        "low_cutoff_freq": 70.0,
+                        "low_q_factor": 0.5,
+                        "mid_gain_db": -2.0,
+                        "mid_cutoff_freq": 500.0,
+                        "mid_q_factor": 3.0,
+                        "high_gain_db": -4.0,
+                        "high_cutoff_freq": 2500.0,
+                        "high_q_factor": 0.5
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.35,
+                        "width": 0.4,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -9.0,
+                        "release_ms": 175.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -11.0,
+                        "ratio": 1.0,
+                        "attack_ms": 4.0,
+                        "release_ms": 75.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 3.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.4
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.2,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.3
+                    }
+                }
+            ],
+            "content": "The processing chain for the Rock toms includes an equalizer to enhance low-end and reduce muddiness, followed by a reverb for subtle space. A limiter ensures dynamic control, a stereo widener adds spatial depth, and a compressor gently tames peaks. Distortion adds a slight edge, a panner shifts the toms slightly left, and a short delay adds rhythmic depth."
+        }
+    ]
+}

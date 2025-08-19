@@ -1,0 +1,78 @@
+{
+    "id": "1ee79f22-bcd4-4fa6-adb7-e39baa28aab0",
+    "filename": "MutualBenefit_NotForNothing_RAW_04_01",
+    "instrument": "acoustic guitar",
+    "genre": "Singer/Songwriter",
+    "fname": "MutualBenefit_NotForNothing",
+    "fx_chain": "[{'name': 'limiter', 'params': {'threshold_db': -10.0, 'release_ms': 25.0}}, {'name': 'stereo_widener', 'params': {'width': 1.2}}, {'name': 'delay', 'params': {'delay_seconds': 0.16, 'feedback': 0.01, 'mix_ratio': 0.8}}, {'name': 'compressor', 'params': {'threshold_db': -20.0, 'ratio': 3.0, 'attack_ms': 12.0, 'release_ms': 75.0}}, {'name': 'distortion', 'params': {'drive_db': 2.0}}, {'name': 'reverb', 'params': {'room_size': 0.35, 'damping': 0.55, 'width': 0.45, 'mix_ratio': 0.4}}, {'name': 'gain', 'params': {'gain_db': -6.0}}, {'name': 'panner', 'params': {'pan': -0.6}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Singer/Songwriter acoustic guitar track and I want to know how it was mixed. Can you help me by providing the audio effect parameters used in the mix?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the plugin chain consists of the following effects in order: gain, distortion, compressor, stereo_widener, delay, reverb, limiter, and panner. Step 2. The parameter prediction plan would start with adjusting the gain to set a suitable input level. Then, a subtle distortion would be applied to add warmth without overdriving the signal. The compressor would be used to tame dynamics, with a moderate threshold and ratio, and attack/release times suited for an acoustic source. The stereo widener would be set to a moderate width to enhance the stereo image. The delay would be adjusted for a short time with low feedback to add depth without muddying the sound. The reverb would be set with a small room size and moderate mix to give a sense of space. The limiter would be used to prevent any peaks from exceeding the threshold, with a fast release. Finally, the panner would be set to position the track slightly left in the stereo field.",
+            "tools": [
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "release_ms": 25.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.16,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.8
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "ratio": 3.0,
+                        "attack_ms": 12.0,
+                        "release_ms": 75.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 2.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.35,
+                        "damping": 0.55,
+                        "width": 0.45,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -6.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.6
+                    }
+                }
+            ],
+            "content": "Here is the suggested plugin chain for mixing a Singer/Songwriter acoustic guitar track. The signal starts with a gain reduction of -6 dB to balance the input level. Next, a light distortion of 2 dB is applied for warmth. A compressor with a threshold of -20 dB and a 3:1 ratio is used to control dynamics, with attack and release times of 12 ms and 75 ms. The stereo widener adds a width of 1.2 to enhance the spatial feel. A short delay with 0.16 seconds delay time and 1% feedback is used for subtle depth, blended at 80%. A reverb with a small room size of 0.35 and 45% width is added at 40% mix to add a sense of space. Finally, a limiter with a threshold of -10 dB and a 25 ms release ensures no clipping. The track is panned slightly left at -0.6."
+        }
+    ]
+}

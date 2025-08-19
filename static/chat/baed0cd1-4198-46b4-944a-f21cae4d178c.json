@@ -1,0 +1,85 @@
+{
+    "id": "baed0cd1-4198-46b4-944a-f21cae4d178c",
+    "filename": "Meaxic_YouListen_RAW_07_02",
+    "instrument": "kick drum",
+    "genre": "Rock",
+    "fname": "Meaxic_YouListen",
+    "fx_chain": "[{'name': 'reverb', 'params': {'room_size': 0.35, 'damping': 0.55, 'width': 0.35, 'mix_ratio': 0.8}}, {'name': 'equalizer', 'params': {'low_gain_db': 5.0, 'low_cutoff_freq': 110.0, 'low_q_factor': 1.0, 'mid_gain_db': -3.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 1.0, 'high_gain_db': -5.0, 'high_cutoff_freq': 7000.0, 'high_q_factor': 2.5}}, {'name': 'panner', 'params': {'pan': -0.2}}, {'name': 'delay', 'params': {'delay_seconds': 0.02, 'feedback': 0.25, 'mix_ratio': 0.8}}, {'name': 'compressor', 'params': {'threshold_db': -14.0, 'ratio': 2.5, 'attack_ms': 5.0, 'release_ms': 50.0}}, {'name': 'distortion', 'params': {'drive_db': 10.0}}, {'name': 'stereo_widener', 'params': {'width': 1.3}}, {'name': 'gain', 'params': {'gain_db': -6.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio that contains Rock kick drum sounds. Can you tell me the mixing style of the reference audio and the audio effect parameters used?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the effects are ordered as gain, distortion, compressor, equalizer, panner, delay, reverb, and stereo widener. Step 2. The FX parameter prediction plan involves boosting low frequencies with a gain stage, adding harmonic content with distortion, applying compression to control dynamics, shaping the tone with the equalizer, positioning the sound in the stereo field with the panner, creating subtle echoes with delay, adding spatial depth with reverb, and enhancing the stereo image with a stereo widener.",
+            "tools": [
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.35,
+                        "damping": 0.55,
+                        "width": 0.35,
+                        "mix_ratio": 0.8
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 5.0,
+                        "low_cutoff_freq": 110.0,
+                        "low_q_factor": 1.0,
+                        "mid_gain_db": -3.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 1.0,
+                        "high_gain_db": -5.0,
+                        "high_cutoff_freq": 7000.0,
+                        "high_q_factor": 2.5
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.2
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.02,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.8
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -14.0,
+                        "ratio": 2.5,
+                        "attack_ms": 5.0,
+                        "release_ms": 50.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 10.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.3
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -6.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the Rock kick drum uses a structured chain: gain, distortion, compressor, equalizer, panner, delay, reverb, and stereo widener. The kick is boosted in low frequencies for punch, slightly rolled off in mid and high frequencies for clarity, and enhanced with reverb and delay for depth and space. The stereo widener adds width, while the pan slightly shifts it to the left."
+        }
+    ]
+}

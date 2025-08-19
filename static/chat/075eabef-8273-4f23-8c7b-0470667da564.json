@@ -1,0 +1,35 @@
+{
+    "id": "075eabef-8273-4f23-8c7b-0470667da564",
+    "filename": "TablaBreakbeatScience_Vger_RAW_09_02",
+    "instrument": "tabla",
+    "genre": "Electronic/Fusion",
+    "fname": "TablaBreakbeatScience_Vger",
+    "fx_chain": "[{'name': 'stereo_widener', 'params': {'width': 1.4}}, {'name': 'delay', 'params': {'delay_seconds': 0.03, 'feedback': 0.25, 'mix_ratio': 0.2}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Electronic/Fusion tabla sounds. I want to know the mixing style and the audio effect parameters used in the reference audio."
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The existing chain includes a stereo_widener and a delay. Based on typical mixing practices for electronic/fusion tabla, the next likely effects would be a compressor to manage dynamic range, an equalizer to carve out space in the frequency spectrum, and a limiter for final level control. Step 2. Create an FX parameter prediction plan. The compressor would be set with a moderate threshold and ratio to tame peaks, with fast attack and slower release for natural dynamics. The equalizer would boost high frequencies for clarity and possibly cut low frequencies to reduce muddiness. The limiter would be set with a ceiling just below 0 dBFS to ensure the mix is loud without clipping.",
+            "tools": [
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.03,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.2
+                    }
+                }
+            ],
+            "content": "The mixing style for the Electronic/Fusion tabla sounds likely includes a stereo widener and a short delay. The stereo widener increases the width of the sound for a more spacious feel, and the delay adds subtle depth and rhythm without overpowering the original sound."
+        }
+    ]
+}

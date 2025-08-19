@@ -1,0 +1,55 @@
+{
+    "id": "69505a3a-955e-4066-a8fb-36d2b4c7b2d1",
+    "filename": "TablaBreakbeatScience_Scorpio_RAW_01_02",
+    "instrument": "drum machine",
+    "genre": "Electronic/Fusion",
+    "fname": "TablaBreakbeatScience_Scorpio",
+    "fx_chain": "[{'name': 'gain', 'params': {'gain_db': -2.0}}, {'name': 'stereo_widener', 'params': {'width': 1.2}}, {'name': 'delay', 'params': {'delay_seconds': 0.02, 'feedback': 0.25, 'mix_ratio': 0.4}}, {'name': 'equalizer', 'params': {'low_gain_db': -6.0, 'low_cutoff_freq': 120.0, 'low_q_factor': 1.5, 'mid_gain_db': 4.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 2.0, 'high_gain_db': -1.0, 'high_cutoff_freq': 6500.0, 'high_q_factor': 3.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Electronic/Fusion drum machine sounds. Can you tell me the mixing style and the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The chain includes gain, stereo_widener, delay, and equalizer effects. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For the gain, reduce the overall level slightly to allow headroom. Use the stereo_widener to create a broader stereo image. Apply a short delay with moderate feedback and mix to add rhythmic depth. Use the equalizer to cut low frequencies for clarity, boost mid-range for presence, and slightly reduce high frequencies to minimize harshness.",
+            "tools": [
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -2.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.02,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -6.0,
+                        "low_cutoff_freq": 120.0,
+                        "low_q_factor": 1.5,
+                        "mid_gain_db": 4.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 2.0,
+                        "high_gain_db": -1.0,
+                        "high_cutoff_freq": 6500.0,
+                        "high_q_factor": 3.0
+                    }
+                }
+            ],
+            "content": "The mixing style emphasizes clarity and punch for the drum machine elements. The plugin chain includes a gain stage to reduce overall level, a stereo widener to enhance the spatial width, a short delay for rhythmic depth, and an equalizer to shape the frequency balance. The EQ cuts low frequencies for clarity, boosts mid-range for presence, and slightly attenuates harsh high frequencies."
+        }
+    ]
+}

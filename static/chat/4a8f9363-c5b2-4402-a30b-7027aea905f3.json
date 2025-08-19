@@ -1,0 +1,78 @@
+{
+    "id": "4a8f9363-c5b2-4402-a30b-7027aea905f3",
+    "filename": "FilthyBird_IdLikeToKnow_RAW_07_01",
+    "instrument": "distorted electric guitar",
+    "genre": "Rock",
+    "fname": "FilthyBird_IdLikeToKnow",
+    "fx_chain": "[{'name': 'panner', 'params': {'pan': 0.5}}, {'name': 'compressor', 'params': {'threshold_db': -15.0, 'ratio': 1.5, 'attack_ms': 15.0, 'release_ms': 150.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.06, 'feedback': 0.25, 'mix_ratio': 0.9}}, {'name': 'gain', 'params': {'gain_db': 4.0}}, {'name': 'limiter', 'params': {'threshold_db': -6.0, 'release_ms': 75.0}}, {'name': 'stereo_widener', 'params': {'width': 1.3}}, {'name': 'reverb', 'params': {'room_size': 0.4, 'damping': 0.4, 'width': 0.35, 'mix_ratio': 0.8}}, {'name': 'distortion', 'params': {'drive_db': 9.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock distorted electric guitar sounds. Can you help me identify the mixing style and suggest the audio effect parameters used in the reference?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. Based on the reference audio, the signal chain likely includes: distortion for tone, compressor for dynamics, gain for level, panner for stereo positioning, stereo widener for width, reverb for depth, delay for echoes, and limiter for final output control. Step 2. The distortion drive should be moderate for rock grit. The compressor threshold should be set to catch peaks with a low ratio. The gain should be slightly boosted. Panning should be centered or slightly off-center. The stereo widener should increase width without causing phase issues. Reverb should be short with low mix, and delay should have a subtle feedback and mix. The limiter threshold should prevent clipping with a moderate release.",
+            "tools": [
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.5
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -15.0,
+                        "ratio": 1.5,
+                        "attack_ms": 15.0,
+                        "release_ms": 150.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.06,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.9
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 4.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -6.0,
+                        "release_ms": 75.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.3
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.4,
+                        "damping": 0.4,
+                        "width": 0.35,
+                        "mix_ratio": 0.8
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 9.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the Rock distorted electric guitar typically includes distortion for tone, compression for dynamic control, reverb for depth, delay for space, and stereo widening for width. The signal chain starts with a distortion plugin to add grit, followed by a compressor to even out the dynamics. Gain is applied to boost the signal, then a panner for stereo placement. A stereo widener is used to enhance the spatial feel, followed by a short reverb and a subtle delay. A limiter ensures the final output stays within desired levels."
+        }
+    ]
+}

@@ -1,0 +1,63 @@
+{
+    "id": "6c1c5156-37d6-4d11-b51b-bc279483e7fa",
+    "filename": "CatMartino_IPromise_RAW_10_04",
+    "instrument": "electronic organ",
+    "genre": "Electronic/Fusion",
+    "fname": "CatMartino_IPromise",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 8.0}}, {'name': 'gain', 'params': {'gain_db': -4.0}}, {'name': 'panner', 'params': {'pan': 0.4}}, {'name': 'reverb', 'params': {'room_size': 0.5, 'damping': 0.55, 'width': 0.4, 'mix_ratio': 0.4}}, {'name': 'delay', 'params': {'delay_seconds': 0.14, 'feedback': 0.01, 'mix_ratio': 0.3}}, {'name': 'limiter', 'params': {'threshold_db': -10.0, 'release_ms': 100.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with electronic/fusion electronic organ sounds. Can you tell me the mixing style used and the audio effect parameters applied to it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are: distortion for harmonic enhancement, gain for level adjustment, panner for stereo placement, reverb for depth, delay for spatial texture, and limiter for dynamic control. Step 2. The FX parameter prediction plan includes using moderate distortion drive to add warmth without over-saturation, a small gain reduction to balance the signal, a panned position to widen the stereo image, reverb with moderate room size and mix to add space without muddying the track, a short delay with low feedback for subtle echo, and a limiter with a moderate threshold and fast release to avoid distortion while preventing peak levels.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 8.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -4.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.4
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.5,
+                        "damping": 0.55,
+                        "width": 0.4,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.14,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "release_ms": 100.0
+                    }
+                }
+            ],
+            "content": "The mixing style includes a light distortion drive for warmth, a slight gain reduction for level control, a panned position for stereo width, subtle reverb for depth, a short delay for spatial texture, and a limiter to prevent clipping. This setup enhances the electronic organ's character while keeping it balanced in the mix."
+        }
+    ]
+}

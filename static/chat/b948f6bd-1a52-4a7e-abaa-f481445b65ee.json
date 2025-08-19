@@ -1,0 +1,80 @@
+{
+    "id": "b948f6bd-1a52-4a7e-abaa-f481445b65ee",
+    "filename": "MatthewEntwistle_DontYouEver_RAW_07_01",
+    "instrument": "male singer",
+    "genre": "Jazz",
+    "fname": "MatthewEntwistle_DontYouEver",
+    "fx_chain": "[{'name': 'panner', 'params': {'pan': -0.1}}, {'name': 'reverb', 'params': {'room_size': 0.4, 'damping': 0.4, 'width': 0.35, 'mix_ratio': 0.3}}, {'name': 'delay', 'params': {'delay_seconds': 0.01, 'feedback': 0.01, 'mix_ratio': 0.1}}, {'name': 'compressor', 'params': {'threshold_db': -11.0, 'ratio': 2.0, 'attack_ms': 22.0, 'release_ms': 25.0}}, {'name': 'limiter', 'params': {'threshold_db': -5.0, 'release_ms': 250.0}}, {'name': 'gain', 'params': {'gain_db': -6.0}}, {'name': 'equalizer', 'params': {'low_gain_db': -5.0, 'low_cutoff_freq': 60.0, 'low_q_factor': 0.5, 'mid_gain_db': 4.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 1.0, 'high_gain_db': 5.0, 'high_cutoff_freq': 5500.0, 'high_q_factor': 1.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Jazz male singer and want to know the mixing style. Can you provide the audio effect parameters used in this track?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The typical chain for a Jazz male singer would likely start with gain to set the input level, followed by equalization to shape the tone. Compression is then used to manage dynamics, followed by reverb and delay for spatial and time-based effects. Panning and stereo widening may be used to place the vocal in the mix, and a limiter is often applied at the end to prevent clipping. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Gain should be set to a level that ensures the vocal is neither too quiet nor too loud. The equalizer should boost mid and high frequencies for presence and clarity while cutting low frequencies to reduce muddiness. The compressor should use a moderate threshold and ratio with a fast attack and medium release to control dynamics without squashing the vocal. Reverb should use a medium room size with some damping to avoid a too-wet sound, while delay should be subtle with a short delay time and low feedback. Panning should be centered or slightly offset for stereo placement, and stereo widening should be used sparingly. The limiter should be set to a ceiling just below 0 dBFS to prevent clipping.",
+            "tools": [
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.1
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.4,
+                        "damping": 0.4,
+                        "width": 0.35,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.01,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.1
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -11.0,
+                        "ratio": 2.0,
+                        "attack_ms": 22.0,
+                        "release_ms": 25.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -5.0,
+                        "release_ms": 250.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -6.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -5.0,
+                        "low_cutoff_freq": 60.0,
+                        "low_q_factor": 0.5,
+                        "mid_gain_db": 4.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 1.0,
+                        "high_gain_db": 5.0,
+                        "high_cutoff_freq": 5500.0,
+                        "high_q_factor": 1.0
+                    }
+                }
+            ],
+            "content": "The mixing style uses a panner for slight left positioning, reverb for depth with a small room size, and a subtle delay for time-based texture. A compressor adds dynamic control with a soft ratio, while a limiter prevents clipping. Gain reduces overall volume slightly. The equalizer boosts mid and high frequencies for clarity and presence, and cuts low frequencies to reduce muddiness."
+        }
+    ]
+}

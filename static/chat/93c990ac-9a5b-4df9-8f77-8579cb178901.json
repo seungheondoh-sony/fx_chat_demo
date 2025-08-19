@@ -1,0 +1,71 @@
+{
+    "id": "93c990ac-9a5b-4df9-8f77-8579cb178901",
+    "filename": "StrandOfOaks_Spacestation_RAW_03_04",
+    "instrument": "kick drum",
+    "genre": "Pop",
+    "fname": "StrandOfOaks_Spacestation",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': 1.0, 'low_cutoff_freq': 70.0, 'low_q_factor': 3.0, 'mid_gain_db': -6.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 2.5, 'high_gain_db': 2.0, 'high_cutoff_freq': 5000.0, 'high_q_factor': 1.0}}, {'name': 'panner', 'params': {'pan': -0.3}}, {'name': 'delay', 'params': {'delay_seconds': 0.11, 'feedback': 0.25, 'mix_ratio': 0.9}}, {'name': 'stereo_widener', 'params': {'width': 1.4}}, {'name': 'compressor', 'params': {'threshold_db': -15.0, 'ratio': 1.5, 'attack_ms': 26.0, 'release_ms': 25.0}}, {'name': 'limiter', 'params': {'threshold_db': -8.0, 'release_ms': 75.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio that features a Pop kick drum sound, and I want to understand its mixing style. Can you provide the audio effect parameters used in the reference audio?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the identified category and order of audio effects in the chain are: Equalizer, Panner, Delay, Stereo Widener, Compressor, and Limiter. Step 2. Create an FX parameter prediction plan: The Equalizer will focus on enhancing the low-end, reducing mids, and boosting highs for clarity. The Panner will adjust the stereo placement slightly. The Delay will add subtle depth with short delay times and low feedback. The Stereo Widener will increase the stereo image. The Compressor will gently control dynamics with a medium threshold and ratio. The Limiter will ensure the final output remains within a consistent loudness range.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 1.0,
+                        "low_cutoff_freq": 70.0,
+                        "low_q_factor": 3.0,
+                        "mid_gain_db": -6.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 2.5,
+                        "high_gain_db": 2.0,
+                        "high_cutoff_freq": 5000.0,
+                        "high_q_factor": 1.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.3
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.11,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.9
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -15.0,
+                        "ratio": 1.5,
+                        "attack_ms": 26.0,
+                        "release_ms": 25.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -8.0,
+                        "release_ms": 75.0
+                    }
+                }
+            ],
+            "content": "The reference audio uses a typical chain for a Pop kick drum. It starts with an Equalizer to boost low-end (70 Hz, +1 dB), cut mids (750 Hz, -6 dB), and enhance high frequencies (5 kHz, +2 dB). The Panner slightly shifts the kick to the left (-0.3). A Delay adds subtle depth (110 ms, 25% feedback, 90% mix). A Stereo Widener increases the spatial width (1.4). A Compressor gently tames dynamics (-15 dB threshold, 1.5 ratio). Finally, a Limiter ensures consistent loudness (-8 dB threshold, 75 ms release)."
+        }
+    ]
+}

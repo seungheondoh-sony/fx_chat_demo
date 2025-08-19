@@ -1,0 +1,36 @@
+{
+    "id": "8a77976a-7211-4325-ab91-b71d06367fea",
+    "filename": "DeadMilkmen_PrisonersCinema_RAW_05_01",
+    "instrument": "shaker",
+    "genre": "Rock",
+    "fname": "DeadMilkmen_PrisonersCinema",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -20.0, 'ratio': 3.5, 'attack_ms': 155.0, 'release_ms': 300.0}}, {'name': 'panner', 'params': {'pan': 0.8}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock shaker sounds, and I want to know the mixing style and audio effect parameters used in it. Can you help me with that?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. Based on typical mixing practices for Rock shaker sounds, the likely effect chain includes gain for level adjustment, equalizer for tonal shaping, distortion for harmonic richness, compressor for dynamic control, reverb for spatial depth, delay for echo effects, stereo_widener for stereo imaging, and limiter for final level control.\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Gain should be set to a moderate level to bring the track to a consistent volume. The equalizer may cut low frequencies to avoid muddiness and boost mid or high frequencies for clarity. Distortion can be applied subtly to add warmth. The compressor should have a moderate threshold, a ratio that controls dynamics without squashing, a fast attack to catch transients, and a medium release to allow natural decay. Reverb should use a small to medium room size with low damping for a natural ambience. Delay can be set to short time with moderate feedback and mix to add depth. Stereo widener can be used to enhance the stereo field slightly. Finally, a limiter should be set just below 0 dB to prevent clipping.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "ratio": 3.5,
+                        "attack_ms": 155.0,
+                        "release_ms": 300.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.8
+                    }
+                }
+            ],
+            "content": "To match the mixing style of your reference audio with Rock shaker sounds, a compressor is applied first to control dynamics, with a threshold of -20 dB, a ratio of 3.5:1, an attack time of 155 ms, and a release time of 300 ms. Next, a panner is used to position the sound slightly to the right with a pan value of 0.8."
+        }
+    ]
+}

@@ -1,0 +1,57 @@
+{
+    "id": "b450bcbf-0159-4f35-91eb-8287aa033e1e",
+    "filename": "Grants_PunchDrunk_RAW_03_01",
+    "instrument": "male rapper",
+    "genre": "Rap",
+    "fname": "Grants_PunchDrunk",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -35.0, 'ratio': 4.0, 'attack_ms': 20.0, 'release_ms': 300.0}}, {'name': 'limiter', 'params': {'threshold_db': -10.0, 'release_ms': 950.0}}, {'name': 'stereo_widener', 'params': {'width': 0.6}}, {'name': 'distortion', 'params': {'drive_db': 16.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.25, 'feedback': 0.01, 'mix_ratio': 1.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio track of a male rapper performing Rap. I want to know the mixing style used for this audio. Can you provide the audio effect parameters that might be used for it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The typical mixing order for a rap vocal track might be: gain to set the input level, distortion for saturation, compressor to manage dynamics, equalizer for tonal shaping, delay for rhythmic spacing, reverb for depth, stereo widener to enhance spatiality, and limiter to ensure final output levels are controlled. Step 2. Create an FX parameter prediction plan. Start with a moderate gain to ensure a clean signal path. Apply low-to-mid drive distortion to add warmth and grit. Set the compressor with a medium threshold and ratio to tame dynamics without over-compression. Use the equalizer to boost mids for vocal clarity and cut lows to reduce rumble. Add a short delay with low feedback for subtle rhythmic effects. Apply a reverb with small room size and low mix for a natural sense of space. Use the stereo widener moderately to enhance the stereo image. Finally, set a limiter with a ceiling just below 0dBFS to prevent clipping.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -35.0,
+                        "ratio": 4.0,
+                        "attack_ms": 20.0,
+                        "release_ms": 300.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "release_ms": 950.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.6
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 16.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.25,
+                        "feedback": 0.01,
+                        "mix_ratio": 1.0
+                    }
+                }
+            ],
+            "content": "The suggested plugin chain includes a compressor to control dynamics, a limiter for peak control, a stereo widener for spatial depth, light distortion for added grit, and a short delay for subtle timing effects. These settings are commonly used in Rap mixing to enhance vocal presence and clarity."
+        }
+    ]
+}

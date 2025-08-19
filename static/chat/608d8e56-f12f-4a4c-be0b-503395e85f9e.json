@@ -1,0 +1,57 @@
+{
+    "id": "608d8e56-f12f-4a4c-be0b-503395e85f9e",
+    "filename": "AimeeNorwich_Flying_RAW_01_05",
+    "instrument": "toms",
+    "genre": "World/Folk",
+    "fname": "AimeeNorwich_Flying",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.19, 'feedback': 0.01, 'mix_ratio': 0.4}}, {'name': 'reverb', 'params': {'room_size': 0.45, 'damping': 0.35, 'width': 0.45, 'mix_ratio': 0.6}}, {'name': 'panner', 'params': {'pan': -0.1}}, {'name': 'distortion', 'params': {'drive_db': 7.0}}, {'name': 'limiter', 'params': {'threshold_db': -2.0, 'release_ms': 100.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio that includes World/Folk toms sounds. Can you help me identify the mixing style and provide the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. Based on the reference audio, the typical effect chain for World/Folk toms includes gain for initial level setting, distortion for warmth and character, panning for stereo positioning, delay for subtle spatial depth, reverb for ambiance, and a limiter for final dynamic control. Step 2. For the gain, set a moderate level to avoid clipping. Apply light distortion to enhance the toms' organic texture. Use a slight left pan to place the sound in the stereo field. Set a short delay with low feedback for a natural echo. Use a medium reverb with a balanced mix to add a sense of space. Finally, apply a limiter to ensure consistent output levels and protect against peaks.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.19,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.45,
+                        "damping": 0.35,
+                        "width": 0.45,
+                        "mix_ratio": 0.6
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.1
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 7.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -2.0,
+                        "release_ms": 100.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the reference audio includes a delay with a short delay time and low feedback for subtle spatial depth, a medium-sized reverb to add natural ambiance, a slight left pan for stereo placement, light distortion for added warmth, and a limiter to control dynamics and prevent clipping."
+        }
+    ]
+}

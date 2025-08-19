@@ -1,0 +1,83 @@
+{
+    "id": "d1277990-ea8c-44df-997d-7ff24cabc3d4",
+    "filename": "Lushlife_ToynbeeSuite_RAW_26_01",
+    "instrument": "male rapper",
+    "genre": "Rap",
+    "fname": "Lushlife_ToynbeeSuite",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.12, 'feedback': 0.01, 'mix_ratio': 0.4}}, {'name': 'equalizer', 'params': {'low_gain_db': -6.0, 'low_cutoff_freq': 110.0, 'low_q_factor': 0.5, 'mid_gain_db': 5.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 1.5, 'high_gain_db': 6.0, 'high_cutoff_freq': 4500.0, 'high_q_factor': 3.0}}, {'name': 'limiter', 'params': {'threshold_db': -10.0, 'release_ms': 225.0}}, {'name': 'gain', 'params': {'gain_db': 4.0}}, {'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.3, 'width': 0.35, 'mix_ratio': 0.4}}, {'name': 'panner', 'params': {'pan': -0.1}}, {'name': 'stereo_widener', 'params': {'width': 1.1}}, {'name': 'distortion', 'params': {'drive_db': 3.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with a male rap vocal track. Can you tell me the audio effect parameters used in the track? I'm a beginner and want to understand the mixing style."
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The plugin chain starts with a gain adjustment, followed by equalization to shape the vocal tone, then distortion for warmth, stereo widening, panning, reverb for depth, delay for subtle echoes, and a limiter to control peak levels.\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. The gain should be used to raise the vocal level slightly. The equalizer should cut low frequencies to reduce muddiness, boost mid frequencies for clarity, and enhance high frequencies for presence. Distortion should be used subtly for added character. The stereo widener can be set to a moderate value to enhance the stereo image without overdoing it. Panning can be set slightly to the left to create space in the mix. Reverb should be set to a small room size with low mix for a subtle sense of space. Delay should have a short delay time and low feedback for a natural echo effect. The limiter should be set to prevent the vocal from exceeding a safe level with a moderate release time.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.12,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -6.0,
+                        "low_cutoff_freq": 110.0,
+                        "low_q_factor": 0.5,
+                        "mid_gain_db": 5.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 1.5,
+                        "high_gain_db": 6.0,
+                        "high_cutoff_freq": 4500.0,
+                        "high_q_factor": 3.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -10.0,
+                        "release_ms": 225.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 4.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.3,
+                        "width": 0.35,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.1
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 3.0
+                    }
+                }
+            ],
+            "content": "The plugin chain starts with a gain boost of 4 dB to increase the vocal level. Next, an equalizer cuts low frequencies below 110 Hz, boosts mids at 750 Hz for clarity, and adds high-frequency presence at 4.5 kHz. A light distortion of 3 dB adds subtle warmth. A stereo widener slightly increases the stereo field. Reverb and delay are added with low mix ratios for subtle space and depth. A limiter ensures the vocal doesn't exceed -10 dB. The vocal is panned slightly left."
+        }
+    ]
+}

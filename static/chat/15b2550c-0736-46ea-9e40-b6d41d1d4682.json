@@ -1,0 +1,43 @@
+{
+    "id": "15b2550c-0736-46ea-9e40-b6d41d1d4682",
+    "filename": "StrandOfOaks_Spacestation_RAW_03_04",
+    "instrument": "kick drum",
+    "genre": "Pop",
+    "fname": "StrandOfOaks_Spacestation",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.15, 'feedback': 0.25, 'mix_ratio': 0.8}}, {'name': 'equalizer', 'params': {'low_gain_db': 6.0, 'low_cutoff_freq': 110.0, 'low_q_factor': 0.5, 'mid_gain_db': -3.0, 'mid_cutoff_freq': 1000.0, 'mid_q_factor': 2.5, 'high_gain_db': 4.0, 'high_cutoff_freq': 5500.0, 'high_q_factor': 2.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference Pop kick drum sound, and I want to know the mixing style and the audio effect parameters used in it. Can you provide the settings and explain the processing steps?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The typical mixing order for a kick drum includes gain control, equalization, distortion (if needed), compression, spatial effects like reverb or delay, and a limiter for final level control. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Start with gain to set a proper input level, then use the equalizer to carve out the frequency space, apply distortion for warmth or aggression, use compression to control dynamics, add delay for depth, and finally a limiter to ensure the kick sits well in the mix.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.15,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.8
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 6.0,
+                        "low_cutoff_freq": 110.0,
+                        "low_q_factor": 0.5,
+                        "mid_gain_db": -3.0,
+                        "mid_cutoff_freq": 1000.0,
+                        "mid_q_factor": 2.5,
+                        "high_gain_db": 4.0,
+                        "high_cutoff_freq": 5500.0,
+                        "high_q_factor": 2.0
+                    }
+                }
+            ],
+            "content": "The processing chain includes a delay plugin with a short 0.15-second delay time, 25% feedback, and 80% mix ratio to add subtle spatial depth. An equalizer is used next to boost low frequencies at 110Hz by 6dB with a broad Q, cut mid-range at 1000Hz by 3dB with a narrow Q for clarity, and boost high frequencies at 5500Hz by 4dB for brightness."
+        }
+    ]
+}

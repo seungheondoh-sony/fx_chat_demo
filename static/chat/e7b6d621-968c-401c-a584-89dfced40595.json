@@ -1,0 +1,72 @@
+{
+    "id": "e7b6d621-968c-401c-a584-89dfced40595",
+    "filename": "MusicDelta_Disco_RAW_03_01",
+    "instrument": "clean electric guitar",
+    "genre": "Pop",
+    "fname": "MusicDelta_Disco",
+    "fx_chain": "[{'name': 'panner', 'params': {'pan': -0.5}}, {'name': 'stereo_widener', 'params': {'width': 1.1}}, {'name': 'delay', 'params': {'delay_seconds': 0.14, 'feedback': 0.25, 'mix_ratio': 0.8}}, {'name': 'reverb', 'params': {'room_size': 0.55, 'damping': 0.35, 'width': 0.45, 'mix_ratio': 0.2}}, {'name': 'compressor', 'params': {'threshold_db': -16.0, 'ratio': 3.0, 'attack_ms': 18.0, 'release_ms': 75.0}}, {'name': 'gain', 'params': {'gain_db': 1.0}}, {'name': 'limiter', 'params': {'threshold_db': -5.0, 'release_ms': 200.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with a Pop clean electric guitar sound. Can you tell me the mixing style and the audio effect parameters used to achieve this sound?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The effect order is gain, compressor, panner, stereo_widener, delay, reverb, limiter. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Start with a small gain boost to bring the signal up, use light compression with a moderate threshold and ratio to control dynamics, pan the guitar slightly left for stereo placement, widen the stereo image to add space, apply a short delay with low feedback for subtle echoes, add a room-style reverb with a low mix to enhance depth, and finish with a limiter to ensure the signal doesn't clip.",
+            "tools": [
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.5
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.1
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.14,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.8
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.55,
+                        "damping": 0.35,
+                        "width": 0.45,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -16.0,
+                        "ratio": 3.0,
+                        "attack_ms": 18.0,
+                        "release_ms": 75.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 1.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -5.0,
+                        "release_ms": 200.0
+                    }
+                }
+            ],
+            "content": "The mixing style includes panning the guitar slightly left, widening the stereo image, adding a short delay with moderate feedback, a subtle room-style reverb, light compression for dynamic control, a small gain boost, and a limiter to prevent clipping. These settings create a clean, spacious, and balanced Pop electric guitar sound."
+        }
+    ]
+}

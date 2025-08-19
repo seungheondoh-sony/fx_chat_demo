@@ -1,0 +1,28 @@
+{
+    "id": "986c991d-4ccc-4eab-9c12-a383de4046e1",
+    "filename": "FilthyBird_IdLikeToKnow_RAW_07_01",
+    "instrument": "distorted electric guitar",
+    "genre": "Rock",
+    "fname": "FilthyBird_IdLikeToKnow",
+    "fx_chain": "[{'name': 'limiter', 'params': {'threshold_db': -18.0, 'release_ms': 150.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock distorted electric guitar sounds. Can you help me determine the mixing style and provide the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. Do not specify exact values. The typical chain for a distorted electric guitar is: gain, distortion, equalizer, compressor, delay, reverb, stereo widener, panner, and limiter.\\n\\nStep 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. Start with a slight gain boost to set the level. Apply distortion with moderate drive to add harmonics and character. Use EQ to carve out space in the low and high frequencies, and boost the mids for presence. Apply compression to even out dynamics with a fast attack and a medium release. Add a subtle delay with short time and low feedback for depth. Use reverb with a small room size and low mix for a sense of space. Adjust stereo widener slightly to enhance width. Pan the guitar to a side position for stereo imaging. Finally, apply a limiter to control the output level and prevent clipping.",
+            "tools": [
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -18.0,
+                        "release_ms": 150.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the distorted electric guitar typically includes a chain of distortion, EQ, and compression, followed by a limiter to control peaks. A limiter with a threshold of -18 dB and a release time of 150 ms is used here to ensure loudness without clipping. This setup helps preserve the dynamic range while maintaining clarity and punch in the mix."
+        }
+    ]
+}

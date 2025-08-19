@@ -1,0 +1,72 @@
+{
+    "id": "29564fa8-b088-4468-a7a7-c27bd0f15867",
+    "filename": "MusicDelta_FusionJazz_RAW_06_01",
+    "instrument": "trumpet",
+    "genre": "Jazz",
+    "fname": "MusicDelta_FusionJazz",
+    "fx_chain": "[{'name': 'panner', 'params': {'pan': -0.1}}, {'name': 'stereo_widener', 'params': {'width': 0.6}}, {'name': 'compressor', 'params': {'threshold_db': -20.0, 'ratio': 4.5, 'attack_ms': 340.0, 'release_ms': 250.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.3, 'feedback': 0.25, 'mix_ratio': 0.4}}, {'name': 'reverb', 'params': {'room_size': 0.05, 'damping': 0.85, 'width': 0.05, 'mix_ratio': 0.2}}, {'name': 'gain', 'params': {'gain_db': 8.0}}, {'name': 'limiter', 'params': {'threshold_db': -17.0, 'release_ms': 400.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Jazz trumpet track. Can you tell me what mixing style it uses and provide the audio effect parameters?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain are: panner, stereo_widener, compressor, delay, reverb, gain, limiter. Step 2. Create an FX parameter prediction plan: The panner slightly shifts the trumpet to the left, so the pan value should be around -0.1. The stereo_widener increases stereo width to 60%, so the width parameter is set to 0.6. The compressor controls dynamics with a threshold around -20 dB and a moderate ratio of 4.5:1, with a slower attack and medium release time for natural sound. The delay is short (0.3 seconds) with low feedback and a balanced mix ratio. The reverb uses a small room size, high damping, and a low mix ratio for subtle depth. The gain increases overall level moderately. The limiter sets a ceiling to prevent clipping with a release time that allows smooth recovery.",
+            "tools": [
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.1
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.6
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "ratio": 4.5,
+                        "attack_ms": 340.0,
+                        "release_ms": 250.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.3,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.05,
+                        "damping": 0.85,
+                        "width": 0.05,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 8.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -17.0,
+                        "release_ms": 400.0
+                    }
+                }
+            ],
+            "content": "The mixing style for the Jazz trumpet track uses a standard post-production signal chain. It begins with panning to the left slightly (-0.1), followed by stereo widening (60%). A compressor controls dynamics with a threshold of -20 dB and a 4.5:1 ratio. A short delay of 0.3 seconds with light feedback is added for texture, and a subtle reverb with a small room size and high damping adds presence. The overall level is increased by 8 dB, and a limiter at -17 dB prevents clipping."
+        }
+    ]
+}

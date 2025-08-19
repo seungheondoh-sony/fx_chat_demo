@@ -1,0 +1,83 @@
+{
+    "id": "c7487074-2f01-4083-8d38-cdda0124a6e6",
+    "filename": "StrandOfOaks_Spacestation_RAW_03_04",
+    "instrument": "kick drum",
+    "genre": "Pop",
+    "fname": "StrandOfOaks_Spacestation",
+    "fx_chain": "[{'name': 'equalizer', 'params': {'low_gain_db': 5.0, 'low_cutoff_freq': 70.0, 'low_q_factor': 2.0, 'mid_gain_db': 2.0, 'mid_cutoff_freq': 250.0, 'mid_q_factor': 2.0, 'high_gain_db': 3.0, 'high_cutoff_freq': 6500.0, 'high_q_factor': 2.5}}, {'name': 'compressor', 'params': {'threshold_db': -15.0, 'ratio': 2.0, 'attack_ms': 8.0, 'release_ms': 125.0}}, {'name': 'panner', 'params': {'pan': 0.0}}, {'name': 'stereo_widener', 'params': {'width': 1.2}}, {'name': 'distortion', 'params': {'drive_db': 7.0}}, {'name': 'gain', 'params': {'gain_db': -5.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.07, 'feedback': 0.25, 'mix_ratio': 0.5}}, {'name': 'limiter', 'params': {'threshold_db': -8.0, 'release_ms': 150.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Pop kick drum sound. Can you tell me what audio effects and parameters might be used in this sound?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the typical effect chain for a Pop kick drum likely follows this order: equalizer for tonal shaping, compressor for dynamic range control, distortion for harmonic content, panner for positioning, stereo_widener for spatial width, delay for depth, gain for final level adjustment, and limiter for peak control. Step 2. The parameter prediction plan will involve boosting low frequencies with the equalizer, applying moderate compression with a fast attack and medium release, adding subtle distortion for warmth, centering the panning, widening the stereo field slightly, using a short delay with low feedback for subtle depth, adjusting the gain to sit in the mix, and setting a limiter threshold just above the peak levels to avoid clipping.",
+            "tools": [
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 5.0,
+                        "low_cutoff_freq": 70.0,
+                        "low_q_factor": 2.0,
+                        "mid_gain_db": 2.0,
+                        "mid_cutoff_freq": 250.0,
+                        "mid_q_factor": 2.0,
+                        "high_gain_db": 3.0,
+                        "high_cutoff_freq": 6500.0,
+                        "high_q_factor": 2.5
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -15.0,
+                        "ratio": 2.0,
+                        "attack_ms": 8.0,
+                        "release_ms": 125.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 7.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -5.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.07,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.5
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -8.0,
+                        "release_ms": 150.0
+                    }
+                }
+            ],
+            "content": "The kick drum likely uses an equalizer to enhance low frequencies for punch, a compressor for dynamic control, and a limiter to prevent clipping. Additional effects like a subtle delay, stereo widening, and a touch of distortion may add depth and character."
+        }
+    ]
+}

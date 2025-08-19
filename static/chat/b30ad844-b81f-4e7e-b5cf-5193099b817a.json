@@ -1,0 +1,44 @@
+{
+    "id": "b30ad844-b81f-4e7e-b5cf-5193099b817a",
+    "filename": "Grants_PunchDrunk_RAW_03_01",
+    "instrument": "male rapper",
+    "genre": "Rap",
+    "fname": "Grants_PunchDrunk",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.3, 'feedback': 0.25, 'mix_ratio': 0.4}}, {'name': 'gain', 'params': {'gain_db': 10.0}}, {'name': 'reverb', 'params': {'room_size': 0.4, 'damping': 0.45, 'width': 0.2, 'mix_ratio': 1.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with a male rapper's voice. Can you tell me what audio effects and parameters were used in the mix?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. Based on the reference audio, the typical post-production chain for a male rapper's voice would likely include: gain to adjust volume, distortion for warmth or grit, compressor to control dynamics, equalizer to shape the tone, reverb for depth, delay for echo, limiter for final level control, panner for stereo positioning, and stereo widener to enhance spatiality. Step 2. For FX parameter prediction, the gain should be adjusted to an optimal level without clipping; distortion may be used lightly to add character; the compressor should target a moderate threshold and ratio with fast attack and slower release to control dynamics; the equalizer can boost low-mid frequencies for body and cut harsh highs; reverb should be set to a small-to-medium room with low mix to avoid muddiness; delay can have a short time and low feedback for subtle echoes; limiter should be set to prevent peaks while maintaining headroom; panning may center the voice; and stereo widening should be minimal to keep the vocal focused.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.3,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 10.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.4,
+                        "damping": 0.45,
+                        "width": 0.2,
+                        "mix_ratio": 1.0
+                    }
+                }
+            ],
+            "content": "The mix includes a delay with 0.3 seconds delay time, 25% feedback, and 40% mix ratio for subtle repetition. A gain boost of 10 dB was applied to increase volume. Reverb with a small room size (0.4), moderate damping (0.45), narrow width (0.2), and full mix (100%) was added for depth."
+        }
+    ]
+}

@@ -1,0 +1,59 @@
+{
+    "id": "b1d4bbf8-1b5c-4d13-85eb-4b904c16eae6",
+    "filename": "DeadMilkmen_PrisonersCinema_RAW_05_01",
+    "instrument": "shaker",
+    "genre": "Rock",
+    "fname": "DeadMilkmen_PrisonersCinema",
+    "fx_chain": "[{'name': 'reverb', 'params': {'room_size': 0.55, 'damping': 0.2, 'width': 0.1, 'mix_ratio': 0.3}}, {'name': 'stereo_widener', 'params': {'width': 0.6}}, {'name': 'delay', 'params': {'delay_seconds': 0.2, 'feedback': 0.01, 'mix_ratio': 0.4}}, {'name': 'panner', 'params': {'pan': 0.5}}, {'name': 'compressor', 'params': {'threshold_db': -15.0, 'ratio': 4.5, 'attack_ms': 425.0, 'release_ms': 650.0}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Rock shaker sounds. Can you tell me what audio effect parameters I should use to match the mixing style of the reference audio?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1: From the reference audio, identify the category and order of audio effects in the chain. The effect chain likely follows the order: gain, equalizer, distortion, compressor, panner, delay, reverb, stereo_widener, limiter. Step 2: Create an FX parameter prediction plan. Start with a slight gain boost to set the level, use the equalizer to carve out the low frequencies and enhance the mid-highs for clarity, add a moderate amount of distortion for harmonic richness, apply compression to tame dynamics with a fast attack and slow release, pan the sound to the right, use a short delay for subtle echo, add reverb with a medium room size and low damping for depth, widen the stereo field slightly, and finish with a limiter to prevent clipping and ensure consistent output levels.",
+            "tools": [
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.55,
+                        "damping": 0.2,
+                        "width": 0.1,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.6
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.2,
+                        "feedback": 0.01,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.5
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -15.0,
+                        "ratio": 4.5,
+                        "attack_ms": 425.0,
+                        "release_ms": 650.0
+                    }
+                }
+            ],
+            "content": "The mixing style includes a reverb with a medium room size and low damping for subtle depth, a stereo widener to enhance spatial width, a short delay with low feedback for a slight echo effect, a panner to place the sound slightly to the right, and a compressor to control dynamics with a moderate threshold and release."
+        }
+    ]
+}

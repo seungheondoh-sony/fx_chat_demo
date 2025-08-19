@@ -1,0 +1,78 @@
+{
+    "id": "72955b49-3154-4bc7-ae62-d26708f403a8",
+    "filename": "PortStWillow_StayEven_RAW_03_06",
+    "instrument": "kick drum",
+    "genre": "Singer/Songwriter",
+    "fname": "PortStWillow_StayEven",
+    "fx_chain": "[{'name': 'panner', 'params': {'pan': 0.9}}, {'name': 'stereo_widener', 'params': {'width': 1.0}}, {'name': 'limiter', 'params': {'threshold_db': -20.0, 'release_ms': 450.0}}, {'name': 'gain', 'params': {'gain_db': -14.0}}, {'name': 'compressor', 'params': {'threshold_db': -20.0, 'ratio': 6.0, 'attack_ms': 435.0, 'release_ms': 1000.0}}, {'name': 'distortion', 'params': {'drive_db': 2.0}}, {'name': 'delay', 'params': {'delay_seconds': 0.3, 'feedback': 0.01, 'mix_ratio': 1.0}}, {'name': 'reverb', 'params': {'room_size': 0.7, 'damping': 0.6, 'width': 0.8, 'mix_ratio': 0.6}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio of a Singer/Songwriter track and want to match its mixing style. Can you help me find the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the plugin chain appears to be: gain \u2192 compressor \u2192 distortion \u2192 delay \u2192 reverb \u2192 stereo_widener \u2192 panner \u2192 limiter. This order ensures the signal is shaped, compressed, warmed, and spatially enhanced before being limited for final output. Step 2. For the FX parameter prediction plan: The gain is used to set a consistent starting level, so a moderate negative gain value is likely. The compressor is heavily active, so a low threshold and high ratio are expected. The distortion is subtle, so a low drive value is predicted. The delay is likely short with minimal feedback. The reverb has a moderate room size and mix. The stereo widener is neutral or slightly wide. The panner is set to a rightward position. The limiter is set to prevent clipping with a moderate threshold and release.",
+            "tools": [
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.9
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.0
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "release_ms": 450.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": -14.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -20.0,
+                        "ratio": 6.0,
+                        "attack_ms": 435.0,
+                        "release_ms": 1000.0
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 2.0
+                    }
+                },
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.3,
+                        "feedback": 0.01,
+                        "mix_ratio": 1.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.7,
+                        "damping": 0.6,
+                        "width": 0.8,
+                        "mix_ratio": 0.6
+                    }
+                }
+            ],
+            "content": "Here is a plugin chain that matches the mixing style of your reference audio: Gain adjustment (-14 dB) is first, followed by a Compressor (threshold -20 dB, ratio 6:1, attack 435 ms, release 1000 ms). A mild Distortion (2 dB drive) adds warmth, followed by a Delay (0.3 seconds, 1% feedback, full mix). Reverb is applied next (room size 0.7, damping 0.6, width 0.8, 60% mix), then a Stereo Widener (width 1.0), a Panner (pan 0.9), and a Limiter (threshold -20 dB, release 450 ms)."
+        }
+    ]
+}

@@ -1,0 +1,56 @@
+{
+    "id": "ced966f3-b676-4f35-83b5-964e76250b77",
+    "filename": "SecretMountains_HighHorse_RAW_07_04",
+    "instrument": "piano",
+    "genre": "Pop",
+    "fname": "SecretMountains_HighHorse",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 5.0}}, {'name': 'reverb', 'params': {'room_size': 0.3, 'damping': 0.4, 'width': 0.4, 'mix_ratio': 0.2}}, {'name': 'equalizer', 'params': {'low_gain_db': -5.0, 'low_cutoff_freq': 90.0, 'low_q_factor': 1.0, 'mid_gain_db': 1.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 3.0, 'high_gain_db': -5.0, 'high_cutoff_freq': 7500.0, 'high_q_factor': 1.5}}, {'name': 'stereo_widener', 'params': {'width': 1.4}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Pop piano sounds and I want to know the mixing style used. Can you tell me the audio effect parameters used for it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, identify the category and order of audio effects in the chain. The effects used are Distortion, Reverb, Equalizer, and Stereo Widener, applied in the order: Distortion \u2192 Reverb \u2192 Equalizer \u2192 Stereo Widener. Step 2. Create an FX parameter prediction plan that describes the general direction and approach for each effect's parameters without specifying exact values. For Distortion, a moderate drive is used to add subtle warmth. Reverb is applied with a small room size and low damping for a subtle sense of space. The Equalizer is used to cut lows and highs while boosting mid frequencies slightly for clarity. The Stereo Widener is set to a higher width to create a broader stereo image.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 5.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.3,
+                        "damping": 0.4,
+                        "width": 0.4,
+                        "mix_ratio": 0.2
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": -5.0,
+                        "low_cutoff_freq": 90.0,
+                        "low_q_factor": 1.0,
+                        "mid_gain_db": 1.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 3.0,
+                        "high_gain_db": -5.0,
+                        "high_cutoff_freq": 7500.0,
+                        "high_q_factor": 1.5
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.4
+                    }
+                }
+            ],
+            "content": "The mixing style uses a Distortion plugin for subtle drive, a Reverb plugin to add depth and space, an Equalizer to shape the frequency balance, and a Stereo Widener to enhance stereo imaging. These effects are applied in the order: Distortion \u2192 Reverb \u2192 Equalizer \u2192 Stereo Widener."
+        }
+    ]
+}

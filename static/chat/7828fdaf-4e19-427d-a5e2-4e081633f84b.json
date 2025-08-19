@@ -1,0 +1,78 @@
+{
+    "id": "7828fdaf-4e19-427d-a5e2-4e081633f84b",
+    "filename": "TablaBreakbeatScience_RockSteady_RAW_01_01",
+    "instrument": "drum machine",
+    "genre": "Electronic/Fusion",
+    "fname": "TablaBreakbeatScience_RockSteady",
+    "fx_chain": "[{'name': 'delay', 'params': {'delay_seconds': 0.1, 'feedback': 0.25, 'mix_ratio': 0.4}}, {'name': 'gain', 'params': {'gain_db': 10.0}}, {'name': 'compressor', 'params': {'threshold_db': -25.0, 'ratio': 2.0, 'attack_ms': 490.0, 'release_ms': 900.0}}, {'name': 'panner', 'params': {'pan': -0.5}}, {'name': 'limiter', 'params': {'threshold_db': -4.0, 'release_ms': 750.0}}, {'name': 'reverb', 'params': {'room_size': 0.55, 'damping': 0.5, 'width': 0.6, 'mix_ratio': 0.3}}, {'name': 'distortion', 'params': {'drive_db': 14.0}}, {'name': 'stereo_widener', 'params': {'width': 0.9}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio file with Electronic/Fusion drum machine sounds. Can you help me identify the mixing style and provide the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1: From the reference audio, identify the category and order of audio effects in the chain. The signal starts with a gain boost, followed by distortion for harmonic content, then a compressor to control dynamics, delay for depth, panning for stereo placement, reverb for ambience, stereo widening for spatial enhancement, and ends with a limiter for final level control.\\nStep 2: Create an FX parameter prediction plan. The gain should be set to increase the overall level without clipping. Distortion should add warmth without over-saturation. The compressor should be set for gentle dynamic control with a slow attack and release. The delay should have a short time and moderate feedback for subtle repeats. The panner should be set to a mid-left position for stereo placement. Reverb should use a medium room size and moderate mix for a natural ambience. Stereo widener should be just below full width to enhance the stereo field. Finally, the limiter should be set to prevent clipping while allowing dynamic expression.",
+            "tools": [
+                {
+                    "name": "delay",
+                    "params": {
+                        "delay_seconds": 0.1,
+                        "feedback": 0.25,
+                        "mix_ratio": 0.4
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 10.0
+                    }
+                },
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -25.0,
+                        "ratio": 2.0,
+                        "attack_ms": 490.0,
+                        "release_ms": 900.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": -0.5
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -4.0,
+                        "release_ms": 750.0
+                    }
+                },
+                {
+                    "name": "reverb",
+                    "params": {
+                        "room_size": 0.55,
+                        "damping": 0.5,
+                        "width": 0.6,
+                        "mix_ratio": 0.3
+                    }
+                },
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 14.0
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 0.9
+                    }
+                }
+            ],
+            "content": "Based on the reference audio, the mixing style uses a blend of distortion, delay, reverb, and stereo widening to enhance the electronic drum sounds. The signal chain starts with a 10 dB gain boost, followed by a subtle 14 dB distortion for warmth. A delay with 0.1 seconds delay time and 25% feedback adds depth. The signal is panned to -0.5 for spatial placement. A compressor with a -25 dB threshold and 2:1 ratio smooths the dynamics. Reverb with a small room size (0.55) and 30% mix adds a gentle ambience. Finally, a limiter with -4 dB threshold and a stereo widener with 90% width ensures a polished, wide stereo image."
+        }
+    ]
+}

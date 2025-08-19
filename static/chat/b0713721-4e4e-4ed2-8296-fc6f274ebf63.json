@@ -1,0 +1,63 @@
+{
+    "id": "b0713721-4e4e-4ed2-8296-fc6f274ebf63",
+    "filename": "Auctioneer_OurFutureFaces_RAW_07_02",
+    "instrument": "vibraphone",
+    "genre": "Singer/Songwriter",
+    "fname": "Auctioneer_OurFutureFaces",
+    "fx_chain": "[{'name': 'compressor', 'params': {'threshold_db': -25.0, 'ratio': 1.0, 'attack_ms': 345.0, 'release_ms': 150.0}}, {'name': 'panner', 'params': {'pan': 0.7}}, {'name': 'limiter', 'params': {'threshold_db': -13.0, 'release_ms': 350.0}}, {'name': 'gain', 'params': {'gain_db': 12.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 4.0, 'low_cutoff_freq': 380.0, 'low_q_factor': 3.1, 'mid_gain_db': -14.0, 'mid_cutoff_freq': 5250.0, 'mid_q_factor': 3.1, 'high_gain_db': -2.0, 'high_cutoff_freq': 18000.0, 'high_q_factor': 0.1}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference audio with Singer/Songwriter vibraphone sounds. Can you help me understand the mixing style and provide the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. From the reference audio, the category and order of audio effects in the chain appear to be: gain, equalizer, compressor, panner, limiter. Step 2. The FX parameter prediction plan would involve increasing the overall volume with gain, carving the frequency spectrum with the equalizer, applying subtle dynamic control with the compressor, positioning the sound in the stereo field with the panner, and ensuring peak levels are controlled with the limiter.",
+            "tools": [
+                {
+                    "name": "compressor",
+                    "params": {
+                        "threshold_db": -25.0,
+                        "ratio": 1.0,
+                        "attack_ms": 345.0,
+                        "release_ms": 150.0
+                    }
+                },
+                {
+                    "name": "panner",
+                    "params": {
+                        "pan": 0.7
+                    }
+                },
+                {
+                    "name": "limiter",
+                    "params": {
+                        "threshold_db": -13.0,
+                        "release_ms": 350.0
+                    }
+                },
+                {
+                    "name": "gain",
+                    "params": {
+                        "gain_db": 12.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 4.0,
+                        "low_cutoff_freq": 380.0,
+                        "low_q_factor": 3.1,
+                        "mid_gain_db": -14.0,
+                        "mid_cutoff_freq": 5250.0,
+                        "mid_q_factor": 3.1,
+                        "high_gain_db": -2.0,
+                        "high_cutoff_freq": 18000.0,
+                        "high_q_factor": 0.1
+                    }
+                }
+            ],
+            "content": "The mixing style uses a chain of a compressor to gently control dynamics, a panner to slightly shift the vibraphone to the right, a limiter to prevent clipping, a gain boost for overall level, and an equalizer to enhance low frequencies, reduce harsh midrange, and slightly cut high frequencies for a balanced, natural vibraphone sound."
+        }
+    ]
+}

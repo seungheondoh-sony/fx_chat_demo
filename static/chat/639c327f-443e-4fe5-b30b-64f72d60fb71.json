@@ -1,0 +1,47 @@
+{
+    "id": "639c327f-443e-4fe5-b30b-64f72d60fb71",
+    "filename": "SecretMountains_HighHorse_RAW_07_04",
+    "instrument": "piano",
+    "genre": "Pop",
+    "fname": "SecretMountains_HighHorse",
+    "fx_chain": "[{'name': 'distortion', 'params': {'drive_db': 3.0}}, {'name': 'equalizer', 'params': {'low_gain_db': 5.0, 'low_cutoff_freq': 90.0, 'low_q_factor': 2.0, 'mid_gain_db': -6.0, 'mid_cutoff_freq': 750.0, 'mid_q_factor': 1.0, 'high_gain_db': -3.0, 'high_cutoff_freq': 8000.0, 'high_q_factor': 2.5}}, {'name': 'stereo_widener', 'params': {'width': 1.2}}]",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "I have a reference Pop piano track and want to know the mixing style. Can you provide the audio effect parameters used in it?"
+        },
+        {
+            "role": "assistant",
+            "reasoning": "Step 1. Based on the reference Pop piano track, the typical effect chain includes gain control for level adjustment, distortion for warmth, equalizer for tonal shaping, stereo widener for spatial enhancement, and possibly reverb or delay for depth. Step 2. The gain should be adjusted to ensure the track sits at a proper level in the mix. Distortion parameters should be set to a subtle saturation without overdriving the signal. The equalizer will likely need low-frequency boosts for body, mid-frequency cuts to reduce boxiness, and high-frequency cuts to avoid harshness. The stereo widener should be used to gently widen the stereo image, enhancing the sense of space.",
+            "tools": [
+                {
+                    "name": "distortion",
+                    "params": {
+                        "drive_db": 3.0
+                    }
+                },
+                {
+                    "name": "equalizer",
+                    "params": {
+                        "low_gain_db": 5.0,
+                        "low_cutoff_freq": 90.0,
+                        "low_q_factor": 2.0,
+                        "mid_gain_db": -6.0,
+                        "mid_cutoff_freq": 750.0,
+                        "mid_q_factor": 1.0,
+                        "high_gain_db": -3.0,
+                        "high_cutoff_freq": 8000.0,
+                        "high_q_factor": 2.5
+                    }
+                },
+                {
+                    "name": "stereo_widener",
+                    "params": {
+                        "width": 1.2
+                    }
+                }
+            ],
+            "content": "The reference Pop piano track uses a light distortion for warmth, an equalizer to boost low frequencies and cut mids and highs for clarity, and a stereo widener to enhance spatiality."
+        }
+    ]
+}
